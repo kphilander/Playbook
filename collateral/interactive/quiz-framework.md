@@ -1,5 +1,7 @@
 # Quiz & Interactive Content Framework
 
+**[Visual direction](../../visual-identity/adaptive.md)** · Place the question first and keep choices visually equal before the answer. Pair each result with a label and explanation. Keep success and error meanings independent of the palette. Check focus contrast and zoom in each screen theme. The fixed colors and fonts below describe classic examples.
+
 Quizzes are the highest-performing engagement format in player education. They consistently outperform static content on completion rates, time-on-page, social sharing, and return visits. They work because they're participatory — players aren't reading a lecture, they're testing themselves.
 
 Important: quizzes are not tests. There is no pass/fail. Every answer — right or wrong — leads to an explanation. The goal is learning, not scoring. Frame every quiz as a conversation starter, not an exam.

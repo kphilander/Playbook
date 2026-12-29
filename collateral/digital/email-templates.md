@@ -1,5 +1,7 @@
 # Email Templates
 
+**[Visual direction](../../visual-identity/adaptive.md)** · For a new email, carry one palette through the header, links and button. Give live text a reliable system fallback. Underline links and check forced dark mode, blocked images and the plain-text version. Use the support treatment for help messages. The fixed colors and fonts below describe classic examples.
+
 Production-ready copy for 4 transactional email templates in the {{PROGRAM_NAME}} lifecycle. Each template includes subject line, preview text, full body copy, and layout specs.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. Helpline number must appear in every email footer. Never unsubscribe players from {{PROGRAM_NAME}} communications. See [application guidelines](../../brand-book/07-application-guidelines.md#email) for integration rules.
@@ -31,9 +33,9 @@ Production-ready copy for 4 transactional email templates in the {{PROGRAM_NAME}
 | **Text on dark** | `#FFFFFF` headline, `#A8A8C0` subtext |
 | **Headings** | Inter (fallback: Arial, Helvetica, sans-serif) |
 | **Body text** | Source Sans 3 (fallback: Georgia, serif) |
-| **Link color** | Emerald `#10B981` |
+| **Link color** | Underlined deep emerald `#047857` on white or bright emerald `#10B981` on navy |
 | **CTA buttons** | Emerald `#10B981` bg, navy `#1B2838` text, 16px padding, rounded 6px |
-| **Accent bar** | 4px gradient `#FF6B35` → `#10B981` (top of email, use image) |
+| **Accent bar** | Optional classic 4px gradient `#FF6B35` → `#10B981` (top of email, use image) |
 
 The rendered PNG is a visual QA artifact, not an email attachment or fixed-height deliverable. Production email must remain responsive and be tested in the target email clients.
 

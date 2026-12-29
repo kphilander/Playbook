@@ -1,7 +1,7 @@
 {
   "meta": {
     "count": 67,
-    "generated": "2026-07-30T16:14:53.017Z",
+    "generated": "2026-12-29T20:49:08.483Z",
     "version": "0.1.0",
     "source": "messaging/core-messages.md"
   },
@@ -49,7 +49,7 @@
     },
     "adaptation_status": "base",
     "adaptation_notes": "Currency: Dollar examples need local currency conversion.\nSeasonal events: Super Bowl, March Madness, Responsible Gambling\nWeek are US-specific. Replace with local sporting calendar and\nawareness events.\nHumor: Several messages use irreverent tone. Warm/understated\nprofiles need rewrites for messages like S-1 (\"Share this with\nthe friend who thinks they have a 'system'\").\n",
-    "last_updated": "2025-02-25T00:00:00.000Z"
+    "last_updated": "2026-12-29T00:00:00.000Z"
   },
   "messages": [
     {
@@ -69,7 +69,7 @@
       "id": "O-2",
       "section": "Pillar messages",
       "subsection": "Open — Transparency and odds literacy",
-      "message": "Every game has a house edge. It's how the business works. Knowing the edge helps you pick your games and set your budget.",
+      "message": "Every game has a house edge, because that's how the business works. Knowing the edge helps you pick your games and set your budget.",
       "context": "Educational content intro, game guides",
       "tone": "Confident / Informative",
       "tier": 1,
@@ -82,11 +82,11 @@
       "id": "O-3",
       "section": "Pillar messages",
       "subsection": "Open — Transparency and odds literacy",
-      "message": "No fine print. Just the real numbers behind the games you play.",
+      "message": "These are the real numbers behind the games you play, with nothing buried in fine print.",
       "context": "Hero banner, campaign tagline support",
       "tone": "Confident / Informative",
       "tier": 1,
-      "maxChars": 70,
+      "maxChars": 88,
       "event": null,
       "tokens": [],
       "pillar": "open"
@@ -95,11 +95,11 @@
       "id": "O-4",
       "section": "Pillar messages",
       "subsection": "Open — Transparency and odds literacy",
-      "message": "The odds are public information. We just make them interesting.",
+      "message": "The odds are public information, and our job is to make them interesting.",
       "context": "Social media, content hub intro",
       "tone": "Playful / Witty",
       "tier": 1,
-      "maxChars": 65,
+      "maxChars": 73,
       "event": null,
       "tokens": [],
       "pillar": "open"
@@ -147,11 +147,11 @@
       "id": "S-4",
       "section": "Pillar messages",
       "subsection": "Social — Shareable knowledge",
-      "message": "Facts worth sharing. Knowledge worth having.",
+      "message": "This is information worth having for yourself and worth sharing with others.",
       "context": "Content hub header, newsletter intro",
       "tone": "Confident / Informative",
       "tier": 1,
-      "maxChars": 50,
+      "maxChars": 76,
       "event": null,
       "tokens": [],
       "pillar": "social"
@@ -173,11 +173,11 @@
       "id": "T-2",
       "section": "Pillar messages",
       "subsection": "Tools — Features that work for you",
-      "message": "Your tools. Your limits. Your call.",
+      "message": "The tools and the limits are yours, and so is the decision about how to use them.",
       "context": "Account settings header, feature overview",
       "tone": "Confident / Informative",
       "tier": 1,
-      "maxChars": 40,
+      "maxChars": 81,
       "event": null,
       "tokens": [],
       "pillar": "tools"
@@ -227,11 +227,11 @@
       "id": "H-2",
       "section": "Pillar messages",
       "subsection": "Help — Support without barriers",
-      "message": "Free, confidential support — for any question about gambling. No judgment. Ever.",
+      "message": "Free, confidential support — for any question about gambling. No one will ever judge you for asking.",
       "context": "Support page header, help section",
       "tone": "Warm / Direct",
       "tier": 2,
-      "maxChars": 80,
+      "maxChars": 100,
       "event": null,
       "tokens": [],
       "pillar": "help"
@@ -661,11 +661,11 @@
       "id": "SE-1",
       "section": "Seasonal / event messages",
       "subsection": "Major sporting events",
-      "message": "Big game coming up. Know the odds before you place the bet — here's how the lines actually work.",
+      "message": "With a big game coming up, know the odds before you place the bet. Here's how the lines actually work.",
       "context": null,
       "tone": "Confident / Informative",
       "tier": 1,
-      "maxChars": 100,
+      "maxChars": 102,
       "event": "Super Bowl / Championship final",
       "tokens": [],
       "pillar": "open"

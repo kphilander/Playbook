@@ -35,12 +35,12 @@ adaptation_notes: |
   Scorecard culture: Many baccarat players track results on paper
   scorecards. The guide addresses this respectfully while
   explaining the independence of each hand.
-last_updated: 2026-03-05
+last_updated: 2026-12-29
 ---
 
 # How to Play: Baccarat
 
-Everything you need to know about baccarat — the rules, the three bets, and why the simplest game on the floor has some of the best odds. No fine print.
+Everything you need to know about baccarat — the rules, the three bets, and why the simplest game on the floor has some of the best odds.
 
 > **Operator note**: Commission rates, side bet availability, and variant rules vary by table, casino, and jurisdiction. Verify specific numbers for your products before deploying. All copy follows {{PROGRAM_NAME}} Tier 1 voice (default Playbook voice).
 

@@ -3,7 +3,7 @@
 # Adapted versions of Playbook taglines for different cultural profiles.
 #
 # Default voice: peer / individual / irreverent / blunt / open
-# The default is the recommended Playbook voice — tested, proven, and designed
+# The default is the conversational Playbook voice designed
 # to work in markets where gambling is openly discussed and informal
 # communication resonates.
 #
@@ -22,10 +22,10 @@
 # ============================================================================
 
 O-1:
-  default: "Here's how it actually works."
+  default: "Here's how it actually works"
   voice:
-    authority: "Understanding how it works — backed by the data."
-    elder: "Let me show you how this really works."
+    authority: "How the games work, and the data behind them"
+    elder: "Let me show you how this really works"
   humor:
     warm: "We've all wondered how it works. Turns out, it's worth knowing."
     understated: "It works a certain way. We thought you might like to see."
@@ -40,10 +40,10 @@ O-1:
     private: "Understanding the mechanics behind the math."
 
 O-2:
-  default: "No fine print. Just facts."
+  default: "Plain facts about each game, with nothing buried in fine print"
   voice:
-    authority: "Full transparency. Verified facts."
-    elder: "No tricks, no fine print — just the truth."
+    authority: "Verified facts, disclosed in full"
+    elder: "The honest truth about each game, without tricks or fine print"
   humor:
     warm: "We left the fine print out. Put the facts in instead."
     understated: "Fine print: none. Facts: present."
@@ -56,10 +56,10 @@ O-2:
     private: "Clear information. No hidden terms."
 
 O-3:
-  default: "The odds are public. Now you know them."
+  default: "The odds are public, and this is where you can read them"
   voice:
-    authority: "These odds are published and verified. Review them here."
-    elder: "The odds have always been there. Now let me walk you through them."
+    authority: "Review the published and verified odds"
+    elder: "The odds have always been there, so let me walk you through them"
   humor:
     warm: "The odds have been public this whole time. We thought we'd make the introductions."
     understated: "The odds have always been public. They just weren't expecting company."
@@ -74,10 +74,10 @@ O-3:
     private: "The probabilities are published. Here's what they mean."
 
 O-4:
-  default: "Every game has math. Here's yours."
+  default: "The math behind the games you play"
   voice:
-    authority: "Every game is built on mathematics. Here's the analysis."
-    elder: "There's math behind every game. Let me share what I've learned."
+    authority: "An analysis of the mathematics behind each game"
+    elder: "There's math behind every game, and I'd like to share what I've learned"
   humor:
     warm: "Every game has math. Once you see yours, you'll be glad you looked."
     understated: "Every game has math. Yours is not, it turns out, optional."
@@ -92,10 +92,10 @@ O-4:
     private: "Every system has math. Here's how to read it."
 
 O-5:
-  default: "Straight talk. Real numbers."
+  default: "Straight talk about the real numbers"
   voice:
-    authority: "Evidence-based analysis. Verified data."
-    elder: "Honest talk. Real numbers. The way it should be."
+    authority: "Evidence-based analysis of verified data"
+    elder: "Honest talk about the real numbers, the way it should be"
   humor:
     warm: "Straight talk and real numbers. That's the whole thing."
     understated: "Straight talk. Real numbers. Nothing else seemed necessary."
@@ -125,10 +125,10 @@ O-6:
     private: "Every system has a built-in advantage. Here are the numbers."
 
 O-7:
-  default: "Your game. Your odds. Your call."
+  default: "Know the odds on your game before you make the call"
   voice:
-    authority: "Informed decisions require accurate data. Here are yours."
-    elder: "Your game. Your odds. And it's always your call."
+    authority: "The accurate odds that an informed decision requires"
+    elder: "It's your game and always your call, so start with the odds"
   humor:
     warm: "Your game, your odds. Nobody decides but you."
     understated: "Your game. Your odds. We simply thought you'd want them."
@@ -143,10 +143,10 @@ O-7:
     private: "Your interests. Your data. Your decision."
 
 O-8:
-  default: "Know the math. Play your way."
+  default: "Know the math before you choose how to play"
   voice:
-    authority: "Understand the mathematics. Make informed decisions."
-    elder: "Learn the math first. Then play however feels right."
+    authority: "Understand the mathematics before you make an informed decision"
+    elder: "Learn the math first, and then play however feels right to you"
   humor:
     warm: "Know the math first. After that, it's your evening."
     understated: "Know the math. What you do with it is entirely your affair."
@@ -165,10 +165,10 @@ O-8:
 # ============================================================================
 
 S-1:
-  default: "Share the facts."
+  default: "Share the facts"
   voice:
-    authority: "Distribute verified information."
-    elder: "Pass along what you've learned."
+    authority: "Distribute verified information"
+    elder: "Pass along what you've learned"
   framing:
     communal: "Facts worth passing along to the people who matter."
   comfort:
@@ -222,10 +222,10 @@ S-4:
     private: "How well do you understand probability?"
 
 S-5:
-  default: "Facts worth sharing."
+  default: "Facts worth sharing"
   voice:
-    authority: "Evidence worth disseminating."
-    elder: "Knowledge worth passing on."
+    authority: "Evidence worth disseminating"
+    elder: "Knowledge worth passing on"
   humor:
     warm: "The kind of facts you end up telling someone about over dinner."
     understated: "Facts that, on reflection, seem worth passing along."
@@ -250,10 +250,10 @@ S-6:
     private: "Share this with someone who'd appreciate it."
 
 S-7:
-  default: "Smarter together."
+  default: "We all know more when we share what we learn"
   voice:
-    authority: "Collective knowledge improves outcomes."
-    elder: "We've always been smarter when we learn together."
+    authority: "Knowledge is more useful when it is shared"
+    elder: "We've always been smarter when we learn together"
   humor:
     warm: "We all know a bit. Together, we know enough."
     understated: "Smarter together. By a not insignificant margin."
@@ -286,10 +286,10 @@ S-8:
 # ============================================================================
 
 T-1:
-  default: "Your tools. Your rules."
+  default: "Your tools work by the rules you set"
   voice:
-    authority: "Professional-grade tools. Player-defined settings."
-    elder: "These are your tools. You set the rules."
+    authority: "Professional-grade tools with settings you define"
+    elder: "These are your tools, and you set the rules"
   humor:
     warm: "We built the tools. You set the rules. Seems fair."
     understated: "Your tools. Your rules. We didn't see the need to complicate it."
@@ -316,10 +316,10 @@ T-2:
     private: "Configure once. It runs from there."
 
 T-3:
-  default: "Play on your terms."
+  default: "Set your own terms before you play"
   voice:
-    authority: "Engage on terms you define."
-    elder: "Play the way that feels right for you."
+    authority: "Play on terms you define in advance"
+    elder: "Play the way that feels right for you"
   humor:
     warm: "Your terms. That's how this should work."
     understated: "Play on your terms. A not unreasonable expectation."
@@ -364,10 +364,10 @@ H-1:
     private: "Resources are here whenever you need them."
 
 H-2:
-  default: "No judgment. Just support."
+  default: "Support without judgment"
   voice:
-    authority: "Confidential, non-judgmental professional support."
-    elder: "No judgment here. Just people who care."
+    authority: "Confidential, non-judgmental professional support"
+    elder: "Support from people who care, without judgment"
   humor:
     warm: "No judgment. Just people who've been doing this a while."
   framing:

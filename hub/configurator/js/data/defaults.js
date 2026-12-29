@@ -487,13 +487,13 @@ export const DEFAULT_BRAND = {
   "messaging": {
     "taglines": {
       "open": [
-        "Here's how it actually works.",
-        "No fine print. Just facts.",
-        "The odds are public. Now you know them.",
-        "Every game has math. Here's yours."
+        "Here's how it actually works",
+        "Plain facts about each game, with nothing buried in fine print",
+        "The odds are public, and this is where you can read them",
+        "The math behind the games you play"
       ],
       "social": [
-        "Share the facts.",
+        "Share the facts",
         "Challenge your friends.",
         "The best players know the game.",
         "How well do you really know the odds?"
@@ -527,13 +527,13 @@ export const DEFAULT_BRAND = {
     "stat_game_3": "Slots (average)",
     "stat_value_3": "2–15%",
     "stat_note_3": "Varies by machine and casino",
-    "hero_headline": "Every game has math. Here's yours.",
-    "hero_subhead": "Know the house edge. Pick your games. Set your budget.",
+    "hero_headline": "The math behind the games you play",
+    "hero_subhead": "Compare the house edge across games as you plan your budget.",
     "quiz_cta": "Think you know the odds? Scan to take the quiz",
-    "tools_headline": "Your tools. Your limits. Your call.",
-    "tools_body": "Set your deposit limit, session reminders, and activity alerts in your account settings. Takes 10 seconds.",
+    "tools_headline": "Tools for managing your play",
+    "tools_body": "Check your account settings for deposit limits, session reminders and activity alerts.",
     "support_headline": "Free, confidential support",
-    "support_body": "For any question about gambling. No judgment. Ever."
+    "support_body": "You can ask about your own gambling or someone else’s."
   },
   "tone": {
     "humor": "confident-wit",

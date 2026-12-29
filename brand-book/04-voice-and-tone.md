@@ -6,6 +6,12 @@ This is the most important chapter in the brand book. The words you choose — a
 
 ---
 
+## Player pages and the website gallery
+
+Write headings in sentence case. Keep question marks and omit closing periods on headings. Choose one concrete idea instead of stacking short slogans. Explain the rules or show where to find a tool. Describe a benefit as an intention until evidence supports an outcome claim. Verify cost, confidentiality and operating hours before describing a support service.
+
+The [website gallery](https://www.playbookrg.com/adoption/) offers Conversational (`peer`), Warm and personal (`elder`) and Clear and formal (`authority`). Choose the register separately from the visual treatment. Keep facts, conditions and access to help consistent. The [tagline variants](../messaging/tagline-variants.yml) supply headings and the [message variants](../messaging/core-message-variants.yml) supply explanations. Include the source filename with each ID because the two collections reuse identifiers.
+
 ## Voice principles
 
 These six principles are non-negotiable. They apply to every piece of {{PROGRAM_NAME}} content — from a push notification to a casino floor poster to a social media post.

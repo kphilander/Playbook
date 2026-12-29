@@ -28,12 +28,12 @@ adaptation_notes: |
   as the default and note American as a variant.
   Directness: "Avoid it" (re: five-number bet) is blunt.
   Diplomatic profiles may prefer softer framing.
-last_updated: 2025-02-25
+last_updated: 2026-12-29
 ---
 
 # How to Play: Roulette
 
-Everything you need to know about roulette — the wheel, the bets, and why the number of zeros changes everything. No fine print.
+Everything you need to know about roulette — the wheel, the bets, and why the number of zeros changes everything.
 
 > **Operator note**: House edge figures assume standard rules. Some tables offer French rules (la partage, en prison) that reduce the edge on even-money bets. Verify the specific rules and payouts on your tables before deploying. All copy follows {{PROGRAM_NAME}} Tier 1 voice (default Playbook voice).
 

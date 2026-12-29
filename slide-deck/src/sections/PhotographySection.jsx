@@ -23,7 +23,7 @@ export default function PhotographySection() {
         label="Visual Identity"
         title="Photography &"
         titleAccent="Illustration"
-        subtitle="Real people, real moments. Natural lighting. Social settings. No stereotypes, no stock cliches."
+        subtitle="Choose a photo only when the scene adds context. Preserve skin tones, plan the crop and place text on a solid panel if the image is busy."
       />
 
       {/* Photo examples */}

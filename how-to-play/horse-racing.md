@@ -34,12 +34,12 @@ adaptation_notes: |
   Takeout rates vary by jurisdiction and bet type — verify local rates.
   Fixed-odds vs. pari-mutuel balance varies by market. UK/Australia
   are primarily fixed-odds; US is primarily pari-mutuel.
-last_updated: 2026-03-01
+last_updated: 2026-12-29
 ---
 
 # How to Play: Horse Racing
 
-Everything you need to know about betting on horse racing — how the odds work, what the takeout is, and why form guides are information, not crystal balls. No fine print.
+Everything you need to know about betting on horse racing — how the odds work, what the takeout is, and why form guides are information, not crystal balls.
 
 > **Operator note**: Takeout rates, bet type availability, odds formats, and minimum wagers vary by track, platform, and jurisdiction. Verify specific numbers for your products before deploying. All copy follows {{PROGRAM_NAME}} Tier 1 voice (default Playbook voice).
 

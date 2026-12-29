@@ -1,6 +1,8 @@
 # Typography
 
-The Playbook type system — three font families, a modular scale, and self-hosted font files.
+[Choose a visual direction](../adaptive.md) for new work. Pair a palette and type treatment with a layout that suits the message. Existing templates retain their defaults.
+
+The classic system includes three bundled families and a modular scale. Editorial and Expressive also use system Georgia with a serif fallback.
 
 ## Documents and Assets
 

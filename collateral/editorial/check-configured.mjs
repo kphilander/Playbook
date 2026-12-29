@@ -46,6 +46,22 @@ try{
   });
   assert.deepEqual(layout,{outside:[],overlaps:[]},slug+' configured layout: '+JSON.stringify(layout));
  }
+ const {adaptive} = yaml.load(await readFile(new URL('../../_brand.yml',root),'utf8'));
+ for (const [id, palette] of Object.entries(adaptive.palettes)) {
+   const configured = createBrandConfig({...input, adaptive, visual_direction:id});
+   for (const slug of ['poster-4a-know-your-game','brochure-cover-8b','email-welcome-7a','support-page-10a']) {
+     const source = await readFile(new URL(manifest.resources[slug].files.html.path,root),'utf8');
+     await configureEditorial(page,source,configured,'united-states');
+     const result = await page.$eval('main', node => ({
+       id: node.dataset.visualDirection,
+       canvas: getComputedStyle(node).getPropertyValue('--pb-color-primary').trim(),
+       support: [...document.querySelectorAll('[data-resource-tier="2"]')].map(el => getComputedStyle(el).backgroundColor)
+     }));
+     assert.equal(result.id, slug.startsWith('support') ? undefined : id);
+     assert.equal(result.canvas, slug.startsWith('support') || slug.startsWith('email') ? '#FFFFFF' : palette.dark);
+     if (slug.startsWith('support') || slug.startsWith('brochure')) assert.deepEqual(result.support, ['rgb(255, 255, 255)']);
+   }
+ }
  const resource=manifest.resources['support-page-10a'],html=await readFile(new URL(resource.files.html.path,root),'utf8');
  await configureEditorial(page,html,brand,'united-states','nevada');assert.match(await page.$eval('main',e=>e.innerText),/555-010-9999/);
  const changed=structuredClone(input);changed.helplines['united-states'].national.number='555-010-4321';

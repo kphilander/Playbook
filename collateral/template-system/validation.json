@@ -2965,11 +2965,11 @@
     ],
     "issues": [],
     "contrastPairs": {
-      "rgb(4, 120, 87) on rgb(245, 245, 250)": 5.05,
-      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
       "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
       "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
-      "rgb(61, 61, 92) on rgb(245, 245, 250)": 9.56
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
     },
     "copy": "Support Here if you need it. You can ask a question about gambling before deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
   },
@@ -3126,11 +3126,11 @@
     ],
     "issues": [],
     "contrastPairs": {
-      "rgb(4, 120, 87) on rgb(245, 245, 250)": 5.05,
-      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
       "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
       "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
-      "rgb(61, 61, 92) on rgb(245, 245, 250)": 9.56
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
     },
     "copy": "Support Here if you need it. Free, confidential support 1-800-522-4700 Call support You can ask a question about gambling before deciding what to do next. Your choice. Your pace."
   },
@@ -3287,11 +3287,11 @@
     ],
     "issues": [],
     "contrastPairs": {
-      "rgb(4, 120, 87) on rgb(245, 245, 250)": 5.05,
-      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
       "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
       "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
-      "rgb(61, 61, 92) on rgb(245, 245, 250)": 9.56
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
     },
     "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
   },
@@ -3448,9 +3448,9 @@
     ],
     "issues": [],
     "contrastPairs": {
-      "rgb(4, 120, 87) on rgb(245, 245, 250)": 5.05,
-      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
-      "rgb(61, 61, 92) on rgb(245, 245, 250)": 9.56
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
     },
     "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
   },
@@ -4221,6 +4221,3591 @@
     "contrastPairs": {
       "rgb(40, 78, 62) on rgb(250, 246, 236)": 8.65,
       "rgb(37, 59, 50) on rgb(250, 246, 236)": 11.12,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "quiet",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "quiet",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "quiet",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "quiet",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "quiet",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "quiet",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2,
+      "rgb(16, 185, 129) on photo shadow over brightest possible pixel": 5.75
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2,
+      "rgb(16, 185, 129) on photo shadow over brightest possible pixel": 5.75
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2,
+      "rgb(16, 185, 129) on photo shadow over brightest possible pixel": 5.75
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2,
+      "rgb(16, 185, 129) on photo shadow over brightest possible pixel": 5.75
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2,
+      "rgb(16, 185, 129) on photo shadow over brightest possible pixel": 5.75
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2,
+      "rgb(16, 185, 129) on photo shadow over brightest possible pixel": 5.75
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "bold",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(16, 185, 129)": 5.88,
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "bold",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(16, 185, 129)": 5.88,
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "bold",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(16, 185, 129)": 5.88,
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "bold",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(16, 185, 129)": 5.88,
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "bold",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(16, 185, 129)": 5.88,
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-presence",
+    "variant": "bold",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(16, 185, 129)": 5.88,
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 6.2
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-story",
+    "variant": "quiet",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1920,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-story",
+    "variant": "quiet",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1920,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-story",
+    "variant": "quiet",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1920,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-story",
+    "variant": "quiet",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1920,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-story",
+    "variant": "quiet",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1920,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-story",
+    "variant": "quiet",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1920,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-landscape",
+    "variant": "quiet",
+    "skin": "gallery-playbook",
+    "width": 1920,
+    "height": 1080,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74,
+      "rgb(255, 255, 255) on rgb(27, 40, 56)": 14.92
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-landscape",
+    "variant": "quiet",
+    "skin": "gallery-cobalt",
+    "width": 1920,
+    "height": 1080,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74,
+      "rgb(255, 255, 255) on rgb(27, 40, 56)": 14.92
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-landscape",
+    "variant": "quiet",
+    "skin": "gallery-forest",
+    "width": 1920,
+    "height": 1080,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74,
+      "rgb(255, 255, 255) on rgb(27, 40, 56)": 14.92
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-landscape",
+    "variant": "quiet",
+    "skin": "gallery-ember",
+    "width": 1920,
+    "height": 1080,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74,
+      "rgb(255, 255, 255) on rgb(27, 40, 56)": 14.92
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-landscape",
+    "variant": "quiet",
+    "skin": "gallery-plum",
+    "width": 1920,
+    "height": 1080,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74,
+      "rgb(255, 255, 255) on rgb(27, 40, 56)": 14.92
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest-landscape",
+    "variant": "quiet",
+    "skin": "gallery-mono",
+    "width": 1920,
+    "height": 1080,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74,
+      "rgb(255, 255, 255) on rgb(27, 40, 56)": 14.92
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-rest",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Plan your next pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Leave room for the rest.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose a finish time before you play. Keep the rest of your night open."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 5.74
+    },
+    "copy": "Time well spent Leave room for the rest. Choose a finish time before you play. Keep the rest of your night open. Plan your next pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-nearmiss",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: See how a spin works",
+      "FIGURE.campaign-reels: Close-looking result. No prediction.",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: So close. Same odds.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: On independent slot spins, a near miss never makes the next win more likely."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Myth / Math So close. Same odds. Close-looking result. No prediction. On independent slot spins, a near miss never makes the next win more likely. See how a spin works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-nearmiss",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: See how a spin works",
+      "FIGURE.campaign-reels: Close-looking result. No prediction.",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: So close. Same odds.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: On independent slot spins, a near miss never makes the next win more likely."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Myth / Math So close. Same odds. Close-looking result. No prediction. On independent slot spins, a near miss never makes the next win more likely. See how a spin works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-nearmiss",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: See how a spin works",
+      "FIGURE.campaign-reels: Close-looking result. No prediction.",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: So close. Same odds.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: On independent slot spins, a near miss never makes the next win more likely."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Myth / Math So close. Same odds. Close-looking result. No prediction. On independent slot spins, a near miss never makes the next win more likely. See how a spin works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-nearmiss",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: See how a spin works",
+      "FIGURE.campaign-reels: Close-looking result. No prediction.",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: So close. Same odds.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: On independent slot spins, a near miss never makes the next win more likely."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Myth / Math So close. Same odds. Close-looking result. No prediction. On independent slot spins, a near miss never makes the next win more likely. See how a spin works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-nearmiss",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: See how a spin works",
+      "FIGURE.campaign-reels: Close-looking result. No prediction.",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: So close. Same odds.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: On independent slot spins, a near miss never makes the next win more likely."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Myth / Math So close. Same odds. Close-looking result. No prediction. On independent slot spins, a near miss never makes the next win more likely. See how a spin works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-nearmiss",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: See how a spin works",
+      "FIGURE.campaign-reels: Close-looking result. No prediction.",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: So close. Same odds.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: On independent slot spins, a near miss never makes the next win more likely."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Myth / Math So close. Same odds. Close-looking result. No prediction. On independent slot spins, a near miss never makes the next win more likely. See how a spin works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-zero",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Check which wheel you’re playing",
+      "FIGURE.campaign-wheels: 0 European 37 pockets 2.70% 00 American 38 pockets 5.26%",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: One extra zero. Different odds.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: House edge on straight-up number bets. Standard 35:1 profit payout."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds One extra zero. Different odds. 0 European 37 pockets 2.70% 00 American 38 pockets 5.26% House edge on straight-up number bets. Standard 35:1 profit payout. Check which wheel you’re playing Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-zero",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Check which wheel you’re playing",
+      "FIGURE.campaign-wheels: 0 European 37 pockets 2.70% 00 American 38 pockets 5.26%",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: One extra zero. Different odds.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: House edge on straight-up number bets. Standard 35:1 profit payout."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds One extra zero. Different odds. 0 European 37 pockets 2.70% 00 American 38 pockets 5.26% House edge on straight-up number bets. Standard 35:1 profit payout. Check which wheel you’re playing Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-zero",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Check which wheel you’re playing",
+      "FIGURE.campaign-wheels: 0 European 37 pockets 2.70% 00 American 38 pockets 5.26%",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: One extra zero. Different odds.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: House edge on straight-up number bets. Standard 35:1 profit payout."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds One extra zero. Different odds. 0 European 37 pockets 2.70% 00 American 38 pockets 5.26% House edge on straight-up number bets. Standard 35:1 profit payout. Check which wheel you’re playing Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-zero",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Check which wheel you’re playing",
+      "FIGURE.campaign-wheels: 0 European 37 pockets 2.70% 00 American 38 pockets 5.26%",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: One extra zero. Different odds.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: House edge on straight-up number bets. Standard 35:1 profit payout."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds One extra zero. Different odds. 0 European 37 pockets 2.70% 00 American 38 pockets 5.26% House edge on straight-up number bets. Standard 35:1 profit payout. Check which wheel you’re playing Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-zero",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Check which wheel you’re playing",
+      "FIGURE.campaign-wheels: 0 European 37 pockets 2.70% 00 American 38 pockets 5.26%",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: One extra zero. Different odds.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: House edge on straight-up number bets. Standard 35:1 profit payout."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds One extra zero. Different odds. 0 European 37 pockets 2.70% 00 American 38 pockets 5.26% House edge on straight-up number bets. Standard 35:1 profit payout. Check which wheel you’re playing Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-zero",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Check which wheel you’re playing",
+      "FIGURE.campaign-wheels: 0 European 37 pockets 2.70% 00 American 38 pockets 5.26%",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: One extra zero. Different odds.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: House edge on straight-up number bets. Standard 35:1 profit payout."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds One extra zero. Different odds. 0 European 37 pockets 2.70% 00 American 38 pockets 5.26% House edge on straight-up number bets. Standard 35:1 profit payout. Check which wheel you’re playing Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-time",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Choose when to call it a night",
+      "FIGURE.campaign-dial: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Time is part of the budget.",
+      "HEADER.mc-header: Your play. Your plan.",
+      "P.mc-copy: Pick a finish time before you play. A reminder can help you keep track."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Your play. Your plan. Time is part of the budget. Pick a finish time before you play. A reminder can help you keep track. Choose when to call it a night Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-time",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Choose when to call it a night",
+      "FIGURE.campaign-dial: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Time is part of the budget.",
+      "HEADER.mc-header: Your play. Your plan.",
+      "P.mc-copy: Pick a finish time before you play. A reminder can help you keep track."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Your play. Your plan. Time is part of the budget. Pick a finish time before you play. A reminder can help you keep track. Choose when to call it a night Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-time",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Choose when to call it a night",
+      "FIGURE.campaign-dial: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Time is part of the budget.",
+      "HEADER.mc-header: Your play. Your plan.",
+      "P.mc-copy: Pick a finish time before you play. A reminder can help you keep track."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Your play. Your plan. Time is part of the budget. Pick a finish time before you play. A reminder can help you keep track. Choose when to call it a night Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-time",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Choose when to call it a night",
+      "FIGURE.campaign-dial: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Time is part of the budget.",
+      "HEADER.mc-header: Your play. Your plan.",
+      "P.mc-copy: Pick a finish time before you play. A reminder can help you keep track."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Your play. Your plan. Time is part of the budget. Pick a finish time before you play. A reminder can help you keep track. Choose when to call it a night Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-time",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Choose when to call it a night",
+      "FIGURE.campaign-dial: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Time is part of the budget.",
+      "HEADER.mc-header: Your play. Your plan.",
+      "P.mc-copy: Pick a finish time before you play. A reminder can help you keep track."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Your play. Your plan. Time is part of the budget. Pick a finish time before you play. A reminder can help you keep track. Choose when to call it a night Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-time",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Choose when to call it a night",
+      "FIGURE.campaign-dial: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Time is part of the budget.",
+      "HEADER.mc-header: Your play. Your plan.",
+      "P.mc-copy: Pick a finish time before you play. A reminder can help you keep track."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Your play. Your plan. Time is part of the budget. Pick a finish time before you play. A reminder can help you keep track. Choose when to call it a night Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-cinema",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Know how the game works",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Luck doesn’t keep score.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: Past losses don’t make the next independent slot spin more likely to win."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.09
+    },
+    "copy": "Myth / Math Luck doesn’t keep score. Past losses don’t make the next independent slot spin more likely to win. Know how the game works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-cinema",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Know how the game works",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Luck doesn’t keep score.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: Past losses don’t make the next independent slot spin more likely to win."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.09
+    },
+    "copy": "Myth / Math Luck doesn’t keep score. Past losses don’t make the next independent slot spin more likely to win. Know how the game works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-cinema",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Know how the game works",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Luck doesn’t keep score.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: Past losses don’t make the next independent slot spin more likely to win."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.09
+    },
+    "copy": "Myth / Math Luck doesn’t keep score. Past losses don’t make the next independent slot spin more likely to win. Know how the game works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-cinema",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Know how the game works",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Luck doesn’t keep score.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: Past losses don’t make the next independent slot spin more likely to win."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.09
+    },
+    "copy": "Myth / Math Luck doesn’t keep score. Past losses don’t make the next independent slot spin more likely to win. Know how the game works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-cinema",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Know how the game works",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Luck doesn’t keep score.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: Past losses don’t make the next independent slot spin more likely to win."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.09
+    },
+    "copy": "Myth / Math Luck doesn’t keep score. Past losses don’t make the next independent slot spin more likely to win. Know how the game works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-cinema",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Know how the game works",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Luck doesn’t keep score.",
+      "HEADER.mc-header: Myth / Math",
+      "P.mc-copy: Past losses don’t make the next independent slot spin more likely to win."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.09
+    },
+    "copy": "Myth / Math Luck doesn’t keep score. Past losses don’t make the next independent slot spin more likely to win. Know how the game works Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-pause",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Make room for a pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Your time. Your call.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose an end time before you play. Set a reminder to check in."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.57
+    },
+    "copy": "Time well spent Your time. Your call. Choose an end time before you play. Set a reminder to check in. Make room for a pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-pause",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Make room for a pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Your time. Your call.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose an end time before you play. Set a reminder to check in."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.57
+    },
+    "copy": "Time well spent Your time. Your call. Choose an end time before you play. Set a reminder to check in. Make room for a pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-pause",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Make room for a pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Your time. Your call.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose an end time before you play. Set a reminder to check in."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.57
+    },
+    "copy": "Time well spent Your time. Your call. Choose an end time before you play. Set a reminder to check in. Make room for a pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-pause",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Make room for a pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Your time. Your call.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose an end time before you play. Set a reminder to check in."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.57
+    },
+    "copy": "Time well spent Your time. Your call. Choose an end time before you play. Set a reminder to check in. Make room for a pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-pause",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Make room for a pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Your time. Your call.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose an end time before you play. Set a reminder to check in."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.57
+    },
+    "copy": "Time well spent Your time. Your call. Choose an end time before you play. Set a reminder to check in. Make room for a pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-pause",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Make room for a pause",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: Your time. Your call.",
+      "HEADER.mc-header: Time well spent",
+      "P.mc-copy: Choose an end time before you play. Set a reminder to check in."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on photo shadow over brightest possible pixel": 10,
+      "rgb(52, 211, 153) on photo shadow over brightest possible pixel": 6.57
+    },
+    "copy": "Time well spent Your time. Your call. Choose an end time before you play. Set a reminder to check in. Make room for a pause Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-probability",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.campaign-stat: 1 in 16",
+      "DIV.mc-action: Know what you’re combining",
+      "FIGURE.campaign-outcomes: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: More picks. Smaller target.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: Four independent picks, each truly 50/50. All four must win: a 6.25% chance."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds More picks. Smaller target. 1 in 16 Four independent picks, each truly 50/50. All four must win: a 6.25% chance. Know what you’re combining Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-probability",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.campaign-stat: 1 in 16",
+      "DIV.mc-action: Know what you’re combining",
+      "FIGURE.campaign-outcomes: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: More picks. Smaller target.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: Four independent picks, each truly 50/50. All four must win: a 6.25% chance."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds More picks. Smaller target. 1 in 16 Four independent picks, each truly 50/50. All four must win: a 6.25% chance. Know what you’re combining Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-probability",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.campaign-stat: 1 in 16",
+      "DIV.mc-action: Know what you’re combining",
+      "FIGURE.campaign-outcomes: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: More picks. Smaller target.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: Four independent picks, each truly 50/50. All four must win: a 6.25% chance."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds More picks. Smaller target. 1 in 16 Four independent picks, each truly 50/50. All four must win: a 6.25% chance. Know what you’re combining Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-probability",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.campaign-stat: 1 in 16",
+      "DIV.mc-action: Know what you’re combining",
+      "FIGURE.campaign-outcomes: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: More picks. Smaller target.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: Four independent picks, each truly 50/50. All four must win: a 6.25% chance."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds More picks. Smaller target. 1 in 16 Four independent picks, each truly 50/50. All four must win: a 6.25% chance. Know what you’re combining Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-probability",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.campaign-stat: 1 in 16",
+      "DIV.mc-action: Know what you’re combining",
+      "FIGURE.campaign-outcomes: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: More picks. Smaller target.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: Four independent picks, each truly 50/50. All four must win: a 6.25% chance."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds More picks. Smaller target. 1 in 16 Four independent picks, each truly 50/50. All four must win: a 6.25% chance. Know what you’re combining Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "campaign-probability",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.campaign-stat: 1 in 16",
+      "DIV.mc-action: Know what you’re combining",
+      "FIGURE.campaign-outcomes: ",
+      "FOOTER.campaign-footer: Free support: 1-800-522-4700 21+",
+      "H1.: More picks. Smaller target.",
+      "HEADER.mc-header: Inside the odds",
+      "P.mc-copy: Four independent picks, each truly 50/50. All four must win: a 6.25% chance."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(255, 255, 255) on rgb(15, 25, 35)": 17.74,
+      "rgb(52, 211, 153) on rgb(15, 25, 35)": 9.23
+    },
+    "copy": "Inside the odds More picks. Smaller target. 1 in 16 Four independent picks, each truly 50/50. All four must win: a 6.25% chance. Know what you’re combining Free support: 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "before",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "before",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(23, 44, 90) on rgb(240, 244, 255)": 12.36
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "before",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "before",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "before",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "before",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(23, 44, 90) on rgb(240, 244, 255)": 12.36
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-signature",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Pick your pause.",
+      "FIGURE.mc-photo: ",
+      "H1.: Even a good night has an end time.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose when to wrap up before you play. A reminder can help you keep track.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07
+    },
+    "copy": "Your time. Your call. Even a good night has an end time. Choose when to wrap up before you play. A reminder can help you keep track. Pick your pause. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "before",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86,
+      "rgb(15, 25, 35) on rgb(16, 185, 129)": 6.99
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "before",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(23, 44, 90) on rgb(240, 244, 255)": 12.36,
+      "rgb(255, 255, 255) on rgb(36, 89, 209)": 6.13
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "before",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08,
+      "rgb(24, 60, 50) on rgb(216, 238, 121)": 9.49
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "before",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35,
+      "rgb(75, 36, 31) on rgb(255, 131, 95)": 5.51
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "before",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69,
+      "rgb(50, 33, 93) on rgb(202, 186, 250)": 7.88
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "before",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07,
+      "rgb(34, 36, 34) on rgb(221, 225, 217)": 11.8
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86,
+      "rgb(15, 25, 35) on rgb(16, 185, 129)": 6.99
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(23, 44, 90) on rgb(240, 244, 255)": 12.36,
+      "rgb(255, 255, 255) on rgb(36, 89, 209)": 6.13
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08,
+      "rgb(24, 60, 50) on rgb(216, 238, 121)": 9.49
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35,
+      "rgb(75, 36, 31) on rgb(255, 131, 95)": 5.51
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69,
+      "rgb(50, 33, 93) on rgb(202, 186, 250)": 7.88
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-margin",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your night. Your number.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Choose what you’re happy to spend before the night gets going.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07,
+      "rgb(34, 36, 34) on rgb(221, 225, 217)": 11.8
+    },
+    "copy": "A little planning. Your night. Your number. Choose what you’re happy to spend before the night gets going. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "before",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "before",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(23, 44, 90) on rgb(240, 244, 255)": 12.36
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "before",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "before",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "before",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "before",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86,
+      "rgb(27, 40, 56) on rgb(220, 239, 233)": 12.48
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(23, 44, 90) on rgb(240, 244, 255)": 12.36,
+      "rgb(23, 44, 90) on rgb(217, 229, 255)": 10.75
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08,
+      "rgb(24, 60, 50) on rgb(229, 236, 207)": 9.95
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35,
+      "rgb(75, 36, 31) on rgb(249, 221, 204)": 10.34
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69,
+      "rgb(50, 33, 93) on rgb(233, 226, 250)": 11.07
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-companion",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore time tools.",
+      "FIGURE.mc-photo: ",
+      "H1.: Make time for the rest.",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-help: Free support 1-800-522-4700"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07,
+      "rgb(34, 36, 34) on rgb(233, 235, 229)": 13.01
+    },
+    "copy": "Your time. Your call. Make time for the rest. Set a reminder before you play. Give yourself a moment to check in. Explore time tools. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "before",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86,
+      "rgb(15, 25, 35) on rgb(16, 185, 129)": 6.99
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "before",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(23, 44, 90) on rgb(240, 244, 255)": 12.36,
+      "rgb(255, 255, 255) on rgb(36, 89, 209)": 6.13
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "before",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08,
+      "rgb(24, 60, 50) on rgb(216, 238, 121)": 9.49
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "before",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35,
+      "rgb(75, 36, 31) on rgb(255, 131, 95)": 5.51
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "before",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69,
+      "rgb(50, 33, 93) on rgb(202, 186, 250)": 7.88
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "before",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07,
+      "rgb(34, 36, 34) on rgb(221, 225, 217)": 11.8
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86,
+      "rgb(15, 25, 35) on rgb(16, 185, 129)": 6.99,
+      "rgb(255, 255, 255) on rgb(27, 40, 56)": 14.92
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(23, 44, 90) on rgb(240, 244, 255)": 12.36,
+      "rgb(255, 255, 255) on rgb(36, 89, 209)": 6.13
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08,
+      "rgb(24, 60, 50) on rgb(216, 238, 121)": 9.49,
+      "rgb(255, 255, 255) on rgb(24, 60, 50)": 12.13
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35,
+      "rgb(75, 36, 31) on rgb(255, 131, 95)": 5.51,
+      "rgb(255, 255, 255) on rgb(75, 36, 31)": 13.36
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69,
+      "rgb(50, 33, 93) on rgb(202, 186, 250)": 7.88,
+      "rgb(255, 255, 255) on rgb(50, 33, 93)": 13.9
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-note",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Set your budget.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: Make a little plan.",
+      "P.mc-age: 21+",
+      "P.mc-copy: Include gambling in your entertainment budget. Choose a limit before you play.",
+      "SECTION.mc-help: Free support 1-800-522-4700",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you."
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07,
+      "rgb(34, 36, 34) on rgb(221, 225, 217)": 11.8,
+      "rgb(255, 255, 255) on rgb(34, 36, 34)": 15.63
+    },
+    "copy": "Make a little plan. Your budget. Your call. Include gambling in your entertainment budget. Choose a limit before you play. Your entertainment budget Chosen by you. Set your budget. Free support 1-800-522-4700 21+"
+  },
+  {
+    "template": "message-support-first",
+    "variant": "before",
+    "skin": "gallery-playbook",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. You can ask a question about gambling before deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "before",
+    "skin": "gallery-cobalt",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. You can ask a question about gambling before deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "before",
+    "skin": "gallery-forest",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. You can ask a question about gambling before deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "before",
+    "skin": "gallery-ember",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. You can ask a question about gambling before deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "before",
+    "skin": "gallery-plum",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. You can ask a question about gambling before deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "before",
+    "skin": "gallery-mono",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. You can ask a question about gambling before deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. Free, confidential support 1-800-522-4700 Call support You can ask a question about gambling before deciding what to do next. Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. Free, confidential support 1-800-522-4700 Call support You can ask a question about gambling before deciding what to do next. Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. Free, confidential support 1-800-522-4700 Call support You can ask a question about gambling before deciding what to do next. Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. Free, confidential support 1-800-522-4700 Call support You can ask a question about gambling before deciding what to do next. Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. Free, confidential support 1-800-522-4700 Call support You can ask a question about gambling before deciding what to do next. Your choice. Your pace."
+  },
+  {
+    "template": "message-support-first",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Here if you need it.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can ask a question about gambling before deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Here if you need it. Free, confidential support 1-800-522-4700 Call support You can ask a question about gambling before deciding what to do next. Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "before",
+    "skin": "gallery-playbook",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "before",
+    "skin": "gallery-cobalt",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "before",
+    "skin": "gallery-forest",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "before",
+    "skin": "gallery-ember",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "before",
+    "skin": "gallery-plum",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "before",
+    "skin": "gallery-mono",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(26, 26, 46) on rgb(245, 245, 250)": 15.7,
+      "rgb(255, 255, 255) on rgb(4, 120, 87)": 5.48,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-open-letter",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 420,
+    "height": 740,
+    "blockCopy": [
+      "H1.: Start with a question.",
+      "HEADER.mc-header: Support",
+      "P.mc-copy: You can talk about gambling without deciding what to do next.",
+      "P.mc-reassurance: Your choice. Your pace.",
+      "SECTION.mc-contact: Free, confidential support 1-800-522-4700 Call support"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(4, 120, 87) on rgb(255, 255, 255)": 5.48,
+      "rgb(26, 26, 46) on rgb(255, 255, 255)": 17.06,
+      "rgb(61, 61, 92) on rgb(255, 255, 255)": 10.39
+    },
+    "copy": "Support Start with a question. You can talk about gambling without deciding what to do next. Free, confidential support 1-800-522-4700 Call support Your choice. Your pace."
+  },
+  {
+    "template": "message-banner",
+    "variant": "before",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86,
+      "rgb(75, 93, 108) on rgb(244, 247, 248)": 6.33,
+      "rgb(15, 25, 35) on rgb(16, 185, 129)": 6.99,
+      "rgb(27, 40, 56) on rgb(220, 239, 233)": 12.48
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "before",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(77, 92, 121) on rgb(240, 244, 255)": 6.11,
+      "rgb(255, 255, 255) on rgb(36, 89, 209)": 6.13,
+      "rgb(23, 44, 90) on rgb(217, 229, 255)": 10.75
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "before",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08,
+      "rgb(76, 98, 90) on rgb(243, 246, 234)": 5.99,
+      "rgb(24, 60, 50) on rgb(216, 238, 121)": 9.49,
+      "rgb(24, 60, 50) on rgb(229, 236, 207)": 9.95
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "before",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35,
+      "rgb(113, 83, 77) on rgb(255, 244, 236)": 6.37,
+      "rgb(75, 36, 31) on rgb(255, 131, 95)": 5.51,
+      "rgb(75, 36, 31) on rgb(249, 221, 204)": 10.34
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "before",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69,
+      "rgb(100, 87, 119) on rgb(246, 243, 255)": 6.05,
+      "rgb(50, 33, 93) on rgb(202, 186, 250)": 7.88,
+      "rgb(50, 33, 93) on rgb(233, 226, 250)": 11.07
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "before",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07,
+      "rgb(87, 91, 86) on rgb(243, 243, 241)": 6.23,
+      "rgb(34, 36, 34) on rgb(221, 225, 217)": 11.8,
+      "rgb(34, 36, 34) on rgb(233, 235, 229)": 13.01
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86,
+      "rgb(75, 93, 108) on rgb(244, 247, 248)": 6.33,
+      "rgb(15, 25, 35) on rgb(16, 185, 129)": 6.99,
+      "rgb(27, 40, 56) on rgb(220, 239, 233)": 12.48
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(77, 92, 121) on rgb(240, 244, 255)": 6.11,
+      "rgb(255, 255, 255) on rgb(36, 89, 209)": 6.13,
+      "rgb(23, 44, 90) on rgb(217, 229, 255)": 10.75
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08,
+      "rgb(76, 98, 90) on rgb(243, 246, 234)": 5.99,
+      "rgb(24, 60, 50) on rgb(216, 238, 121)": 9.49,
+      "rgb(24, 60, 50) on rgb(229, 236, 207)": 9.95
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35,
+      "rgb(113, 83, 77) on rgb(255, 244, 236)": 6.37,
+      "rgb(75, 36, 31) on rgb(255, 131, 95)": 5.51,
+      "rgb(75, 36, 31) on rgb(249, 221, 204)": 10.34
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69,
+      "rgb(100, 87, 119) on rgb(246, 243, 255)": 6.05,
+      "rgb(50, 33, 93) on rgb(202, 186, 250)": 7.88,
+      "rgb(50, 33, 93) on rgb(233, 226, 250)": 11.07
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-banner",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-journey: Opens your time-tools page",
+      "HEADER.mc-header: Your time. Your call.",
+      "P.mc-stage-label stage-one: 01 / A compact invitation",
+      "P.mc-stage-label stage-two: 02 / The destination",
+      "SECTION.mc-banner: Make room for a pause. Explore time tools 18+",
+      "SECTION.mc-destination: Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in.",
+      "SECTION.mc-route: Free support for any question about gambling gamcare.org.uk"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07,
+      "rgb(87, 91, 86) on rgb(243, 243, 241)": 6.23,
+      "rgb(34, 36, 34) on rgb(221, 225, 217)": 11.8,
+      "rgb(34, 36, 34) on rgb(233, 235, 229)": 13.01
+    },
+    "copy": "Your time. Your call. 01 / A compact invitation Make room for a pause. Explore time tools 18+ Opens your time-tools page 02 / The destination Time tools Your time. Your call. Set a reminder before you play. Give yourself a moment to check in. Free support for any question about gambling gamcare.org.uk"
+  },
+  {
+    "template": "message-protected",
+    "variant": "before",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "before",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(23, 44, 90) on rgb(240, 244, 255)": 12.36,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "before",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "before",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "before",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "before",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "after",
+    "skin": "gallery-playbook",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(27, 40, 56) on rgb(244, 247, 248)": 13.86,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "after",
+    "skin": "gallery-cobalt",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(36, 89, 209) on rgb(240, 244, 255)": 5.57,
+      "rgb(23, 44, 90) on rgb(240, 244, 255)": 12.36,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "after",
+    "skin": "gallery-forest",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(24, 60, 50) on rgb(243, 246, 234)": 11.08,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "after",
+    "skin": "gallery-ember",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(75, 36, 31) on rgb(255, 244, 236)": 12.35,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "after",
+    "skin": "gallery-plum",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(50, 33, 93) on rgb(246, 243, 255)": 12.69,
+      "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
+    },
+    "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+  },
+  {
+    "template": "message-protected",
+    "variant": "after",
+    "skin": "gallery-mono",
+    "width": 1080,
+    "height": 1350,
+    "blockCopy": [
+      "DIV.mc-action: Explore deposit limits.",
+      "H1.: Your budget. Your call.",
+      "HEADER.mc-header: A little planning.",
+      "P.mc-copy: Decide what you can spend before you place a bet.",
+      "SECTION.mc-plan: Your entertainment budget Chosen by you.",
+      "SECTION.mc-warning: Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"
+    ],
+    "issues": [],
+    "contrastPairs": {
+      "rgb(34, 36, 34) on rgb(243, 243, 241)": 14.07,
       "rgb(0, 0, 0) on rgb(255, 255, 255)": 21
     },
     "copy": "A little planning. Your budget. Your call. Decide what you can spend before you place a bet. Your entertainment budget Chosen by you. Explore deposit limits. Set a deposit limit. For free and confidential support call 1800 858 858 or visit gamblinghelponline.org.au 18+"

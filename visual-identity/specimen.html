@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playbook RG · Visual directions</title>
+<link rel="stylesheet" href="design-tokens.css">
+<style>
+@font-face { font-family: Inter; src: url(typography/fonts/inter-latin.woff2); font-weight: 100 900 }
+@font-face { font-family: "Source Sans 3"; src: url(typography/fonts/source-sans-3-latin.woff2); font-weight: 200 900 }
+body { margin: auto; padding: 4vw; max-width: 1140px; font: 1rem/1.45 Inter, sans-serif; color: #1b2838; background: white }
+header, footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem }
+h1 { font-size: clamp(1.8rem,4vw,3rem); letter-spacing: -.045em; margin: .25rem 0 }
+select { font: inherit; padding: .6rem; border-radius: .5rem; margin-left: .4rem }
+main { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,20rem),1fr)); gap: 1rem; margin: 2rem 0 }
+article { padding: 1.6rem; border-radius: 1rem; background: var(--pb-art-paper); color: var(--pb-art-ink); display: flex; flex-direction: column }
+h2 { margin: 2rem 0 0; font: var(--pb-art-style) var(--pb-art-weight) 2.2rem/1.05 var(--pb-art-heading); letter-spacing: -.035em }
+p { font: 1.15rem/1.4 var(--pb-art-body); margin: 1rem 0 2rem }
+small { color: var(--pb-art-muted); font-weight: 650 }
+strong { background: var(--pb-art-accent); color: var(--pb-art-on-accent); padding: .5rem .8rem; border-radius: .5rem; align-self: start; margin-top: auto; font-size: .9rem }
+footer { background: var(--pb-screen-paper); color: var(--pb-screen-ink); padding: 1.3rem; border-radius: .7rem; margin-top: .6rem; font-weight: 650 }
+</style>
+<header>
+<div>Playbook RG / Design reference<h1>One question, six palettes</h1></div>
+<label>Typography <select id="font">
+<option value="modern">Modern</option><option value="editorial">Editorial</option>
+<option value="expressive">Expressive</option><option value="precise">Precise</option>
+</select></label>
+</header>
+<main data-pb-font="modern"></main>
+<template>
+  <article>
+    <small></small>
+    <h2>Does a losing streak change the odds?</h2>
+    <p>On a fair roulette wheel, each spin is independent. The last result has no effect on the next one.</p>
+    <strong>Game guide · Roulette</strong>
+  </article>
+</template>
+<h2 style="font: 700 1.4rem Inter, sans-serif">Product colors</h2>
+<script>
+const grid = document.querySelector('main');
+const font = document.querySelector('select');
+font.onchange = () => { grid.dataset.pbFont = font.value; };
+font.onchange();
+const palettes = {playbook:'Playbook', cobalt:'Cobalt', forest:'Courtside', ember:'Ember', plum:'Iris', mono:'Monochrome'};
+for (const [id, name] of Object.entries(palettes)) {
+  const card = document.querySelector('template').content.firstElementChild.cloneNode(true);
+  card.dataset.pbPalette = id;
+  card.querySelector('small').textContent = name;
+  grid.append(card);
+}
+for (const mode of ['light','dark']) {
+  const row = document.createElement('footer');
+  row.dataset.pbScreen = mode;
+  row.textContent = mode === 'light' ? 'Light' : 'Dark';
+  for (const name of ['Brand','Academy','Tools','Review']) {
+    const label = document.createElement('span');
+    label.textContent = name;
+    label.style.color = 'var(--pb-screen-' + name.toLowerCase() + '-text)';
+    row.append(label);
+  }
+  document.body.append(row);
+}
+</script>
+</html>

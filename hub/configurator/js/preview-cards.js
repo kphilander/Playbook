@@ -1,8 +1,9 @@
+import { currentDirection } from './gallery.js';
 /* preview-cards.js — The three always-live annotated preview cards
    (myth-buster, tier-2 support, co-brand helpline badge). */
 
 import { appState } from './state.js';
-import { lighten, darken, hexToRgb, rgbToHsl, contrastRatio } from './color-utils.js';
+import { lighten, darken, hexToRgb, rgbToHsl, contrastRatio, readableOn } from './color-utils.js';
 import { programName, updateWordmarkPreview, WORDMARK_WEIGHT, WORDMARK_TRACKING } from './wordmark.js';
 import { getTypeScale } from './css-export.js';
 import { TYPE_SCALE_PRESETS } from './data/type-scales.js';
@@ -93,9 +94,9 @@ export function updatePreview() {
     el.style.border = `1px solid ${n100}`;
     el.style.color = n300;
   });
-  document.querySelectorAll('.pv-card-tier2 .t2-footer-text').forEach(el => { el.style.color = n300; });
+  document.querySelectorAll('.pv-card-tier2 .t2-footer-text').forEach(el => { el.style.color = readableOn(n300, '#FFFFFF', 4.5); });
   document.querySelectorAll('.pv-card-tier2 .card-footer').forEach(el => { el.style.borderTop = `1px solid ${n100}`; });
-  document.querySelectorAll('.pv-card-tier2 .t2-helpline-number').forEach(el => { el.style.color = secondary; });
+  document.querySelectorAll('.pv-card-tier2 .t2-helpline-number').forEach(el => { el.style.color = readableOn(secondary, '#FFFFFF', 4.5); });
 
   document.querySelectorAll('.pv-badge .badge-text').forEach(el => { el.style.color = n300; });
   document.querySelectorAll('.pv-card .co-brand-divider').forEach(el => { el.style.background = n300; el.style.opacity = '0.4'; });
@@ -114,7 +115,7 @@ export function updatePreview() {
     el.style.fontFamily = `'${bodyFont}', sans-serif`;
   });
   document.querySelectorAll('.pv-card .card-logo, .pv-card .card-pillar, .pv-card .myth-label, .pv-card .myth-statement, .pv-card .stat-number, .pv-card .stat-unit, .pv-card-tier2 .t2-headline, .pv-card-tier2 .t2-helpline-channels, .pv-card-tier2 .t2-footer-text, .pv-badge .badge-logo').forEach(el => {
-    el.style.fontFamily = `'${headingFont}', sans-serif`;
+    el.style.fontFamily = el.closest('.pv-card-tier2') ? 'Inter, sans-serif' : `'${headingFont}', sans-serif`;
   });
   document.querySelectorAll('.pv-card .footer-helpline, .pv-card-tier2 .t2-helpline-number, .pv-card-tier2 .t2-qr-box, .pv-badge .badge-number').forEach(el => {
     el.style.fontFamily = `'${monoFont}', monospace`;
@@ -172,6 +173,7 @@ export function updatePreview() {
       if (img) { img.style.display = 'none'; }
       if (word) {
         word.textContent = name;
+        word.style.fontFamily = currentDirection() ? 'Inter, sans-serif' : '';
         word.style.display = '';
         word.style.fontWeight = WORDMARK_WEIGHT;
         word.style.letterSpacing = WORDMARK_TRACKING;
@@ -247,12 +249,12 @@ export function updateContrast() {
   const cSecondary = contrastRatio(primary, secondary);
   const elSecondary = document.getElementById('contrastSecondary');
   elSecondary.textContent = cSecondary.toFixed(1) + ':1';
-  elSecondary.className = 'contrast-badge ' + (cSecondary >= 3 ? 'contrast-pass' : 'contrast-fail');
+  elSecondary.className = 'contrast-badge ' + (cSecondary >= 4.5 ? 'contrast-pass' : 'contrast-fail');
 
   const cAccent = contrastRatio(accent, primary);
   const elAccent = document.getElementById('contrastAccent');
   elAccent.textContent = cAccent.toFixed(1) + ':1';
-  elAccent.className = 'contrast-badge ' + (cAccent >= 3 ? 'contrast-pass' : 'contrast-fail');
+  elAccent.className = 'contrast-badge ' + (cAccent >= 4.5 ? 'contrast-pass' : 'contrast-fail');
 
   const [ar, ag, ab] = hexToRgb(accent);
   const [, , accentLum] = rgbToHsl(ar, ag, ab);

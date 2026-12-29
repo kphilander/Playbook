@@ -1,5 +1,7 @@
 # Digital Pre-Roll Scripts
 
+**[Visual direction](../../visual-identity/adaptive.md)** · Keep the key message legible with audio off. Carry one palette from opening card to end card, with a stable caption panel over motion. Check the brightest frame and leave the contact visible. The fixed colors and fonts below describe classic examples.
+
 Production-ready scripts for {{PROGRAM_NAME}} YouTube and streaming pre-roll ads. 3 x 15-second pre-roll and 2 x 6-second bumper ads.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. First 5 seconds must work without sound (text overlay mandatory). Helpline as persistent text throughout. CTA links to content hub or quiz. See [application guidelines](../../brand-book/07-application-guidelines.md#digital-pre-roll) for digital video specs.

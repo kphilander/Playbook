@@ -1,5 +1,7 @@
 # Website Content Hub — Page Spec
 
+**[Visual direction](../../visual-identity/adaptive.md)** · Separate the product navigation from the editorial content. Use named screen accents for product navigation. A story can use its own gallery palette on a fixed surface. Test both screen themes and keyboard focus, especially where one surface meets another. The fixed colors and fonts below describe classic examples.
+
 Production-ready copy and layout spec for the {{PROGRAM_NAME}} content hub landing page. This is the central destination for all player education, tools, quizzes, and support resources.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. The content hub URL should be accessible from primary navigation — not buried in a footer submenu. See [application guidelines](../../brand-book/07-application-guidelines.md) for integration principles.

@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "craps",
-    "generated": "2026-07-30T16:14:53.017Z",
+    "generated": "2026-12-29T20:49:08.483Z",
     "version": "0.1.0",
     "source": "how-to-play/craps.md"
   },
@@ -45,7 +45,7 @@
     },
     "adaptation_status": "base",
     "adaptation_notes": "Currency: All examples use USD ($5 bet, $10 odds, etc.).\nReplace with local currency and recalculate.\nTable minimums: Vary by market. \"$5 minimum\" is US-centric.\nOdds multiples: 3-4-5x odds is common in the US. Other markets\nmay offer different maximums.\nTerminology: \"Don't pass\" and \"don't come\" are universal.\n\"Crapless craps\" variant exists in some markets.\n",
-    "last_updated": "2025-02-25T00:00:00.000Z"
+    "last_updated": "2026-12-29T00:00:00.000Z"
   },
   "sections": [
     {

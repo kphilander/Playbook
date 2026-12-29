@@ -6,7 +6,10 @@
   "description": "Playbook brand system \u2014 build pipeline driven by _brand.yml",
   "license": "CC0-1.0",
   "scripts": {
-    "generate": "npm run generate:tokens && npm run generate:tailwind && npm run generate:inject-css",
+    "test:adaptive": "node --test lib/adaptive.test.mjs",
+    "check:gallery": "node lib/check-gallery.mjs",
+    "generate:adaptive": "node lib/generate-adaptive.mjs",
+    "generate": "npm run generate:adaptive && npm run generate:tokens && npm run generate:tailwind && npm run generate:inject-css",
     "generate:tokens": "node lib/generate-tokens.mjs",
     "generate:tailwind": "node lib/generate-tailwind-theme.mjs",
     "generate:inject-css": "node lib/generate-inject-css.mjs",

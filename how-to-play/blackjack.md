@@ -27,12 +27,12 @@ adaptation_notes: |
   Insurance terminology: Universal concept but phrasing varies.
   6:5 vs 3:2: This distinction is universal but dollar examples
   need local currency.
-last_updated: 2025-02-25
+last_updated: 2026-12-29
 ---
 
 # How to Play: Blackjack
 
-Everything you need to know about blackjack — the rules, the decisions, and why basic strategy is the difference between the best odds in the casino and average ones. No fine print.
+Everything you need to know about blackjack — the rules, the decisions, and why basic strategy is the difference between the best odds in the casino and average ones.
 
 > **Operator note**: Rules vary by table, casino, and jurisdiction (number of decks, dealer stand rules, doubling restrictions, surrender availability). Verify specific rules and house edge calculations for your products before deploying. All copy follows {{PROGRAM_NAME}} Tier 1 voice (default Playbook voice).
 

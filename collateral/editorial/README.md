@@ -6,6 +6,10 @@ Offset is the default layout for the 58 text-led pieces in this edition. The hea
 
 The 12 Tier 2 support, pause, limit, reflective-summary and reactivation pieces use plain white surfaces, navy text and restrained green accents, following the [Tier 2 visual guide](../../visual-identity/tier-2/tier-2-visual-guide.md). The manifest records their tier. The support flap within the mixed brochure also uses Tier 2 styling; the other panels remain Tier 1. Routine tools, education and general reminders remain Tier 1 even when they carry a support footer.
 
+## Configured color treatments
+
+A configurator export with a matching `visual_direction` and `adaptive` palette restyles Offset surfaces. Dark sheets use the selected dark background with light ink. Emails use light surfaces. Type stays fitted to the master. Photos, compact layouts, support panels and reference renders retain their original treatment. Use [Studio](../studio/index.html) to explore other type and layout choices. Inspect the configured output, including QR codes, before distribution.
+
 ## Layout by format
 
 [The shared layout policy](offset-layout.json) defines the inset as a fraction of the usable width, after outside margins:

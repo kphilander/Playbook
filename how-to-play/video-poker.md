@@ -31,12 +31,12 @@ adaptation_notes: |
   information is prominently displayed. In others, it's not
   publicly disclosed. Adapt "check the paytable" tips accordingly.
   Strategy cards: Legal in most US casinos. Verify local rules.
-last_updated: 2026-03-05
+last_updated: 2026-12-29
 ---
 
 # How to Play: Video Poker
 
-Everything you need to know about video poker — the game where your choices actually change the math. No fine print.
+Everything you need to know about video poker — the game where your choices actually change the math.
 
 > **Operator note**: RTP percentages, paytable structures, and game variants vary by machine, software provider, and jurisdiction. Verify specific numbers for your products before deploying. All copy follows {{PROGRAM_NAME}} Tier 1 voice (default Playbook voice).
 

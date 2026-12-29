@@ -1,5 +1,7 @@
 # Playbook Illustration Reference
 
+Choose the [campaign palette](../adaptive.md) before drawing. Use ink for structure, a soft tint for context and a contrasting mark for the point of interest. Directly label each data series. At final size check meaningful shapes against adjacent colors at 3:1 or better. A light lime bar on pale paper needs an ink outline. The exact hex values below illustrate the classic treatment.
+
 > Canonical source: [`_brand.yml`](../../_brand.yml)
 > Visual reference: [`style-guide.html`](style-guide.html)
 > Related: [`icon-library.md`](../iconography/icon-library.md) (shared weight-contrast principle)
@@ -16,7 +18,7 @@ Playbook illustrations explain abstract concepts — odds, probability, house ed
 |----------|---------------|
 | **Approach** | Flat / semi-flat with subtle gradients; modern and clean |
 | **Line weight** | Dual stroke: 2px structural / 1px detail (matches icon system) |
-| **Color** | Brand palette only — Primary, Secondary, Accent + approved combos |
+| **Color** | Selected palette with verified foreground and surface pairs |
 | **Fills** | Solid brand colors or subtle linear gradients between approved pairs |
 | **Complexity** | Simple enough to read at small sizes; detailed enough to be engaging |
 | **Mood** | Confident, clear, smart — never cutesy, childish, or patronizing |
@@ -227,7 +229,7 @@ Illustrations are for data, concepts, and diagrams — never for depicting peopl
 
 ### Do
 
-- **Use brand palette exclusively** — every color in every illustration comes from the approved palette
+- **Use the selected palette consistently** and check its labels in grayscale
 - **Maintain weight-contrast** — 2px structure, 1px detail, consistent with icon system
 - **Start Y-axes at zero** — never truncate to exaggerate differences
 - **Label clearly** — assume zero domain knowledge from the viewer
@@ -238,7 +240,7 @@ Illustrations are for data, concepts, and diagrams — never for depicting peopl
 
 ### Don't
 
-- **Use colors outside the brand palette** — no arbitrary hues or tints
+- **Mix unrelated campaign and product colors** or use hue alone for meaning
 - **Create photorealistic illustrations** — stay flat and geometric
 - **Overcomplicate compositions** — one concept per illustration
 - **Use decorative elements without meaning** — every element should convey information

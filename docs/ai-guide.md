@@ -48,11 +48,17 @@ Keep frontmatter, item IDs, edition labels, source notes, placeholders, assumpti
 
 The [PlaybookRG website repository](https://github.com/kphilander/PlaybookRG) is a **separate source location**. Its [website package catalog](https://www.playbookrg.com/ai/website-catalog.json), [HTML page template](https://www.playbookrg.com/template/rg-page.html), [design gallery](https://www.playbookrg.com/adoption/), and [content API](https://www.playbookrg.com/api/index.json) are optional website resources. Inspect each package's source and dependencies before choosing it. The gallery implementation is in that separate repository's `components/adoption/design-preview.tsx`, `lib/adoption/design-gallery.ts`, and `app/adoption/styles/`.
 
+Compare the selected website design with the [14 gallery defaults](../_brand.yml) under `adaptive.designs`. Keep layout, imagery, voice, palette and type as separate choices. The configurator transfers the last two. Full page layouts live in the website gallery. For a new heading, use sentence case and omit a closing period. Keep source collections distinct when matching IDs.
+
 Website messages, game guides, and other content may be separately revised. If the user provides an AI brief, retain its named snapshot and conditions. Do not silently substitute website copy for repository copy or combine editions. Explain a conflict and get a source decision when it affects the task. If a website resource does not expose a commit or edition, record its URL and retrieval time and say the revision is unspecified.
 
 [Use with your AI](https://www.playbookrg.com/ai/) describes the optional read-only MCP connection. It is a convenience for retrieving public sources, not a requirement, installation instruction, or authorization to connect accounts. If already configured, keep returned revisions and follow pagination. Its `published/` content is the website edition. If unavailable, continue with public GitHub/raw reads; do not imply that reading a URL established a connection.
 
 ## 3. Adapt the selected source
+
+For new creative, use the [adaptive design guide](../visual-identity/adaptive.md). Choose a screen product accent or a gallery palette, then specify type, layout and image treatment. Explain how the choices serve the audience. Navy, emerald and orange are optional together. Preserve the selected edition when reproducing a template. For a redesign, label the adaptation and check the actual output, including support panels, text contrast and localized line breaks.
+
+For a visual handoff, include the palette key, heading and body treatment, layout, intended output and tested foreground/background pairs. Read the [contrast table](../visual-identity/color/adaptive-contrast.md). For Studio, select a registered [gallery skin](../collateral/template-system/gallery.mjs) and record the recipe. For an existing operator brief, preserve supplied branding and source editions. For Tier 2 use the [support treatment](../visual-identity/tier-2/tier-2-visual-guide.md) regardless of campaign style. Identify checks still needed for final crops and device themes.
 
 Use plain, specific, nonjudgmental language. Explain the game and the options available to the reader; do not promise winning, retention gains, or reduced harm. Preserve factual conditions even when shortening copy. Follow [voice and tone](../brand-book/04-voice-and-tone.md), [accessibility](../brand-book/06-accessibility.md), and [cultural adaptation](../brand-book/09-cultural-adaptation.md).
 

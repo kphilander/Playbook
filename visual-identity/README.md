@@ -1,5 +1,7 @@
 # Visual Identity
 
+[Choose a visual direction](adaptive.md) for new work. Pair a palette and type treatment with a layout that suits the message. Existing templates retain their defaults.
+
 Production-ready design assets and specifications for the Playbook brand system. Everything here is generated from or references [`_brand.yml`](../_brand.yml).
 
 ## Design Tokens

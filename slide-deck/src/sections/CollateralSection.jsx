@@ -139,7 +139,7 @@ export default function CollateralSection() {
         label="Collateral"
         title="44 deployable"
         titleAccent="templates"
-        subtitle="Campaign cards, posters, signage, email templates, player tools, and how-to-play guides. Click any item to view full-size."
+        subtitle="These are reference editions. For new work, choose a gallery direction in Studio and check the crop, line breaks and contrast. Keep support panels calm and direct."
       />
 
       {/* Digital touchpoints */}

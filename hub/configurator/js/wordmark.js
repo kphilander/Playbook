@@ -1,3 +1,4 @@
+import { currentDirection } from './gallery.js';
 /* wordmark.js — The wordmark preview tile.
  *
  * The wordmark is the program name set in one weight and one color
@@ -15,7 +16,7 @@ export function programName() {
 
 export function updateWordmarkPreview() {
   const name = programName();
-  const headingFont = document.getElementById('fontHeading').value;
+  const headingFont = currentDirection() ? 'Inter' : document.getElementById('fontHeading').value;
   const primary = document.getElementById('colorPrimary').value;
 
   const tile = document.getElementById('wordmarkPreview');

@@ -1,0 +1,286 @@
+{
+  "designs": {
+    "foundation": {
+      "name": "Foundation",
+      "palette": "playbook",
+      "font": "modern",
+      "voice": "peer",
+      "image": "table"
+    },
+    "editorial": {
+      "name": "Perspective",
+      "palette": "cobalt",
+      "font": "editorial",
+      "voice": "peer",
+      "image": "social"
+    },
+    "momentum": {
+      "name": "Matchday",
+      "palette": "forest",
+      "font": "precise",
+      "voice": "peer",
+      "image": "stadium"
+    },
+    "pulse": {
+      "name": "Toolkit",
+      "palette": "plum",
+      "font": "modern",
+      "voice": "peer",
+      "image": "none"
+    },
+    "everyday": {
+      "name": "Everyday",
+      "palette": "ember",
+      "font": "modern",
+      "voice": "peer",
+      "image": "everyday"
+    },
+    "fieldnotes": {
+      "name": "Fieldnotes",
+      "palette": "ember",
+      "font": "expressive",
+      "voice": "peer",
+      "image": "none"
+    },
+    "signal": {
+      "name": "Signal",
+      "palette": "cobalt",
+      "font": "precise",
+      "voice": "peer",
+      "image": "none"
+    },
+    "common": {
+      "name": "Common Room",
+      "palette": "forest",
+      "font": "editorial",
+      "voice": "elder",
+      "image": "venue"
+    },
+    "index": {
+      "name": "Index",
+      "palette": "mono",
+      "font": "editorial",
+      "voice": "peer",
+      "image": "none"
+    },
+    "afterhours": {
+      "name": "After Hours",
+      "palette": "ember",
+      "font": "editorial",
+      "voice": "peer",
+      "image": "evening"
+    },
+    "sideline": {
+      "name": "Sideline",
+      "palette": "forest",
+      "font": "expressive",
+      "voice": "peer",
+      "image": "arrival"
+    },
+    "daylight": {
+      "name": "Daylight",
+      "palette": "cobalt",
+      "font": "modern",
+      "voice": "peer",
+      "image": "courtyard"
+    },
+    "openair": {
+      "name": "Open Air",
+      "palette": "mono",
+      "font": "editorial",
+      "voice": "elder",
+      "image": "coast"
+    },
+    "gather": {
+      "name": "Gather",
+      "palette": "ember",
+      "font": "editorial",
+      "voice": "peer",
+      "image": "cafe"
+    }
+  },
+  "directions": {
+    "playbook": {
+      "name": "Foundation",
+      "font": "modern"
+    },
+    "cobalt": {
+      "name": "Perspective",
+      "font": "editorial"
+    },
+    "forest": {
+      "name": "Matchday",
+      "font": "precise"
+    },
+    "ember": {
+      "name": "Fieldnotes",
+      "font": "expressive"
+    },
+    "plum": {
+      "name": "Toolkit",
+      "font": "modern"
+    },
+    "mono": {
+      "name": "Index",
+      "font": "editorial"
+    }
+  },
+  "palettes": {
+    "playbook": {
+      "name": "Playbook",
+      "paper": "#F4F7F8",
+      "surface": "#FFFFFF",
+      "ink": "#1B2838",
+      "muted": "#4B5D6C",
+      "accent": "#10B981",
+      "onAccent": "#0F1923",
+      "dark": "#1B2838",
+      "onDark": "#FFFFFF",
+      "soft": "#DCEFE9"
+    },
+    "cobalt": {
+      "name": "Cobalt",
+      "paper": "#F0F4FF",
+      "surface": "#FFFFFF",
+      "ink": "#172C5A",
+      "muted": "#4D5C79",
+      "accent": "#2459D1",
+      "onAccent": "#FFFFFF",
+      "dark": "#172C5A",
+      "onDark": "#FFFFFF",
+      "soft": "#D9E5FF"
+    },
+    "forest": {
+      "name": "Courtside",
+      "paper": "#F3F6EA",
+      "surface": "#FFFFFF",
+      "ink": "#183C32",
+      "muted": "#4C625A",
+      "accent": "#D8EE79",
+      "onAccent": "#183C32",
+      "dark": "#183C32",
+      "onDark": "#FFFFFF",
+      "soft": "#E5ECCF"
+    },
+    "ember": {
+      "name": "Ember",
+      "paper": "#FFF4EC",
+      "surface": "#FFFFFF",
+      "ink": "#4B241F",
+      "muted": "#71534D",
+      "accent": "#FF835F",
+      "onAccent": "#4B241F",
+      "dark": "#4B241F",
+      "onDark": "#FFFFFF",
+      "soft": "#F9DDCC"
+    },
+    "plum": {
+      "name": "Iris",
+      "paper": "#F6F3FF",
+      "surface": "#FFFFFF",
+      "ink": "#32215D",
+      "muted": "#645777",
+      "accent": "#CABAFA",
+      "onAccent": "#32215D",
+      "dark": "#32215D",
+      "onDark": "#FFFFFF",
+      "soft": "#E9E2FA"
+    },
+    "mono": {
+      "name": "Monochrome",
+      "paper": "#F3F3F1",
+      "surface": "#FFFFFF",
+      "ink": "#222422",
+      "muted": "#575B56",
+      "accent": "#DDE1D9",
+      "onAccent": "#222422",
+      "dark": "#222422",
+      "onDark": "#FFFFFF",
+      "soft": "#E9EBE5"
+    }
+  },
+  "fonts": {
+    "modern": {
+      "heading": "Inter",
+      "body": "Source Sans 3",
+      "weight": 650,
+      "italic": false
+    },
+    "editorial": {
+      "heading": "Georgia",
+      "body": "Source Sans 3",
+      "weight": 400,
+      "italic": false
+    },
+    "expressive": {
+      "heading": "Georgia",
+      "body": "Inter",
+      "weight": 400,
+      "italic": true
+    },
+    "precise": {
+      "heading": "Inter",
+      "body": "Inter",
+      "weight": 800,
+      "italic": false
+    }
+  },
+  "screen": {
+    "paper": [
+      "#f5f5fa",
+      "#0f1923"
+    ],
+    "card": [
+      "#ffffff",
+      "#1b2838"
+    ],
+    "ink": [
+      "#1b2838",
+      "#f5f5fa"
+    ],
+    "body": [
+      "#3d4a5c",
+      "#c3cdd9"
+    ],
+    "muted": [
+      "#5e6b7e",
+      "#a4b1be"
+    ],
+    "line": [
+      "#d8dde7",
+      "#304254"
+    ],
+    "brand-text": [
+      "#047857",
+      "#10b981"
+    ],
+    "brand-wash": [
+      "#e4f4ed",
+      "#0c2a21"
+    ],
+    "academy-text": [
+      "#a02d5d",
+      "#ff8dbb"
+    ],
+    "academy-wash": [
+      "#faeaf1",
+      "#2a141f"
+    ],
+    "tools-text": [
+      "#0369a1",
+      "#38bdf8"
+    ],
+    "tools-wash": [
+      "#e3f1fb",
+      "#0f2333"
+    ],
+    "review-text": [
+      "#4553a8",
+      "#a3b2ff"
+    ],
+    "review-wash": [
+      "#e5e9fc",
+      "#1a2138"
+    ]
+  }
+}

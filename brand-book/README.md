@@ -1,5 +1,7 @@
 # Brand Book
 
+For a new design, start with [visual directions](../visual-identity/adaptive.md). For an existing item, check its edition and preserve the master. The classic colors and dimensions in the chapters describe that treatment. Logo integrity, support access, readability and market review apply to every treatment.
+
 The complete brand guidelines for Playbook, organized as 10 sequential chapters. Start with the introduction and read in order, or jump to the chapter you need.
 
 ## Chapters

@@ -1,6 +1,10 @@
 # Color
 
+[Choose a visual direction](../adaptive.md) for new work. Pair a palette and type treatment with a layout that suits the message. Existing templates retain their defaults.
+
 Color specification and accessibility documentation for the Playbook brand palette.
+
+For new work consult the [generated gallery and screen matrix](adaptive-contrast.md). The classic matrix below covers the original palette.
 
 ## Documents
 

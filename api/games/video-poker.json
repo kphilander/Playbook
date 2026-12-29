@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "video-poker",
-    "generated": "2026-07-30T16:14:53.017Z",
+    "generated": "2026-12-29T20:49:08.483Z",
     "version": "0.1.0",
     "source": "how-to-play/video-poker.md"
   },
@@ -45,7 +45,7 @@
     },
     "adaptation_status": "base",
     "adaptation_notes": "Currency: All examples use USD ($1/credit, $100 wallet example).\nReplace with local currency and recalculate round numbers.\nGame naming: \"Video poker\" is universal. Some markets group it\nwith slot machines or electronic gaming machines (EGMs).\nVariant naming: Jacks or Better, Deuces Wild, etc. are\ninternationally consistent.\nPaytable availability: In some jurisdictions, paytable/RTP\ninformation is prominently displayed. In others, it's not\npublicly disclosed. Adapt \"check the paytable\" tips accordingly.\nStrategy cards: Legal in most US casinos. Verify local rules.\n",
-    "last_updated": "2026-03-05T00:00:00.000Z"
+    "last_updated": "2026-12-29T00:00:00.000Z"
   },
   "sections": [
     {

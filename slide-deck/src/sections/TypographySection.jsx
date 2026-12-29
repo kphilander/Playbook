@@ -23,7 +23,7 @@ export default function TypographySection() {
       <SectionHeading
         label="Visual Identity"
         title="Typography"
-        subtitle="Three font families with distinct roles: Inter for authority, Source Sans 3 for readability, Source Code Pro for precision."
+        subtitle="Modern pairs Inter with Source Sans 3. Editorial uses Georgia for headings. Expressive adds italic Georgia over Inter body copy. Precise uses bold Inter. Keep numbers and helplines clear in Source Code Pro."
       />
 
       {/* Font families */}

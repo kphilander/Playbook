@@ -1,5 +1,7 @@
 # Tri-Fold Brochure — A4/Letter
 
+**[Visual direction](../../visual-identity/adaptive.md)** · Choose a type treatment before fitting the folds. Keep the question and its answer together on a panel. Give the support panel a separate light surface and test the folded piece at actual size. The fixed colors and fonts below describe classic examples.
+
 6-panel tri-fold brochure spec for {{PROGRAM_NAME}}. Designed for land-based venue distribution: info centers, reception desks, player services counters.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. Print at CMYK. Ensure QR codes are tested before print runs. See [application guidelines](../../brand-book/07-application-guidelines.md#print-applications) for print design rules.

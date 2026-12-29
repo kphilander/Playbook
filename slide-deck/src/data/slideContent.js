@@ -219,12 +219,12 @@ export const photographyDonts = [
 
 export const taglineSystem = {
   open: [
-    'Here\'s how it actually works.',
-    'No fine print. Just facts.',
-    'Every game has math. Here\'s yours.',
+    'Here\'s how it actually works',
+    'Plain facts about each game, with nothing buried in fine print',
+    'The math behind the games you play',
   ],
   social: [
-    'Share the facts.',
+    'Share the facts',
     'Challenge your friends.',
     'The best players know the game.',
   ],
@@ -234,7 +234,7 @@ export const sampleRewrites = [
   {
     label: 'Deposit limit',
     before: '"Players may elect to establish voluntary deposit restriction parameters via account settings."',
-    after: '"Set your deposit limit. It takes 10 seconds. Go on, we\'ll wait."',
+    after: '"Choose a deposit limit in your account settings."',
   },
   {
     label: 'Session awareness',

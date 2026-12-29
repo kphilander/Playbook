@@ -21,6 +21,17 @@ Playbook takes the opposite approach: **integration over isolation**.
 
 ---
 
+## Choose a treatment by task
+
+| Task | Starting direction | Keep visible |
+|---|---|---|
+| Explain a probability | Matchday or Signal, bold heading and direct labels | Assumptions and units beside the figure |
+| Tell a story | Perspective or Fieldnotes, short heading and a separate reading area | The practical next step at the end of the story |
+| Navigate a product | Paper and card with the product text color | Product name, focus state and a text label |
+| Find help | The [support treatment](../visual-identity/tier-2/tier-2-visual-guide.md) in every direction | Contact details and alternatives before any decoration |
+
+For a new adaptation, [choose a direction](../visual-identity/adaptive.md) and carry its hierarchy and type through the campaign. The exact colors in the channel examples describe the classic edition. Use the original specifications when reproducing it.
+
 ## General principles
 
 ### 1. Equal design investment
@@ -160,7 +171,7 @@ Never invert this hierarchy. The support action always comes first. Context expl
 When a player moves from standard content (Tier 1) to a support context (Tier 2), the visual transition should be deliberate:
 
 - Background shifts from brand colors to white
-- Accent color shifts from orange to emerald
+- Campaign decoration gives way to a single, clearly labeled support action
 - Typography weight increases for body text (improved readability under stress)
 - Layout simplifies — single column, fewer elements per screen
 - Playful brand elements (illustrations, mascots, decorative patterns) are removed entirely

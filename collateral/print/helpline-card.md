@@ -1,5 +1,7 @@
 # Helpline Card — Business Card Format
 
+**[Visual direction](../../visual-identity/adaptive.md)** · For a support placement, use the Tier 2 variant below. Use a light surface, dark contact text, a single rule and a verified local service. Check the number at actual size and test the QR code after printing. The fixed colors and fonts below describe classic examples.
+
 Standard business card spec for {{PROGRAM_NAME}} helpline distribution. Designed to be given by staff, left at info centers, and available at support desks.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. Helpline number must be the most prominent element on both sides. See [application guidelines](../../brand-book/07-application-guidelines.md#print-applications) for print design rules.

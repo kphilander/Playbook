@@ -186,7 +186,10 @@ Conduct a comprehensive brand audit annually, or when onboarding a new operator.
 
 #### Identity
 - [ ] Logo is used in an approved layout and minimum size
-- [ ] Color palette matches `_brand.yml` configuration
+- [ ] Record the edition, design direction, palette, type, channel and owner. For an operator override, record the actual colors and fonts.
+- [ ] Compare the final artifact with its [selected pairs](../visual-identity/color/adaptive-contrast.md) and verify overlays, audience, locale, device theme and contact details.
+- [ ] Compare the pinned website revision with the next proposed revision. Review the gallery and product colors separately. Regenerate, test and review a representative export before adopting changes.
+- [ ] Preserve existing masters and label adaptations. Record who reviewed the new work and which decisions remain open.
 - [ ] Typography uses specified font families and weights
 - [ ] Iconography follows the 2px stroke, rounded-cap style
 

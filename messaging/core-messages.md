@@ -25,12 +25,12 @@ adaptation_notes: |
   Humor: Several messages use irreverent tone. Warm/understated
   profiles need rewrites for messages like S-1 ("Share this with
   the friend who thinks they have a 'system'").
-last_updated: 2025-02-25
+last_updated: 2026-12-29
 ---
 
 # Core Messages
 
-Jurisdiction-agnostic messages organized by use case, ready to deploy at any touchpoint. Each message is tagged with its pillar, tone register, tier, and maximum character count.
+Draft messages organized by use case. Confirm that claims about features, cost, confidentiality and service availability apply in the target market before using them. Each message is tagged with its pillar, tone register, tier, and maximum character count.
 
 > **Operator note**: Replace `{{PROGRAM_NAME}}`, `{{HELPLINE_NUMBER}}`, and `{{MIN_AGE}}` with your values from `_brand.yml`. All messages are Tier 1 unless marked Tier 2. Verify regulatory compliance messages against your jurisdiction requirements before deploying.
 
@@ -56,9 +56,9 @@ Expanded from the Level 2 message hierarchy in the [messaging framework](../bran
 | # | Message | Context | Tone | Tier | Max chars |
 |---|---|---|---|---|---|
 | O-1 | "The house edge on blackjack is 0.5%. On slots, it's 2–15%. On American roulette, it's 5.26%. Now you know." | Campaign headline, landing page lead | Confident / Informative | 1 | 120 |
-| O-2 | "Every game has a house edge. It's how the business works. Knowing the edge helps you pick your games and set your budget." | Educational content intro, game guides | Confident / Informative | 1 | 140 |
-| O-3 | "No fine print. Just the real numbers behind the games you play." | Hero banner, campaign tagline support | Confident / Informative | 1 | 70 |
-| O-4 | "The odds are public information. We just make them interesting." | Social media, content hub intro | Playful / Witty | 1 | 65 |
+| O-2 | "Every game has a house edge, because that's how the business works. Knowing the edge helps you pick your games and set your budget." | Educational content intro, game guides | Confident / Informative | 1 | 140 |
+| O-3 | "These are the real numbers behind the games you play, with nothing buried in fine print." | Hero banner, campaign tagline support | Confident / Informative | 1 | 88 |
+| O-4 | "The odds are public information, and our job is to make them interesting." | Social media, content hub intro | Playful / Witty | 1 | 73 |
 
 ### Social — Shareable knowledge
 
@@ -67,14 +67,14 @@ Expanded from the Level 2 message hierarchy in the [messaging framework](../bran
 | S-1 | "Share this with the friend who thinks they have a 'system.'" | Social media hook, quiz share prompt | Playful / Witty | 1 | 65 |
 | S-2 | "The best players know the game. Now you can too." | Community content, social proof | Confident / Informative | 1 | 55 |
 | S-3 | "How well do you really know the odds? There's one way to find out." | Quiz promotion, social engagement | Playful / Witty | 1 | 75 |
-| S-4 | "Facts worth sharing. Knowledge worth having." | Content hub header, newsletter intro | Confident / Informative | 1 | 50 |
+| S-4 | "This is information worth having for yourself and worth sharing with others." | Content hub header, newsletter intro | Confident / Informative | 1 | 76 |
 
 ### Tools — Features that work for you
 
 | # | Message | Context | Tone | Tier | Max chars |
 |---|---|---|---|---|---|
 | T-1 | "Deposit limits take 10 seconds to set. It's like a seatbelt for your bankroll — you set it once and it works in the background." | Feature promotion, tool onboarding | Confident / Informative | 1 | 130 |
-| T-2 | "Your tools. Your limits. Your call." | Account settings header, feature overview | Confident / Informative | 1 | 40 |
+| T-2 | "The tools and the limits are yours, and so is the decision about how to use them." | Account settings header, feature overview | Confident / Informative | 1 | 81 |
 | T-3 | "Set your budget before you play. It's the one decision that makes every other decision easier." | Deposit flow, onboarding | Warm / Direct | 1 | 100 |
 | T-4 | "Play stats, session history, spending patterns — it's all in your dashboard. No surprises." | Activity dashboard promotion | Confident / Informative | 1 | 100 |
 
@@ -83,7 +83,7 @@ Expanded from the Level 2 message hierarchy in the [messaging framework](../bran
 | # | Message | Context | Tone | Tier | Max chars |
 |---|---|---|---|---|---|
 | H-1 | "Need to talk? Free, confidential, 24/7. {{HELPLINE_NUMBER}}" | Helpline display, all touchpoints | Warm / Direct | 2 | 60 |
-| H-2 | "Free, confidential support — for any question about gambling. No judgment. Ever." | Support page header, help section | Warm / Direct | 2 | 80 |
+| H-2 | "Free, confidential support — for any question about gambling. No one will ever judge you for asking." | Support page header, help section | Warm / Direct | 2 | 100 |
 | H-3 | "You can pause your account for as long as you need. Here's how." | Self-exclusion entry point | Warm / Direct | 2 | 65 |
 | H-4 | "Support is one tap away. Whenever you're ready." | Footer, persistent help link | Warm / Direct | 2 | 50 |
 
@@ -177,7 +177,7 @@ Timed messages for cultural moments when gambling conversation peaks naturally. 
 
 | # | Event | Message | Tone | Tier | Max chars |
 |---|---|---|---|---|---|
-| SE-1 | Super Bowl / Championship final | "Big game coming up. Know the odds before you place the bet — here's how the lines actually work." | Confident / Informative | 1 | 100 |
+| SE-1 | Super Bowl / Championship final | "With a big game coming up, know the odds before you place the bet. Here's how the lines actually work." | Confident / Informative | 1 | 102 |
 | SE-2 | March Madness / Tournament season | "Bracket season is here. Before you fill yours out, here's what the math says about your chances." | Playful / Witty | 1 | 100 |
 | SE-3 | World Cup / International tournament | "The whole world is watching. Here's what you should know about betting on the beautiful game." | Confident / Informative | 1 | 100 |
 | SE-4 | Racing events (Derby, Grand National) | "Big race day? Know your odds. A 10/1 shot means exactly what it says — here's the breakdown." | Confident / Informative | 1 | 95 |

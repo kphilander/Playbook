@@ -1,5 +1,7 @@
 # Digital Display Specs
 
+**[Visual direction](../../visual-identity/adaptive.md)** · Use a short Precise heading and a high-contrast reading area for a distant screen. Crop portrait and landscape independently. Test the smallest line at the farthest intended viewing position and repeat the check under venue lighting. The fixed colors and fonts below describe classic examples.
+
 Content and scheduling specs for {{PROGRAM_NAME}} digital signage. Covers landscape and portrait orientations with a 4-screen content rotation.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. See [application guidelines](../../brand-book/07-application-guidelines.md#environmental-applications) for placement rules. See [`render/display-landscape-6a.html`](../render/display-landscape-6a.html) for the HTML template render.

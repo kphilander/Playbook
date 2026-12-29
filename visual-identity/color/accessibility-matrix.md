@@ -1,5 +1,7 @@
 # Playbook Color Accessibility Contrast Matrix
 
+This reference covers the classic palette. See the [adaptive contrast matrix](adaptive-contrast.md) for gallery artwork, product colors and both screen modes.
+
 > WCAG 2.1 contrast ratio analysis for the Playbook brand palette.
 > All ratios calculated using the relative luminance formula with linearized sRGB values.
 >
@@ -388,15 +390,14 @@ These pairings correspond to the `color.semantic` mappings in `_brand.yml`.
 
 These pairings fail WCAG AA for both normal and large text (ratio < 3.0:1) and must never be used.
 
-### Critical failures in current `_brand.yml` semantic mappings
+### Classic pairings to avoid
 
-| Pairing                              | Ratio  | Issue                                              |
-|--------------------------------------|--------|-----------------------------------------------------|
-| Secondary `#10B981` on White         | 1.91:1 | **Link text is invisible to low-vision users**       |
-| Secondary `#10B981` on Neutral 50    | 1.76:1 | **Link text on default background fails entirely**   |
-| Secondary Dark `#047857` on Neutral 50| 2.78:1 | **Link hover state still fails**                    |
-| White on Accent `#FF6B35`            | 2.84:1 | **Primary CTA button text is unreadable**            |
-| White on Secondary `#10B981`         | 1.91:1 | **Secondary CTA button text is unreadable**          |
+| Pairing | Contrast | Alternative |
+|---|---|---|
+| Bright emerald on white | 2.54:1 | Deep emerald on white |
+| Bright emerald on near-white paper | 2.33:1 | Deep emerald on paper |
+| White on orange | 2.84:1 | Navy on orange |
+| White on bright emerald | 2.54:1 | Navy on emerald |
 
 ### Other dangerous pairings to never use
 
@@ -450,7 +451,7 @@ cta_primary_text: "primary"  # 5.26:1 -- passes AA
 
 ### 9.3 Secondary CTA Button: `cta_secondary_bg` / `cta_secondary_text`
 
-**Problem:** White text on Secondary (`#10B981`) = 1.91:1. Fails all WCAG thresholds.
+**Problem:** White text on Secondary (`#10B981`) = 2.54:1. Fails all WCAG thresholds.
 
 **Recommended fix:**
 - Swap to **dark text on Secondary background**:
@@ -538,9 +539,7 @@ divider: "neutral_100"       # Decorative only, no contrast requirement
 | `cta_secondary_text` | `primary`          | 5.88:1 on secondary  | AA ✓   |
 | `border`             | `neutral_500`      | 5.13:1               | ✓ (UI 3:1) |
 
-> **Note:** Bright emerald (`secondary`, `#10B981`) remains a large-text/UI color on light
-> backgrounds (2.54:1 — decorative and large elements only). Use `secondary_dark` for any
-> emerald text on light; on dark backgrounds use `secondary` or `secondary_light`.
+> Bright emerald on white measures 2.54:1. Reserve it for decoration or a fill with dark text and a visible boundary. For text, icons and control boundaries on white, use deep emerald. On navy, bright emerald works for text.
 
 ---
 

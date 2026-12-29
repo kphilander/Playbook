@@ -35,8 +35,8 @@ All text and interactive elements must meet these minimum contrast ratios:
 
 | Element type | Minimum ratio | Standard |
 |---|---|---|
-| Normal text (under 18px / under 14px bold) | **4.5:1** | WCAG 2.1 AA |
-| Large text (18px+ / 14px+ bold) | **3:1** | WCAG 2.1 AA |
+| Normal text (below the large-text thresholds) | **4.5:1** | WCAG 2.1 AA |
+| Large text (24 CSS px or 18.67 CSS px bold and above) | **3:1** | WCAG 2.1 AA |
 | UI components (buttons, form fields, icons) | **3:1** | WCAG 2.1 AA |
 | Critical content (helpline numbers, support links) | **7:1** | WCAG 2.1 AAA (recommended) |
 
@@ -209,19 +209,14 @@ Always test with at least two screen readers (VoiceOver + NVDA recommended). Dif
 - **Font support**: Use Noto Sans as fallback for non-Latin scripts
 - **Number formatting**: Adapt decimal separators, thousands separators, and currency symbols per locale
 
-### Critical accessibility findings
+### Verify the chosen direction
 
-The `visual-identity/color/accessibility-matrix.md` audit identified five critical failures in the default semantic color mappings. These must be addressed before deployment.
+Use the [classic matrix](../visual-identity/color/accessibility-matrix.md) for existing templates and the [adaptive matrix](../visual-identity/color/adaptive-contrast.md) for gallery and product pairs. These cover solid colors. Check overlays, focus rings, visited links, hover states, forced colors and photos in the final composition.
 
-| Finding | Issue | Impact | Fix |
-|---|---|---|---|
-| Link text on light backgrounds | Secondary (#10B981) on white = 1.91:1 | Links invisible to low-vision users | Use Primary Light (#2A3F56) for links on light backgrounds |
-| Link hover on light backgrounds | Secondary Dark (#047857) on Neutral 50 = 2.78:1 | Hover state still fails AA | Use Primary (#1B2838) for hover |
-| Primary CTA button | White on Accent (#FF6B35) = 2.84:1 | CTA button text unreadable | Use Primary (#1B2838) text on Accent background |
-| Secondary CTA button | White on Secondary (#10B981) = 1.91:1 | Button text unreadable | Use Primary text on Secondary background |
-| Form borders | Neutral 300 (#A8A8C0) on White = 2.33:1 | Form inputs invisible (SC 1.4.11) | Use Neutral 500 (#6B6B8A) for form borders |
+On white, use deep emerald (#047857) for classic links and underline them. Bright emerald (#10B981) gives only 2.54:1 against white. For classic emerald and orange buttons use navy text. For gallery buttons use the matching on-accent value. A pale button may still need a dark outline against paper.
 
-These fixes are incorporated in the recommended `_brand.yml` changes in the accessibility matrix. Operators who customize colors must run their own contrast audit. See `visual-identity/color/accessibility-matrix.md` for the full matrix and all approved color pairings.
+At 200% text zoom, verify that the next step and contact route remain readable. In a language with longer labels, let the layout grow before reducing type size. Test each support panel at its own background color.
+
 
 ---
 

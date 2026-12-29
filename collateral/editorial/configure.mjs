@@ -9,6 +9,29 @@ export async function configureEditorial(page, html, brand, jurisdiction, subReg
   for(const key of ['PROGRAM_URL','HELPLINE_WEBSITE','CHAT_URL','LIMITS_URL','SELF_EXCLUSION_URL','EMAIL_PREFERENCES_URL'])tokens['{{'+key+'}}']=web(tokens['{{'+key+'}}']);
   tokens['{{TEXT_NUMBER}}']=String(tokens['{{TEXT_NUMBER}}']||'').replace(/^text\s+/i,'');
   await page.setContent(html,{waitUntil:'load'});
+  // Offset masters have fixed line boxes. Change surface roles only, keeping
+  // the fitted type, photographic overlays and nested support panels intact.
+  if (brand.visual_direction) {
+    const palette = brand.adaptive?.palettes?.[brand.visual_direction];
+    if (!palette) throw new Error('Unknown visual_direction: ' + brand.visual_direction);
+    await page.evaluate(({id, p}) => {
+      const sheet = document.querySelector('main[data-layout="offset"][data-resource-tier="1"]');
+      if (!sheet) return;
+      const light = sheet.classList.contains('email-sheet');
+      const accent = light ? (p.onAccent === '#FFFFFF' ? p.accent : p.ink)
+        : (p.onAccent === '#FFFFFF' ? p.soft : p.accent);
+      const roles = {
+        'color-primary': light ? p.surface : p.dark,
+        'color-primary-dark': light ? p.paper : p.dark,
+        'surface-ink': light ? p.ink : p.onDark,
+        'surface-ink-muted': light ? p.muted : p.soft,
+        'color-accent': accent,
+        'color-secondary': accent,
+      };
+      for (const [name, value] of Object.entries(roles)) sheet.style.setProperty('--pb-' + name, value);
+      sheet.dataset.visualDirection = id;
+    }, {id: brand.visual_direction, p: palette});
+  }
   const needed=await page.evaluate(()=>[...document.querySelectorAll('[data-qr-field]')].map(e=>e.getAttribute('data-qr-field')));
   const qrs={};
   for(const key of new Set(needed)){

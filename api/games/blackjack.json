@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "blackjack",
-    "generated": "2026-07-30T16:14:53.017Z",
+    "generated": "2026-12-29T20:49:08.483Z",
     "version": "0.1.0",
     "source": "how-to-play/blackjack.md"
   },
@@ -45,7 +45,7 @@
     },
     "adaptation_status": "base",
     "adaptation_notes": "Currency: All examples use USD ($10 bet, $15 vs $12 payouts, etc.).\nReplace with local currency and recalculate.\nSide bet naming: \"Perfect Pairs,\" \"21+3\" may differ by market.\nInsurance terminology: Universal concept but phrasing varies.\n6:5 vs 3:2: This distinction is universal but dollar examples\nneed local currency.\n",
-    "last_updated": "2025-02-25T00:00:00.000Z"
+    "last_updated": "2026-12-29T00:00:00.000Z"
   },
   "sections": [
     {

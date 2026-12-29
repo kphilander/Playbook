@@ -755,7 +755,18 @@
       .icon-cell img { filter: none !important; }
       a { color: inherit; text-decoration: none; }
     }
-  </style>
+    .directions { margin: 24px 0 56px; }
+  .directions p { max-width: 66ch; margin: 16px 0 24px; line-height: 1.6; }
+  .direction-options, #productPairs > div { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .direction-options select { font: inherit; padding: 8px; border-radius: 6px; color: #1B2838; background: white; }
+  .direction-options a { color: inherit; text-decoration: underline; }
+  #artExample { padding: clamp(22px,5vw,58px); border-radius: 18px; margin: 22px 0; }
+  #artExample strong { display: block; font-size: clamp(32px,5vw,62px); line-height: 1.05; max-width: 19ch; letter-spacing: -.035em; margin-top: 32px; }
+  #artExample p { font-size: 19px; max-width: 48ch; color: inherit; }
+  #artTag { display: inline-block; border-radius: 8px; padding: 8px 14px; font-weight: 650; }
+  #artName, #artRoles { font: 600 14px/1.5 Inter, sans-serif; }
+  #productPairs > div { padding: 18px; justify-content: space-around; font-weight: 700; }
+</style>
 </head>
 <body>
 
@@ -822,7 +833,7 @@
   <span class="section-num">01</span>
   <div class="section-header"><h2>Logo System</h2></div>
   <p class="section-lead">
-    The Playbook wordmark is one word, one weight — <strong style="color:var(--heading-color)">Inter 700</strong>, tight tracking, single color. The symbol tile carries the brand emerald. Ten variants ensure it works on any background.
+    The Playbook RG wordmark uses one weight — <strong style="color:var(--heading-color)">Inter 700</strong>, tight tracking, single color. The symbol tile carries the brand emerald. Ten variants ensure it works on any background.
   </p>
 
   <div class="sub-label">Horizontal</div>
@@ -924,10 +935,31 @@
   <span class="section-num">02</span>
   <div class="section-header"><h2>Color</h2></div>
   <p class="section-lead">
-    Three-tone system: <strong style="color:var(--heading-color)">deep navy</strong> for trust, <strong style="color:var(--teal-dark)">emerald</strong> for action, <strong style="color:var(--orange)">bold orange</strong> for attention. All combinations are WCAG AA compliant.
+    Choose colors and type for the reading task. Keep the supplied mark, a clear reading order and a visible route to support. Start with one question and compare how it reads across treatments.
   </p>
 
-  <div class="sub-label">Core Palette</div>
+  <div class="directions">
+    <div class="direction-options">
+      <label>Website example <select id="artDesign"></select></label>
+      <label>Palette <select id="artPalette"></select></label>
+      <label>Typography <select id="artFont"></select></label>
+      <a id="configureDirection" href="../configurator/">Open in configurator →</a>
+    </div>
+    <div id="artExample" aria-live="polite">
+      <span id="artName"></span>
+      <strong>Does a losing streak change the odds?</strong>
+      <p>Each spin of a fair roulette wheel is independent. The last result has no effect on the next one.</p>
+      <span id="artTag">Roulette · Game guide</span>
+    </div>
+    <p id="artRoles"></p>
+    <p>Use a bold question for a short lesson, a serif heading for a feature or a quiet panel beside a photo. Keep support pages calm, light and easy to scan. The configurator receives your palette and type together. Explore full layouts, imagery and voice in the <a id="siteExample" href="https://www.playbookrg.com/adoption/">website gallery</a>.</p>
+    <div class="sub-label">Product interfaces</div>
+    <p>Product colors help readers tell sections apart. Use the name alongside the color. These examples show text on a light and a dark canvas.</p>
+    <div id="productPairs"></div>
+  </div>
+  <script src="assets/directions.js"></script>
+  <script defer src="directions.js"></script>
+  <div class="sub-label">Classic palette · existing templates</div>
   <div class="grid-5 mb-48">
     <div class="swatch"><div class="swatch-color" style="background:#1B2838;"></div><div class="swatch-info"><div class="swatch-name">Navy</div><div class="swatch-hex">#1B2838</div><div class="swatch-role">Primary &middot; backgrounds, trust</div></div></div>
     <div class="swatch"><div class="swatch-color" style="background:#10B981;"></div><div class="swatch-info"><div class="swatch-name">Emerald</div><div class="swatch-hex">#10B981</div><div class="swatch-role">Action &middot; CTAs, links, accents</div></div></div>
@@ -951,12 +983,12 @@
   <div class="mt-48">
     <div class="sub-label">Contrast Preview &mdash; WCAG AA</div>
     <div class="contrast-grid">
-      <div class="contrast-cell" style="background:#1B2838;color:#10B981;">Emerald on Navy<div class="contrast-aa">AA &check; 7.2:1</div></div>
-      <div class="contrast-cell" style="background:#1B2838;color:#FFFFFF;">White on Navy<div class="contrast-aa">AA &check; 14.5:1</div></div>
-      <div class="contrast-cell" style="background:#1B2838;color:#FF6B35;">Orange on Navy<div class="contrast-aa">AA &check; 5.1:1</div></div>
-      <div class="contrast-cell" style="background:#10B981;color:#1B2838;">Navy on Emerald<div class="contrast-aa">AA &check; 7.2:1</div></div>
-      <div class="contrast-cell" style="background:#F5F5FA;color:#1B2838;">Navy on Surface<div class="contrast-aa">AA &check; 13.8:1</div></div>
-      <div class="contrast-cell" style="background:#FFFFFF;color:#1B2838;border-color:#E0E0E8;">Navy on White<div class="contrast-aa">AA &check; 14.5:1</div></div>
+      <div class="contrast-cell" style="background:#1B2838;color:#10B981;">Emerald on Navy<div class="contrast-aa">AA &check; 5.88:1</div></div>
+      <div class="contrast-cell" style="background:#1B2838;color:#FFFFFF;">White on Navy<div class="contrast-aa">AA &check; 14.92:1</div></div>
+      <div class="contrast-cell" style="background:#1B2838;color:#FF6B35;">Orange on Navy<div class="contrast-aa">AA &check; 5.26:1</div></div>
+      <div class="contrast-cell" style="background:#10B981;color:#1B2838;">Navy on Emerald<div class="contrast-aa">AA &check; 5.88:1</div></div>
+      <div class="contrast-cell" style="background:#F5F5FA;color:#1B2838;">Navy on Surface<div class="contrast-aa">AA &check; 13.73:1</div></div>
+      <div class="contrast-cell" style="background:#FFFFFF;color:#1B2838;border-color:#E0E0E8;">Navy on White<div class="contrast-aa">AA &check; 14.92:1</div></div>
     </div>
   </div>
 
@@ -965,15 +997,15 @@
     <div class="contrast-grid">
       <div class="forbidden-cell" style="background:#10B981;color:#FF6B35;">
         <span class="forbidden-badge">&#10005; FAIL</span>
-        Orange on Emerald<div class="contrast-aa">2.1:1 &mdash; illegible</div>
+        Orange on Emerald<div class="contrast-aa">1.12:1 &mdash; illegible</div>
       </div>
       <div class="forbidden-cell" style="background:#F5F5FA;color:#C8D0D8;border-color:#E0E0E8;">
         <span class="forbidden-badge">&#10005; FAIL</span>
-        Light on Surface<div class="contrast-aa">1.4:1 &mdash; invisible</div>
+        Light on Surface<div class="contrast-aa">1.43:1 &mdash; invisible</div>
       </div>
       <div class="forbidden-cell" style="background:#FFFFFF;color:#10B981;border-color:#E0E0E8;">
         <span class="forbidden-badge">&#10005; FAIL</span>
-        Emerald on White<div class="contrast-aa">2.5:1 &mdash; too faint</div>
+        Emerald on White<div class="contrast-aa">2.54:1 &mdash; too faint</div>
       </div>
     </div>
   </div>
@@ -983,7 +1015,7 @@
 <section class="section" id="typography">
   <span class="section-num">03</span>
   <div class="section-header"><h2>Typography</h2></div>
-  <p class="section-lead">Three font families with distinct roles: authority, readability, and precision.</p>
+  <p class="section-lead">Choose Modern for everyday reading, Editorial for longer stories, Expressive for short titles or Precise for bold questions. Georgia uses the system serif fallback. The classic families below cover headings, body copy and data.</p>
 
   <div class="card mb-48" style="max-width:540px;">
     <div class="card-preview dark" style="padding:24px 28px;justify-content:flex-start;">
@@ -1161,7 +1193,7 @@
   </div>
 
   <div class="sub-label">Color Overlay Treatments</div>
-  <p class="sub-desc">When text appears over photography, apply a brand overlay for contrast and consistency. Always maintain WCAG AA readability.</p>
+  <p class="sub-desc">Protect faces and natural color. Check contrast at every crop. These overlays illustrate the classic palette.</p>
 
   <div class="grid-3 mb-48">
     <!-- Navy overlay -->
@@ -1195,7 +1227,7 @@
 
   <div class="sub-label">Overlay Rules</div>
   <ul class="guideline-list" style="max-width:560px;">
-    <li><span class="icon do">&#10003;</span> Use navy gradient (bottom-heavy) for most text-over-photo treatments</li>
+    <li><span class="icon do">&#10003;</span> Choose a solid reading panel when a crop makes text hard to read</li>
     <li><span class="icon do">&#10003;</span> Emerald gradient works for positive, action-oriented messaging</li>
     <li><span class="icon do">&#10003;</span> Orange as accent color within navy overlays for myth-busting content</li>
     <li><span class="icon do">&#10003;</span> Always ensure text meets WCAG AA contrast over the overlay</li>
@@ -1700,7 +1732,7 @@
 <section class="section" id="quick-ref" style="padding-bottom:64px;">
   <span class="section-num">10</span>
   <div class="section-header"><h2>Quick Reference</h2></div>
-  <p class="section-lead">Screenshot this. Print it. Pin it to your wall.</p>
+  <p class="section-lead">Choose colors and typography in the <a href="#color">design comparison</a>. The reference and SVG use your selection.</p>
 
   <button id="download-qr" style="display:inline-flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:13px;font-weight:600;color:var(--teal-dark);background:var(--bg-card);border:1px solid rgba(16,185,129,0.3);padding:8px 18px;border-radius:8px;cursor:pointer;margin-bottom:20px;transition:all 0.15s;">
     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 2v7m0 0L4.5 6.5M7 9l2.5-2.5M2 11h10"/></svg>
@@ -1709,31 +1741,19 @@
 
   <div class="qr-card" id="qr-card-el">
     <div class="qr-section">
-      <h4>Colors</h4>
-      <div class="qr-swatches" style="margin-bottom:8px;">
-        <div class="qr-swatch" style="background:#1B2838;" title="#1B2838"></div>
-        <div class="qr-swatch" style="background:#10B981;" title="#10B981"></div>
-        <div class="qr-swatch" style="background:#FF6B35;" title="#FF6B35"></div>
-        <div class="qr-swatch" style="background:#F5F5FA;border-color:#E0E0E8;" title="#F5F5FA"></div>
-        <div class="qr-swatch" style="background:#FFFFFF;border-color:#E0E0E8;" title="#FFFFFF"></div>
-      </div>
-      <div style="font-family:'Source Code Pro',monospace;font-size:11px;color:var(--dim);line-height:1.8;">
-        Navy #1B2838 &middot; Emerald #10B981 &middot; Orange #FF6B35
-      </div>
+      <h4 id="refPalette">Palette</h4>
+      <div class="qr-swatches" id="refChips"></div>
+      <p id="refValues"></p>
     </div>
     <div class="qr-section">
-      <h4>Typography</h4>
-      <div class="qr-font">
-        <strong style="color:var(--heading-color);">Inter</strong> &mdash; headings, UI, logo<br>
-        <strong style="color:var(--heading-color);">Source Sans 3</strong> &mdash; body text<br>
-        <strong style="color:var(--heading-color);">Source Code Pro</strong> &mdash; data, tokens
-      </div>
+      <h4 id="refType">Typography</h4>
+      <div class="qr-font" id="refFamilies"></div>
     </div>
     <div class="qr-section">
       <h4>Voice</h4>
       <div class="qr-voice">
         <strong style="color:var(--teal);">Playbook:</strong> Confident myth-buster. Inform, don't lecture.<br>
-        <strong style="color:var(--orange);">Support:</strong> Warm, direct. Free, confidential help.
+        <strong style="color:var(--orange);">Support:</strong> Keep help visible. Verify local contact details.
       </div>
     </div>
     <div class="qr-section">
@@ -1741,7 +1761,7 @@
       <div style="font-size:13px;line-height:2;">
         <a href="https://gamblingpolicy.com/tools/playbook/configurator/" style="color:var(--teal);text-decoration:none;">Brand Configurator</a><br>
         <a href="https://github.com/kphilander/Playbook" style="color:var(--teal);text-decoration:none;">GitHub Repository</a><br>
-        <a href="https://gamblingpolicy.com/playbook" style="color:var(--teal);text-decoration:none;">Playbook Home</a>
+        <a href="https://www.playbookrg.com/" style="color:inherit;text-decoration:underline;">Playbook Home</a>
       </div>
     </div>
   </div>
@@ -2094,6 +2114,11 @@
   var btn = document.getElementById('download-qr');
   if (!btn) return;
   btn.addEventListener('click', function() {
+    const { palettes, fonts } = window.playbookDirections;
+    const p = palettes[document.getElementById('artPalette').value];
+    const type = document.getElementById('artFont').value;
+    const f = fonts[type];
+    const xml = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
     var svg = [
       '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">',
       '<defs><style>@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&amp;family=Source+Code+Pro:wght@400");</style></defs>',
@@ -2101,44 +2126,39 @@
       '<rect width="800" height="420" rx="16" fill="none" stroke="#1E3044" stroke-width="1"/>',
       // Title
       '<text x="36" y="40" font-family="Inter,sans-serif" font-size="11" font-weight="800" fill="#10B981" letter-spacing="2">PLAYBOOK QUICK REFERENCE</text>',
-      // Colors section
-      '<text x="36" y="80" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#10B981" letter-spacing="2">COLORS</text>',
-      '<rect x="36" y="92" width="28" height="28" rx="6" fill="#1B2838" stroke="#1E3044"/>',
-      '<rect x="70" y="92" width="28" height="28" rx="6" fill="#10B981"/>',
-      '<rect x="104" y="92" width="28" height="28" rx="6" fill="#FF6B35"/>',
-      '<rect x="138" y="92" width="28" height="28" rx="6" fill="#F5F5FA" stroke="#E0E0E8"/>',
-      '<rect x="172" y="92" width="28" height="28" rx="6" fill="#FFFFFF" stroke="#E0E0E8"/>',
-      '<text x="36" y="140" font-family="Source Code Pro,monospace" font-size="11" fill="#4A6070">Navy #1B2838  Emerald #10B981  Orange #FF6B35</text>',
-      // Typography section
-      '<text x="36" y="180" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#10B981" letter-spacing="2">TYPOGRAPHY</text>',
-      '<text x="36" y="202" font-family="Inter,sans-serif" font-size="13" fill="#6B8299"><tspan font-weight="700" fill="#C8D4E0">Inter</tspan> \u2014 headings, UI, logo</text>',
-      '<text x="36" y="222" font-family="Inter,sans-serif" font-size="13" fill="#6B8299"><tspan font-weight="700" fill="#C8D4E0">Source Sans 3</tspan> \u2014 body text</text>',
-      '<text x="36" y="242" font-family="Inter,sans-serif" font-size="13" fill="#6B8299"><tspan font-weight="700" fill="#C8D4E0">Source Code Pro</tspan> \u2014 data, tokens</text>',
+      `<text x="36" y="80" font-family="sans-serif" font-size="14" fill="#FFFFFF">${xml(p.name)} · ${xml(type)}</text>`,
+      ...['paper','ink','accent','onAccent'].map((role,i) =>
+        `<rect x="${36+i*84}" y="92" width="72" height="28" rx="5" fill="${p[role]}"/>
+        <text x="${36+i*84}" y="138" font-family="sans-serif" font-size="12" fill="#FFFFFF">${['Paper','Ink','Accent','Label'][i]}</text>
+        <text x="${36+i*84}" y="155" font-family="monospace" font-size="12" fill="#C8D4E0">${p[role]}</text>`),
+      `<text x="36" y="187" font-family="sans-serif" font-size="14" fill="#FFFFFF">Heading · ${xml(f.heading)} ${f.weight}${f.italic ? ' italic' : ''}</text>`,
+      `<text x="36" y="210" font-family="sans-serif" font-size="14" fill="#FFFFFF">Body · ${xml(f.body)}</text>`,
+      '<text x="36" y="233" font-family="sans-serif" font-size="14" fill="#FFFFFF">Data and helplines · Source Code Pro</text>',
       // Voice section
       '<text x="420" y="80" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#10B981" letter-spacing="2">VOICE</text>',
-      '<text x="420" y="102" font-family="Inter,sans-serif" font-size="13" fill="#6B8299"><tspan font-weight="700" fill="#10B981">Playbook:</tspan> Confident myth-buster.</text>',
-      '<text x="420" y="122" font-family="Inter,sans-serif" font-size="13" fill="#6B8299">Inform, don\u2019t lecture.</text>',
-      '<text x="420" y="152" font-family="Inter,sans-serif" font-size="13" fill="#6B8299"><tspan font-weight="700" fill="#FF6B35">Support:</tspan> Warm, direct.</text>',
-      '<text x="420" y="172" font-family="Inter,sans-serif" font-size="13" fill="#6B8299">Free, confidential help.</text>',
+      '<text x="420" y="102" font-family="Inter,sans-serif" font-size="13" fill="#C8D4E0"><tspan font-weight="700" fill="#10B981">Playbook:</tspan> Confident myth-buster.</text>',
+      '<text x="420" y="122" font-family="Inter,sans-serif" font-size="13" fill="#C8D4E0">Inform, don\u2019t lecture.</text>',
+      '<text x="420" y="152" font-family="Inter,sans-serif" font-size="13" fill="#C8D4E0"><tspan font-weight="700" fill="#FF6B35">Support:</tspan> Warm, direct.</text>',
+      '<text x="420" y="172" font-family="Inter,sans-serif" font-size="13" fill="#C8D4E0">Verify contact details and service hours.</text>',
       // Principles
       '<text x="420" y="212" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#10B981" letter-spacing="2">PRINCIPLES</text>',
-      '<text x="420" y="234" font-family="Inter,sans-serif" font-size="12" fill="#6B8299">\u2022 Informed, not alarming</text>',
-      '<text x="420" y="252" font-family="Inter,sans-serif" font-size="12" fill="#6B8299">\u2022 Your choice, your tools</text>',
-      '<text x="420" y="270" font-family="Inter,sans-serif" font-size="12" fill="#6B8299">\u2022 Specific, not sloganeering</text>',
-      '<text x="420" y="288" font-family="Inter,sans-serif" font-size="12" fill="#6B8299">\u2022 Fun is the point</text>',
-      '<text x="420" y="306" font-family="Inter,sans-serif" font-size="12" fill="#6B8299">\u2022 Real talk</text>',
-      '<text x="420" y="324" font-family="Inter,sans-serif" font-size="12" fill="#6B8299">\u2022 Inclusive by default</text>',
+      '<text x="420" y="234" font-family="Inter,sans-serif" font-size="12" fill="#C8D4E0">\u2022 Informed, not alarming</text>',
+      '<text x="420" y="252" font-family="Inter,sans-serif" font-size="12" fill="#C8D4E0">\u2022 Your choice, your tools</text>',
+      '<text x="420" y="270" font-family="Inter,sans-serif" font-size="12" fill="#C8D4E0">\u2022 Specific, not sloganeering</text>',
+      '<text x="420" y="288" font-family="Inter,sans-serif" font-size="12" fill="#C8D4E0">\u2022 Fun is the point</text>',
+      '<text x="420" y="306" font-family="Inter,sans-serif" font-size="12" fill="#C8D4E0">\u2022 Real talk</text>',
+      '<text x="420" y="324" font-family="Inter,sans-serif" font-size="12" fill="#C8D4E0">\u2022 Inclusive by default</text>',
       // Links
       '<text x="36" y="290" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#10B981" letter-spacing="2">LINKS</text>',
       '<text x="36" y="312" font-family="Inter,sans-serif" font-size="13" fill="#10B981">gamblingpolicy.com/tools/playbook/configurator</text>',
       '<text x="36" y="332" font-family="Inter,sans-serif" font-size="13" fill="#10B981">github.com/kphilander/Playbook</text>',
-      '<text x="36" y="352" font-family="Inter,sans-serif" font-size="13" fill="#10B981">gamblingpolicy.com/playbook</text>',
+      '<text x="36" y="352" font-family="Inter,sans-serif" font-size="13" fill="#10B981">www.playbookrg.com</text>',
       // Symbol mark + footer
       '<rect x="36" y="384" width="20" height="20" rx="4" fill="#1B2838" stroke="#1E3044"/>',
       '<rect x="40" y="388" width="5" height="12" rx="0.5" fill="#FFF"/>',
       '<polygon points="46,388 53,394 46,400" fill="#10B981"/>',
       '<text x="62" y="398" font-family="Inter,sans-serif" font-size="12"><tspan font-weight="700" fill="#FFF">Playbook</tspan></text>',
-      '<text x="764" y="398" font-family="Inter,sans-serif" font-size="11" fill="#4A6070" text-anchor="end">Released under CC0</text>',
+      '<text x="764" y="398" font-family="Inter,sans-serif" font-size="11" fill="#C8D4E0" text-anchor="end">Released under CC0</text>',
       '</svg>'
     ].join('\n');
     var blob = new Blob([svg], { type: 'image/svg+xml' });

@@ -1,3 +1,4 @@
+import {gallerySkins} from './gallery.mjs';
 import {photoSceneAssets} from './photo-scene-assets.mjs';
 const photos='../creative-review/photography/output/creative-refresh-20260905/creative-refresh/shared-input/';
 const provenance='../creative-review/photography/README.md';
@@ -18,5 +19,6 @@ export const skins=[
   {id:'arcade',name:'Arcade',description:'Cobalt, coral, playful geometry',color:'#273DCB'},
   {id:'circuit',name:'Circuit',description:'Midnight, lime, digital precision',color:'#19162B'},
   {id:'quiet',name:'Quiet',description:'Lilac and familiar typography',color:'#493578'},
-  {id:'warm',name:'Warm',description:'Warm paper and soft greens',color:'#284E3E'}
+  {id:'warm',name:'Warm',description:'Warm paper and soft greens',color:'#284E3E'},
+  ...gallerySkins
 ];
