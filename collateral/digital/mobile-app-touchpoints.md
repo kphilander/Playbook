@@ -1,5 +1,7 @@
 # Mobile App Touchpoints
 
+**[Visual direction](../../visual-identity/adaptive.md)** · Use screen paper, ink and card roles in both themes. Use a named product accent for navigation and a distinct icon and label for status. Keep limit changes readable with larger system type and retain a light support panel. The fixed colors and fonts below describe classic examples.
+
 Copy and layout specs for 6 key mobile screens where {{PROGRAM_NAME}} content integrates into the player experience. Mobile is where 60%+ of players gamble — this is a first-class surface.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. Touch targets must be 44x44px minimum. Primary CTAs should sit within the thumb zone (bottom 40% of screen). See [application guidelines](../../brand-book/07-application-guidelines.md#mobile-app) for integration principles.

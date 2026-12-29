@@ -1,5 +1,7 @@
 # Table Tent — 4x6" Point-of-Play Card
 
+**[Visual direction](../../visual-identity/adaptive.md)** · Let the same title and type rhythm connect both faces. Check the assembled piece from a seated position. Keep the QR quiet zone and help route clear of folds and photographs. The fixed colors and fonts below describe classic examples.
+
 Two-sided table tent spec for {{PROGRAM_NAME}}. Placed at gaming tables, bars, and restaurant tables within land-based venues.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. Content must be readable at arm's length (approximately 0.5m). See [application guidelines](../../brand-book/07-application-guidelines.md#print-applications) for print design rules.

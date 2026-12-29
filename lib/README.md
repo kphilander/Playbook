@@ -2,6 +2,10 @@
 
 Node.js scripts that power the Playbook white-label system. The brand build scripts read from [`_brand.yml`](../_brand.yml); the optional photography tool uses a separately frozen request and settings file.
 
+## Website design updates
+
+Run `npm run generate` from the root after editing the adaptive section of `_brand.yml`. The [gallery builder](generate-adaptive.mjs) generates preset data for the guide, deck and configurator, Studio skins and the contrast table. Use `npm run test:adaptive` to check the data and exports. An older operator configuration without an adaptive section keeps the bundled gallery.
+
 ## Scripts
 
 | Script | What it does | Output |
@@ -52,3 +56,7 @@ npm run build:widgets                # Bundle Web Components → widgets/dist/
 The brand build scripts import `brand-config.mjs`, which loads `_brand.yml` and exposes a structured API: color palettes, semantic references, font families, helpline numbers, and `{{PLACEHOLDER}}` token mappings. When you edit `_brand.yml` and re-run `npm run generate`, the entire visual system updates.
 
 The content parsers (`parsers/`) handle the reverse direction: reading Playbook's markdown documentation and extracting structured data into JSON feeds for operator integrations.
+
+### Browser verification
+
+Install the dependencies in `collateral/render` and serve the repository root at `http://127.0.0.1:8765/`. Run `npm run check:gallery` to test palette previews, the link to the configurator, edited field behavior, YAML round trips and CSS output. Run `npm run check:template-studio` for artwork and download checks. Use `npm run check:editorial:configured` to verify configured Offset exports and support exceptions.

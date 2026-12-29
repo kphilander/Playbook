@@ -1,5 +1,7 @@
 # Tier 2 Visual Identity Guide
 
+A support panel has its own visual treatment, including inside an expressive campaign. Use light paper and dark ink, Inter for headings and clear numerals. Keep the contact visible without opening a menu. A bright emerald button needs navy text and a visible edge. Use deep emerald or navy for underlined text links on white. Verify the service, hours and contact route for the market.
+
 When Playbook shifts from everyday play content to support and crisis contexts, the visual identity shifts with it. The voice chapter calls this "the support voice." This guide defines what that looks like.
 
 > **Operator note**: Tier 2 content represents approximately 5% of total Playbook output but 100% of the moments that matter most. Every pixel in a Tier 2 context should reduce friction and increase clarity. If a player in distress encounters a playful chart, a witty headline, or an entertainment-grade color palette on a support page, the brand has failed them. This guide exists to prevent that.

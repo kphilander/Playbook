@@ -17,7 +17,7 @@ Playbook photography captures the social, energetic side of entertainment and sp
 | **Color temperature** | Warm (5000–6500K); lean toward golden tones, never clinical blue-white |
 | **Composition** | Rule of thirds; leave negative space for text overlay; clear focal point |
 | **Depth of field** | Moderate to shallow (ƒ/2.0–ƒ/4.0 for portraits, ƒ/5.6–ƒ/8.0 for environments) |
-| **Post-processing** | Light color grading to brand palette; preserve skin tones; subtle contrast lift |
+| **Post-processing** | Match light across the series and preserve skin tones |
 | **Mood** | Confident, social, energetic, real — never solitary, desperate, or staged |
 | **People** | Diverse ages, ethnicities, genders, abilities; 18+ only; candid body language |
 
@@ -203,18 +203,20 @@ Place subjects at intersection points. For text-overlay images, position subject
 
 ## Color grading
 
-All photos should feel consistent with the Playbook brand palette after grading.
+Set the grade from the scene. Keep faces natural and whites believable. Carry a campaign color through a frame, caption or prop where it fits. For Monochrome, try a neutral reading panel before desaturating the image. For Courtside, reserve lime for a label or graphic. Check the actual crop at each size and keep type off faces.
+
+The following warm grade is an optional classic treatment. For other directions, use a neutral reference frame and match the rest of the sequence to it.
 
 | Parameter | Specification |
 |-----------|---------------|
-| **Shadows** | Push toward Primary navy `#1B2838` — adds depth without going cold |
+| **Shadows** | Retain shadow detail. A subtle navy cast is optional |
 | **Midtones** | Keep neutral to slightly warm; preserve natural skin tones |
 | **Highlights** | Gentle warmth; allow slight orange/amber cast aligned with Accent `#FF6B35` |
 | **Saturation** | 85–100% of natural; desaturate slightly for sophistication, never oversaturate |
 | **Contrast** | Medium-high (+10 to +20 from neutral); add clarity without crushing blacks |
 | **Vibrance** | +10 to +15; boost muted colors without blowing skin tones |
 | **Blacks** | Lifted slightly (output level 10–15); no pure black — keeps mood open |
-| **White balance** | Warm; adjust toward amber/yellow, never toward blue/cyan |
+| **White balance** | Follow the scene lighting and preserve neutral surfaces |
 
 ### Brand-aligned tonal direction
 

@@ -4,6 +4,8 @@
 
 Color specification and accessibility documentation for the Playbook brand palette.
 
+For new work consult the [generated gallery and screen matrix](adaptive-contrast.md). The classic matrix below covers the original palette.
+
 ## Documents
 
 | Document | Description |

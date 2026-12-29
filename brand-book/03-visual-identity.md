@@ -209,7 +209,7 @@ The tables below describe the classic treatment. For other directions, use the [
 
 | Role | Color | Hex | Usage |
 |---|---|---|---|
-| Secondary | Emerald | `#10B981` | Interactive elements, links, highlights |
+| Secondary | Emerald | `#10B981` | Highlights, button fills with navy text, links on navy |
 | Secondary light | Light emerald | `#34D399` | Hover states, subtle highlights |
 | Secondary dark | Deep emerald | `#047857` | Pressed states, secondary text on light backgrounds |
 
@@ -281,7 +281,7 @@ The default type system uses open-source variable fonts from Google Fonts — br
 | Body text | **Source Sans 3** | 300, 400, 600 | Paragraph text, descriptions, form labels |
 | Data, odds, helplines | **Source Code Pro** | 400, 500, 600 | Helpline numbers (character disambiguation), odds displays, data, RTP values |
 
-**Why these fonts?** Inter has excellent screen readability and the broad weight range needed for the logo (800 vs 300 contrast). Source Code Pro disambiguates 0/O and 1/l/I — critical for helpline numbers.
+**Why these fonts?** Inter has excellent screen readability and a bold 700 weight for the supplied wordmark. Source Code Pro disambiguates 0/O and 1/l/I — critical for helpline numbers.
 
 ### Type scale
 
@@ -557,20 +557,17 @@ When the operator's platform supports dark mode, the {{PROGRAM_NAME}} color syst
 
 ### Semantic color mapping
 
-| Token | Light mode | Dark mode | Ratio on dark bg |
-|---|---|---|---|
-| `background` | `neutral_50` (#F5F5FA) | `neutral_900` (#1A1A2E) | — |
-| `surface` | `white` (#FFFFFF) | `neutral_700` (#3D3D5C) | — |
-| `text_primary` | `neutral_900` (#1A1A2E) | `neutral_50` (#F5F5FA) | 15.70:1 ✓ |
-| `text_secondary` | `neutral_700` (#3D3D5C) | `neutral_300` (#A8A8C0) | 7.33:1 ✓ |
-| `text_muted` | `neutral_500` (#6B6B8A) | `neutral_500` (#6B6B8A) | 3.33:1 (large text only) |
-| `headers` | `primary` (#1B2838) | `primary_light` (#2A3F56) | — |
-| `link` | `primary_light` (#2A3F56) | `secondary` (#10B981) | 8.93:1 ✓ |
-| `border` | `neutral_500` (#6B6B8A) | `neutral_700` (#3D3D5C) | — |
-| `accent` (CTA) | `accent` (#FF6B35) | `accent_light` (#FF8A5C) | 7.34:1 ✓ |
-| `secondary` (CTA) | `secondary_dark` (#047857) | `secondary` (#10B981) | 8.93:1 ✓ |
+For an interface, set the screen theme explicitly and use these roles from the [generated screen pairs](../visual-identity/color/adaptive-contrast.md). Fixed campaign artwork keeps its chosen palette in either mode.
 
-**Note on muted text in dark mode**: `neutral_500` on `neutral_900` produces only 3.33:1 — this passes for large text (3:1 threshold) but fails AA normal text (4.5:1). Use muted text sparingly in dark mode, and only at 18px+ or 14px+ bold.
+| Role | Light | Dark |
+|---|---|---|
+| Paper | #F5F5FA | #0F1923 |
+| Card | #FFFFFF | #1B2838 |
+| Ink | #1B2838 | #F5F5FA |
+| Body | #3D4A5C | #C3CDD9 |
+| Muted text | #5E6B7E | #A4B1BE |
+
+Use product text colors on paper or card. Use ink on a product wash. Underline links and give controls a visible focus indicator. The line token is for decorative separators. Check the boundary of any control independently.
 
 ### Semantic status colors in dark mode
 
@@ -589,34 +586,24 @@ Status colors (success, warning, danger, info) need adjustment for dark backgrou
 
 | Asset type | Dark mode treatment |
 |---|---|
-| Photographs | Reduce brightness to 85-90% to prevent glare on dark backgrounds |
+| Photographs | Check glare in context. Keep fixed campaign artwork and natural skin tones intact |
 | Illustrations / icons | Use light-on-dark variants (swap stroke and fill colors) |
 | Charts / data viz | Use light text and grid lines; reduce opacity of non-essential elements |
 | Screenshots | Add a subtle border (`neutral_700`, 1px) so edges don't bleed into the background |
-| Brand gradient bar | No change — the orange → emerald gradient works on both light and dark |
+| Brand gradient bar | Optional in classic artwork. Keep it decorative and omit it on support panels |
 
 ### CSS implementation
 
+Load the [generated tokens](../visual-identity/design-tokens.css). Set `data-pb-screen` to `light` or `dark` on the interface container when the preference changes. A nested support panel should use `light` and declare its own paper and text.
+
 ```css
-@media (prefers-color-scheme: dark) {
-  :root {
-    --pb-bg: #1A1A2E;
-    --pb-surface: #3D3D5C;
-    --pb-text-primary: #F5F5FA;
-    --pb-text-secondary: #A8A8C0;
-    --pb-text-muted: #6B6B8A;
-    --pb-border: #3D3D5C;
-    --pb-link: #10B981;
-    --pb-accent: #FF8A5C;
-  }
-
-  img:not([src*=".svg"]) {
-    filter: brightness(0.88);
-  }
+[data-pb-screen] {
+  background: var(--pb-screen-paper);
+  color: var(--pb-screen-body);
 }
+[data-pb-screen] h2 { color: var(--pb-screen-ink); }
+[data-pb-screen] a { color: var(--pb-screen-brand-text); text-decoration: underline; }
 ```
-
-Operators using `_brand.yml` can override these tokens. The CSS custom property names use the `--pb-` prefix (short for Playbook) to avoid collisions with operator stylesheets.
 
 ### Testing requirements
 

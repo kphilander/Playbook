@@ -1,5 +1,7 @@
 # TV Spot Scripts
 
+**[Visual direction](../../visual-identity/adaptive.md)** · Set the end card and caption colors as a pair. Grade footage for the scene and protect skin tones. Check title-safe areas, reading time and contrast at every cut. Keep the support end card visually quiet. The fixed colors and fonts below describe classic examples.
+
 Production-ready scripts for {{PROGRAM_NAME}} television commercials. 3 x 30-second spots and 2 x 15-second spots.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. Helpline must be displayed for minimum 5 seconds at the end of every spot. Creative direction: real diverse people, confident tone — not somber PSA energy. See [application guidelines](../../brand-book/07-application-guidelines.md#tv-spots) for TV specs.

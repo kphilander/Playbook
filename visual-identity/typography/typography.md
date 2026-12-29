@@ -1,5 +1,11 @@
 # Playbook Typography Reference
 
+## Choose a reading rhythm
+
+Use Modern (Inter 650 with Source Sans 3) for general navigation, Editorial (Georgia 400 with Source Sans 3) for long reads, Expressive (Georgia 400 italic with Inter) for short titles or Precise (Inter 800 with Inter) for direct questions. [Compare a sample](../specimen.html). The tables below give classic defaults.
+
+Georgia is a system font. Test the serif fallback on devices without it, especially before exporting to a fixed canvas. Use the locale’s supported family for missing scripts. Reserve expressive italics for the title. Retain the original logo artwork and the numeric and helpline rules in all directions.
+
 > Canonical source: [`_brand.yml`](../../_brand.yml)
 > Drop-in CSS: [`playbook-typography.css`](playbook-typography.css)
 > Visual reference: [`type-specimen.html`](type-specimen.html)

@@ -1,5 +1,7 @@
 # Rack Card — 4x9" Quick Reference
 
+**[Visual direction](../../visual-identity/adaptive.md)** · Keep the key question above the rack lip. Use one accent to guide the reader toward the next step. Proof paper, ink and QR contrast on the chosen stock. The fixed colors and fonts below describe classic examples.
+
 Two-sided rack card spec for {{PROGRAM_NAME}}. Portable quick reference for card racks, host desks, and venue exits.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. QR codes must be tested before print runs. Helpline number minimum 14pt bold. See [application guidelines](../../brand-book/07-application-guidelines.md#print-applications) for print design rules.

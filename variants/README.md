@@ -1,5 +1,9 @@
 # Brand Variants — Demonstration of System Flexibility
 
+## Which example should I use?
+
+The [six gallery directions](../visual-identity/adaptive.md) show Playbook in different editorial treatments. The four demonstrations below change operator identity, including the name and logo. Keep those choices independent. Check script coverage and direction after changing locale, and verify support content separately.
+
 Four alternative brand systems built from the same Playbook source, to demonstrate how flexible the white-label system is for accommodating different operator brands.
 
 There are two ways to see them:

@@ -1,3 +1,4 @@
+import { initDirections } from './gallery.js';
 /* main.js — Entry point: wires the wizard shell, navigation, autosave,
    and all step modules together. */
 
@@ -169,6 +170,7 @@ document.addEventListener('DOMContentLoaded', () => {
   wireDrawer();
 
   initColorsStep(onBrandChange);
+  const fromGuide = initDirections(onBrandChange);
   initTypographyStep(onBrandChange);
   initMessagingStep(onBrandChange);
   initVoiceStep(onBrandChange);
@@ -226,6 +228,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (incoming) {
     updateWordmarkPreview();
     rehydrateAll();
+    goToStep(2);
+  } else if (fromGuide && !loadSaved()) {
+    // Present the linked direction for review. Apply only on button click.
     goToStep(2);
   } else {
     // Otherwise open the in-app showcase reel on a fresh visit (no saved work).

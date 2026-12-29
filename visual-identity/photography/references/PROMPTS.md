@@ -1,5 +1,7 @@
 # Photography Reference Prompts
 
+These prompts recreate the classic studies. For new commissions, specify the intended crop, ambient light, natural skin tones and space for the reading panel. Match the [chosen direction](../../adaptive.md) through the composition before applying a color grade.
+
 Every reference image in [`photography.md`](../photography.md) is AI-generated
 (Google `gemini-3-pro-image`, 4:3, 1K) and owned outright — no stock licensing.
 The do/don't examples are controlled pairs: the same scene with exactly one

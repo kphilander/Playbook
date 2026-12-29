@@ -1,3 +1,4 @@
+import gallery from '../generated/adaptive.json';
 import SectionHeading from '../components/SectionHeading';
 import ScrollReveal from '../components/ScrollReveal';
 import CopyButton from '../components/CopyButton';
@@ -51,10 +52,33 @@ export default function ColorSection() {
         label="Visual Identity"
         title="Color"
         titleAccent="System"
-        subtitle="A three-tone palette: deep navy for trust, emerald for action, bold orange for attention. Click any hex code to copy."
+        subtitle="Choose a palette for the campaign. Keep the logo, reading order and route to help consistent. Compare the same question in six directions."
       />
 
-      {/* Main palette */}
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
+        {Object.entries(gallery.directions).map(([id, direction]) => {
+          const palette = gallery.palettes[id];
+          const font = gallery.fonts[direction.font];
+          return (
+            <div key={id} className="p-6 rounded-2xl flex flex-col gap-6" style={{background: palette.paper, color: palette.ink}}>
+              <span className="text-sm font-semibold">{direction.name} · {palette.name}</span>
+              <h3 className="text-3xl leading-tight grow" style={{fontFamily: font.heading,
+                fontWeight: font.weight, fontStyle: font.italic ? 'italic' : 'normal'}}>Does a losing streak change the odds?</h3>
+              <span className="rounded-lg px-3 py-2 self-start capitalize" style={{background: palette.accent,
+                color: palette.onAccent, fontFamily: font.body}}>{direction.font} · {palette.accent}</span>
+            </div>
+          );
+        })}
+      </div>
+      <h3 className="text-xl font-bold text-white mb-4">Product colors on light and dark screens</h3>
+      {gallery.screen.paper.map((paper, index) => (
+        <div key={paper} className="grid grid-cols-2 sm:grid-cols-4 p-4 gap-3 font-semibold" style={{background: paper}}>
+          {['brand','academy','tools','review'].map(name => (
+            <span key={name} className="capitalize" style={{color: gallery.screen[name + '-text'][index]}}>{name}</span>
+          ))}
+        </div>
+      ))}
+      <h3 className="text-xl font-bold text-white mt-12 mb-6">Classic palette for existing templates</h3>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
         <ScrollReveal delay={0}>
           <SwatchGroup title="Primary" swatches={colorPalette.primary} accentColor="navy" />
@@ -89,10 +113,10 @@ export default function ColorSection() {
           Contrast Reference — WCAG 2.1 AA
         </h3>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-          <ContrastDemo fg="#FFFFFF" bg="#1B2838" fgLabel="White" bgLabel="Navy" ratio="14.9:1" pass={true} />
-          <ContrastDemo fg="#10B981" bg="#1B2838" fgLabel="Emerald" bgLabel="Navy" ratio="5.9:1" pass={true} />
-          <ContrastDemo fg="#FF6B35" bg="#1B2838" fgLabel="Orange" bgLabel="Navy" ratio="5.3:1" pass={true} />
-          <ContrastDemo fg="#1B2838" bg="#FFFFFF" fgLabel="Navy" bgLabel="White" ratio="14.9:1" pass={true} />
+          <ContrastDemo fg="#FFFFFF" bg="#1B2838" fgLabel="White" bgLabel="Navy" ratio="14.92:1" pass={true} />
+          <ContrastDemo fg="#10B981" bg="#1B2838" fgLabel="Emerald" bgLabel="Navy" ratio="5.88:1" pass={true} />
+          <ContrastDemo fg="#FF6B35" bg="#1B2838" fgLabel="Orange" bgLabel="Navy" ratio="5.26:1" pass={true} />
+          <ContrastDemo fg="#1B2838" bg="#FFFFFF" fgLabel="Navy" bgLabel="White" ratio="14.92:1" pass={true} />
         </div>
       </ScrollReveal>
     </div>

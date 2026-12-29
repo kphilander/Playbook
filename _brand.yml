@@ -73,6 +73,13 @@ brand_pillars:
 # Website choices are opt-in. See visual-identity/adaptive.md.
 # PlaybookRG 493f743dbe6dd06e80cba76b8a8fdb1696a32982
 adaptive:
+  directions:
+    playbook: { name: Foundation, font: modern }
+    cobalt: { name: Perspective, font: editorial }
+    forest: { name: Matchday, font: precise }
+    ember: { name: Fieldnotes, font: expressive }
+    plum: { name: Toolkit, font: modern }
+    mono: { name: Index, font: editorial }
   palettes:
     playbook:
       name: "Playbook"

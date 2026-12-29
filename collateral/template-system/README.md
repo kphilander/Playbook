@@ -1,8 +1,14 @@
 # Playbook creative template system
 
-[Open the live studio](../studio/index.html). The platform separates content, composition, brand styling, media and market context. The library contains eight message-placement families, [seven campaign concepts](../campaign-concepts/index.html), [three brand expressions](../campaign-concepts/brand-presence/index.html), and a [restrained campaign family](../campaign-concepts/campaign-family/index.html) spanning portrait, story and landscape: 28 compositions across seven CSS skins. The existing preference gallery builds its original masters through this engine.
+[Open the live studio](../studio/index.html). The platform separates content, composition, brand styling, media and market context. The library contains eight message-placement families, [seven campaign concepts](../campaign-concepts/index.html), [three brand expressions](../campaign-concepts/brand-presence/index.html), and a [restrained campaign family](../campaign-concepts/campaign-family/index.html) spanning portrait, story and landscape: 28 compositions across thirteen CSS skins. The existing preference gallery builds its original masters through this engine.
 
 This implements the main brand book’s [adaptive identity model](../../brand-book/03-visual-identity.md): operator colors and fonts can change while the information hierarchy remains recognizable. Support content uses calm language, familiar type and no game imagery.
+
+## Use a website direction
+
+In Studio, choose a Gallery style for either preview, then choose the same side for export. The six presets map Foundation, Perspective, Matchday, Fieldnotes, Toolkit and Index to their website palette and type. For example, [compare Perspective and Fieldnotes](../studio/index.html?skin=gallery-cobalt&compare=gallery-ember). The “Playbook” skin reads operator defaults. “Gallery · Playbook” keeps the Foundation treatment.
+
+The [generated CSS](skins/gallery-cobalt.css) scopes art direction to Tier 1. Tier 2 inherits the support layout. Where the engine uses the same accent for text and fills, the skin uses dark ink for contrast and reserves pale fills for media panels. Georgia is a system font. Recheck wrapping on devices that substitute a serif. Run `npm run generate` after changing the gallery, then exercise the matrix and export a representative recipe.
 
 ## What is reusable
 
@@ -28,7 +34,7 @@ The original 30 preference studies and 93-family production library remain on th
 2. Compare any two skins. Both sides share the same copy, media and market profile.
 3. Choose a registered AI photograph or themed SVG where the template supports it. Photo crop controls preserve the original file.
 4. Edit plain text. New lines are optional; no HTML is accepted. Live checks flag copy that exceeds its space or loses contrast. HTML export stays disabled until the selected side passes.
-5. Save a recipe to continue later, export its CSS skin, or export self-contained HTML. The HTML embeds its fonts and license notices, photo/SVG, recipe and a market-context note. It opens offline.
+5. Save a recipe to continue later, export its CSS skin, or export self-contained HTML. The HTML embeds bundled fonts and license notices, photo/SVG, recipe and a market-context note. It opens offline.
 
 Studio choices use a separate local-storage key, `playbook-template-studio-v1`. They do not modify the preference gallery’s votes. No browser data is sent to a backend. Save a recipe for a portable copy; unavailable browser storage does not prevent editing or exporting. The two comparison skins are saved locally; the exported recipe uses the skin selected in the export control.
 
@@ -105,6 +111,6 @@ The shared CLI defaults to each format’s preferred density, falling back to 3�
 
 ## Verification
 
-[The matrix](validation.json) checks 28 compositions × 7 skins: **196 combinations**. It proves markup independence and checks bounds, block overlap, clipping, internal fit, fonts/images and text contrast. For the campaign photo layouts, contrast uses the minimum shadow opacity over the brightest possible image pixel, and text outside the designated reading areas fails validation. [Browser checks](../studio/browser-validation.json) cover actual CSS-only switching, media/crop changes, content edits, persistence, recipe validation, overflow gating, protected messages, accessible support order, downloads, offline exports and narrow screens.
+[The matrix](validation.json) checks 28 compositions × 13 skins: **364 combinations**. It proves markup independence and checks bounds, block overlap, clipping, internal fit, fonts/images and text contrast. For the campaign photo layouts, contrast uses the minimum shadow opacity over the brightest possible image pixel, and text outside the designated reading areas fails validation. [Browser checks](../studio/browser-validation.json) cover actual CSS-only switching, media/crop changes, content edits, persistence, recipe validation, overflow gating, protected messages, accessible support order, downloads, offline exports and narrow screens.
 
 The existing [preference-gallery checks](../design-preferences/browser-validation.json) continue to protect saved choices and comparison behavior. Visual review is still required: fitting and contrast alone do not establish good art direction or market suitability.

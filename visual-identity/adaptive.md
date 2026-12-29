@@ -48,6 +48,13 @@ For a **type-led** piece, let one question carry the layout, as in Signal. For a
 
 When reproducing [English editorial masters](../collateral/editorial/README.md), preserve Offset and its compact, photo and support exceptions. For a new adaptation, record the source edition, palette, type, layout and any crop changes. Existing experiments retain their study status.
 
+## From preview to export
+
+1. Compare palette and type in the [interactive brand book](../hub/brand-book/index.html#color). Six starting pairs are available in the [configurator](../hub/configurator/index.html). Use the color step to apply a direction, then edit individual fields. The preview selector alone leaves a saved configuration intact.
+2. Download YAML for a configured fork or CSS for an existing template. An exact preset also exports the gallery artwork roles. Hand edits to its defining fields switch to custom color and font values. Dark templates use a light accent on dark surfaces, including a pale Cobalt tint. The gallery button uses white on cobalt.
+3. For a standalone campaign, [open Studio](../collateral/studio/index.html?skin=gallery-cobalt&compare=gallery-ember). Choose a template, compare two styles, then export the selected side and keep the recipe. Gallery skins preserve support layouts. Review the [contrast matrix](color/adaptive-contrast.md) and check the exported file.
+4. For an operator rebrand, see the [white-label examples](../variants/README.md). Use the supplied Playbook logo for Playbook work. Keep formal marks and data typography independent of campaign type.
+
 ## Apply the tokens
 
 Import [design-tokens.css](design-tokens.css). Put the attributes on the container that consumes the variables. The attributes expose values only. Existing exports, logos and default CSS stay unchanged.
@@ -80,4 +87,4 @@ Set `data-pb-screen="light"` or `"dark"` from the interface theme. Pair accent w
 
 ## Maintenance
 
-The [gallery](https://github.com/kphilander/PlaybookRG/blob/493f743dbe6dd06e80cba76b8a8fdb1696a32982/lib/adoption/design-gallery.ts) and [screen colors](https://github.com/kphilander/PlaybookRG/blob/493f743dbe6dd06e80cba76b8a8fdb1696a32982/app/globals.css) are pinned references. The values in [adaptive](../_brand.yml) are a snapshot. When the site evolves, compare the two sources, update the configuration and tables, run `npm run generate:tokens` and `node --test lib/adaptive.test.mjs`, then inspect the specimen. The tests cover the listed solid text pairs.
+The [gallery](https://github.com/kphilander/PlaybookRG/blob/493f743dbe6dd06e80cba76b8a8fdb1696a32982/lib/adoption/design-gallery.ts) and [screen colors](https://github.com/kphilander/PlaybookRG/blob/493f743dbe6dd06e80cba76b8a8fdb1696a32982/app/globals.css) are pinned references. The values in [adaptive](../_brand.yml) are a snapshot. When the site evolves, compare the two sources, update the configuration and tables, run `npm run generate` and `npm run test:adaptive`, then inspect the specimen. The tests cover the listed solid text pairs.

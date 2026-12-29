@@ -222,15 +222,25 @@
     <section class="step" id="step2" role="group" aria-labelledby="step2Title">
       <div class="step-indicator">Step 2 of 7</div>
       <h2 class="step-title" id="step2Title" tabindex="-1">Color Palette</h2>
-      <p class="step-desc">Pick three brand colors. We&rsquo;ll generate the rest.</p>
+      <p class="step-desc">Start with a gallery direction or set colors individually. Applying a direction replaces the main colors, neutral shades and heading and body fonts.</p>
+      <label class="form-label" for="galleryDirection">Gallery direction</label>
+      <select class="form-select" id="galleryDirection"></select>
+      <div id="directionSample" style="padding:20px;margin:12px 0;border-radius:12px">
+        <strong style="display:block;font-size:1.65rem;line-height:1.15">What are the odds?</strong>
+        <p style="color:inherit;margin:12px 0">A guide to reading the numbers behind a game.</p>
+        <span style="display:inline-block;padding:5px 10px;border-radius:6px">Game guide</span>
+      </div>
+      <button type="button" class="btn-random btn-random-sm" id="applyDirection">Apply colors and type</button>
+      <p id="appliedDirection" role="status"></p>
+      <p class="step-desc">Traditional dark templates use a lighter tint for dark accents. Gallery artwork keeps its original color pairs.</p>
 
       <button type="button" class="btn-random btn-random-sm" id="randomBrandReroll">Surprise me &mdash; roll a random brand</button>
       <button type="button" class="btn-undo-roll" id="randomBrandUndo" style="display:none;">Undo</button>
 
       <details class="step-explainer">
-        <summary>Why three colors?</summary>
+        <summary>How do the classic templates use these colors?</summary>
         <div class="explainer-body">
-          <p>Every Playbook template is built from three roles: <strong>Primary</strong> (dark card and page backgrounds), <strong>Secondary</strong> (highlights, badges, interactive elements), and <strong>Accent</strong> (CTAs and big stat numbers). Lighter and darker shades are derived automatically.</p>
+          <p>Classic templates use three roles: <strong>Primary</strong> (dark card and page backgrounds), <strong>Secondary</strong> (highlights, badges, interactive elements), and <strong>Accent</strong> (CTAs and big stat numbers). Lighter and darker shades are derived automatically.</p>
           <p>The badges next to each picker check WCAG&nbsp;2.1 AA contrast as you type, so your collateral stays readable. Open the advanced section to fine-tune text, background, and status colors individually.</p>
         </div>
       </details>
@@ -446,6 +456,7 @@
       <div class="form-group">
         <label class="form-label" for="fontHeading">Heading Font</label>
         <select class="form-select" id="fontHeading">
+          <option value="Georgia">Georgia — editorial serif (system font)</option>
           <optgroup label="Geometric / Clean">
             <option value="Inter" selected>Inter (default) &mdash; neutral, data-friendly</option>
             <option value="DM Sans">DM Sans &mdash; soft geometric</option>

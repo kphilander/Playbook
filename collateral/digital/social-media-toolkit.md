@@ -1,5 +1,7 @@
 # Social Media Toolkit
 
+**[Visual direction](../../visual-identity/adaptive.md)** · For a carousel, keep one palette and a consistent heading position across slides. Signal works for a single number, while Perspective supports a longer explanation. Check captions and contact information within platform safe areas. Keep wordmark artwork intact. The fixed colors and fonts below describe classic examples.
+
 Platform-specific content guide for {{PROGRAM_NAME}} social media presence. Content designed to earn engagement — not check a compliance box.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. Every profile bio must include helpline or support link. See [application guidelines](../../brand-book/07-application-guidelines.md#social-media) for channel rules.

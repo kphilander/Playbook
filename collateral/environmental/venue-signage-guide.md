@@ -1,5 +1,7 @@
 # Venue Signage Guide
 
+**[Visual direction](../../visual-identity/adaptive.md)** · Choose one palette for related signs. Keep location labels, arrows and help routes consistent even where venue colors change. Proof a full-size sample at the installation point, including glare and low light. The fixed colors and fonts below describe classic examples.
+
 Complete placement guide for {{PROGRAM_NAME}} signage across land-based venues. Covers 5 locations with format specs, copy, and placement rules.
 
 > **Operator note**: Replace all `{{PLACEHOLDER}}` tokens with values from `_brand.yml`. All signage must be readable from 3 meters for public areas. Privacy-sensitive placement for helpline information near restrooms. See [application guidelines](../../brand-book/07-application-guidelines.md#environmental-applications) for environmental design principles.

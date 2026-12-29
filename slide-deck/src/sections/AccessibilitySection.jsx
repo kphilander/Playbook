@@ -24,7 +24,7 @@ export default function AccessibilitySection() {
       <SectionHeading
         label="Standards"
         title="Accessibility"
-        subtitle="WCAG 2.1 AA compliance is a minimum, not a goal. Every Playbook asset is built to these standards."
+        subtitle="Check each composition against WCAG AA, including the final crop and screen theme."
       />
 
       {/* WCAG badge */}
