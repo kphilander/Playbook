@@ -25,17 +25,17 @@ Playbook uses a **tagline system** — not a single prescribed tagline. Operator
 
 | Tagline | Best context |
 |---|---|
-| "Here's how it actually works." | How-it-works content, odds explainers |
-| "No fine print. Just facts." | Transparency messaging, T&C explainers |
-| "The odds are public. Now you know them." | Odds education, game guides |
-| "Every game has math. Here's yours." | Odds education, myth-busting |
-| "Straight talk. Real numbers." | Data-driven content |
+| "Here's how it actually works" | How-it-works content, odds explainers |
+| "Plain facts about each game, with nothing buried in fine print" | Transparency messaging, T&C explainers |
+| "The odds are public, and this is where you can read them" | Odds education, game guides |
+| "The math behind the games you play" | Odds education, myth-busting |
+| "Straight talk about the real numbers" | Data-driven content |
 
 ### Social — "Worth sharing"
 
 | Tagline | Best context |
 |---|---|
-| "Share the facts." | Social media, shareable content |
+| "Share the facts" | Social media, shareable content |
 | "Challenge your friends." | Quiz and interactive content |
 | "The best players know the game." | Community, social proof |
 | "How well do you really know the odds?" | Quiz hooks, social engagement |

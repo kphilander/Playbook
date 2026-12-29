@@ -3,7 +3,7 @@
 # Adapted versions of all 74 Playbook core messages for different cultural profiles.
 #
 # Default voice: peer / individual / irreverent / blunt / open
-# The default is the recommended Playbook voice — tested, proven, and designed
+# The default is the conversational Playbook voice designed
 # to work in markets where gambling is openly discussed and informal
 # communication resonates.
 #
@@ -45,7 +45,7 @@ O-1:
     private: "Cost structures are everywhere — streaming services, loyalty programs, financial products. Some take 0.5%, others up to 15%. Understanding how margins work helps you make better decisions about where your money goes."
 
 O-2:
-  default: "Every game has a house edge. It's how the business works. Knowing the edge helps you pick your games and set your budget."
+  default: "Every game has a house edge, because that's how the business works. Knowing the edge helps you pick your games and set your budget."
   voice:
     authority: "All games operate with a built-in margin known as the house edge. Understanding this margin is essential for informed game selection and budget planning."
     elder: "Every game takes its cut — that's just how it's always worked. But once you know that, you can make smarter choices about what you play and what you spend."
@@ -63,10 +63,10 @@ O-2:
     private: "Every product and service you pay for has a built-in cost structure. Understanding how margins work — whether in subscriptions, insurance, or entertainment — helps you budget with clarity and confidence."
 
 O-3:
-  default: "No fine print. Just the real numbers behind the games you play."
+  default: "These are the real numbers behind the games you play, with nothing buried in fine print."
   voice:
-    authority: "Full transparency. Complete odds disclosure for every game on the platform."
-    elder: "No tricks, no buried details. Just the honest numbers behind every game — the way it should be."
+    authority: "The odds for every game on the platform are disclosed here in full."
+    elder: "Here are the honest numbers behind every game, without tricks or buried details, which is the way it should be."
   humor:
     warm: "We figured you'd rather just see the numbers than wade through the fine print. So that's what we did."
     understated: "The real numbers. No fine print. Not a complicated idea, really."
@@ -81,7 +81,7 @@ O-3:
     private: "Straightforward breakdowns of cost structures across the things you spend on. No hidden fees, no surprises — just clear information to help you decide."
 
 O-4:
-  default: "The odds are public information. We just make them interesting."
+  default: "The odds are public information, and our job is to make them interesting."
   voice:
     authority: "Game odds are publicly available data. Our role is to present them in accessible, engaging formats."
     elder: "The odds have always been out there. We've put them in a format that's actually worth your time."
@@ -155,10 +155,10 @@ S-3:
     private: "How well do you really understand probability? Most people overestimate. Take a quick quiz to find out where you stand."
 
 S-4:
-  default: "Facts worth sharing. Knowledge worth having."
+  default: "This is information worth having for yourself and worth sharing with others."
   voice:
-    authority: "Evidence-based information. Shared for the benefit of all players."
-    elder: "Good information is worth passing along. Always has been."
+    authority: "This evidence-based information is shared for the benefit of all players."
+    elder: "Good information has always been worth passing along."
   humor:
     warm: "The kind of facts that come up at dinner and make everyone a little smarter. Worth passing along."
     understated: "Facts that seem, on reflection, not entirely useless to pass along."
@@ -193,10 +193,10 @@ T-1:
     private: "Budget controls take 10 seconds to configure. Like any good financial tool, they run in the background so your spending stays within the amount you choose."
 
 T-2:
-  default: "Your tools. Your limits. Your call."
+  default: "The tools and the limits are yours, and so is the decision about how to use them."
   voice:
-    authority: "A full suite of player controls is at your disposal. Budget limits, session management, and activity tracking — all at your discretion."
-    elder: "These tools are yours. The limits are yours. What you do with them is entirely your decision."
+    authority: "A full suite of player controls is at your disposal, including budget limits, session management and activity tracking, each used at your discretion."
+    elder: "These tools and limits are yours, and what you do with them is entirely your decision."
   humor:
     warm: "We built the tools. You set the limits. That's the whole arrangement — and it works."
     understated: "Your tools. Your limits. Your call. We're not involved in that part."
@@ -213,7 +213,7 @@ T-2:
 T-3:
   default: "Set your budget before you play. It's the one decision that makes every other decision easier."
   voice:
-    authority: "Establishing a pre-session budget is the single most effective tool for responsible play. It simplifies every subsequent decision."
+    authority: "Setting a budget before each session is one of the most useful decisions a player can make, because it simplifies every decision that follows."
     elder: "Here's something I wish more people knew earlier: set your budget before you start. It takes the pressure off every choice after that."
   humor:
     warm: "Set your budget before you play. It's one decision, and it takes the pressure off every decision after it. Weirdly freeing."
@@ -261,10 +261,10 @@ H-1:
     private: "Need to talk to someone? Free, confidential support available 24/7. {{HELPLINE_NUMBER}}"
 
 H-2:
-  default: "Free, confidential support — for any question about gambling. No judgment. Ever."
+  default: "Free, confidential support — for any question about gambling. No one will ever judge you for asking."
   voice:
-    authority: "Confidential, no-cost support services are available for any question related to gambling. There is no judgment involved."
-    elder: "Whatever your question is, you can ask it. Support is free, confidential, and there's never any judgment. That's a promise."
+    authority: "Confidential, no-cost support services are available, without judgment, for any question related to gambling."
+    elder: "Whatever your question is, you can ask it. Support is free and confidential, and I promise there's never any judgment."
   framing:
     communal: "Free, confidential support — for you, or for someone close to you. No judgment. Ever."
   comfort:
@@ -597,7 +597,7 @@ PL-1:
 PL-2:
   default: "Every session has a cost — that's how entertainment works. Your budget helps you manage it."
   voice:
-    authority: "All forms of entertainment have an associated cost. Your budget controls are the most effective tool for managing session expenditure."
+    authority: "All forms of entertainment have an associated cost, and your budget controls help you manage what each session costs."
     elder: "Every session costs something — that's just the nature of it, like any entertainment. Your budget is there to make sure the cost stays where you're comfortable."
   humor:
     warm: "Every session has a cost, same as a film or a meal out. Your budget keeps it in the range you chose — that's all it needs to do."
@@ -835,10 +835,10 @@ EX-3:
 # ─── SPORTS EVENTS ───────────────────────────────
 
 SE-1:
-  default: "Big game coming up. Know the odds before you place the bet — here's how the lines actually work."
+  default: "With a big game coming up, know the odds before you place the bet. Here's how the lines actually work."
   voice:
     authority: "A major sporting event is approaching. Before placing any wagers, review how betting lines and odds are structured."
-    elder: "Big game on the horizon. Before you put anything down, take a minute to understand how the lines actually work — it'll change how you see the odds."
+    elder: "With a big game on the horizon, take a minute before you put anything down to understand how the lines actually work, because it'll change how you see the odds."
   humor:
     warm: "Big game coming up. Before you place anything, it's worth knowing how the lines actually work — and once you do, the whole thing gets more interesting."
     understated: "Big game soon. The lines are not entirely straightforward. Worth a look."

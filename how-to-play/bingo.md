@@ -29,12 +29,12 @@ adaptation_notes: |
   Online bingo: Auto-daub, chat games, and side games are
   common online but not universal. Verify features for your platform.
   Prize structures vary widely by venue, operator, and jurisdiction.
-last_updated: 2026-03-01
+last_updated: 2026-12-29
 ---
 
 # How to Play: Bingo
 
-Everything you need to know about bingo — how it works, why every card has the same chance, and where the house edge actually lives. No fine print.
+Everything you need to know about bingo — how it works, why every card has the same chance, and where the house edge actually lives.
 
 > **Operator note**: Prize structures, card prices, house edge percentages, and game formats vary by venue, online platform, and jurisdiction. Verify specific numbers for your products before deploying. All copy follows {{PROGRAM_NAME}} Tier 1 voice (default Playbook voice).
 

@@ -29,12 +29,12 @@ adaptation_notes: |
   Understated/warm/minimal profiles need rewrites.
   RTP disclosure: Requirements vary. In some markets, RTP must be
   displayed prominently. In others, it's not publicly disclosed.
-last_updated: 2025-02-25
+last_updated: 2026-12-29
 ---
 
 # How to Play: Slots
 
-Everything you need to know about slot machines — how they work, what the numbers mean, and why no strategy changes the math. No fine print.
+Everything you need to know about slot machines — how they work, what the numbers mean, and why no strategy changes the math.
 
 > **Operator note**: RTP percentages, paytable structures, and bonus mechanics vary by machine, software provider, and jurisdiction. Verify specific numbers for your products before deploying. All copy follows {{PROGRAM_NAME}} Tier 1 voice (default Playbook voice).
 

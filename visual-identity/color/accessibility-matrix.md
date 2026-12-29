@@ -539,9 +539,7 @@ divider: "neutral_100"       # Decorative only, no contrast requirement
 | `cta_secondary_text` | `primary`          | 5.88:1 on secondary  | AA ✓   |
 | `border`             | `neutral_500`      | 5.13:1               | ✓ (UI 3:1) |
 
-> **Note:** Bright emerald (`secondary`, `#10B981`) remains a large-text/UI color on light
-> backgrounds (2.54:1 — decorative and large elements only). Use `secondary_dark` for any
-> emerald text on light; on dark backgrounds use `secondary` or `secondary_light`.
+> Bright emerald on white measures 2.54:1. Reserve it for decoration or a fill with dark text and a visible boundary. For text, icons and control boundaries on white, use deep emerald. On navy, bright emerald works for text.
 
 ---
 

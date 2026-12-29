@@ -73,6 +73,22 @@ brand_pillars:
 # Website choices are opt-in. See visual-identity/adaptive.md.
 # PlaybookRG 493f743dbe6dd06e80cba76b8a8fdb1696a32982
 adaptive:
+  # Website layout defaults. Designs can share color and type.
+  designs:
+    foundation: { name: "Foundation", palette: playbook, font: modern, voice: peer, image: table }
+    editorial: { name: "Perspective", palette: cobalt, font: editorial, voice: peer, image: social }
+    momentum: { name: "Matchday", palette: forest, font: precise, voice: peer, image: stadium }
+    pulse: { name: "Toolkit", palette: plum, font: modern, voice: peer, image: none }
+    everyday: { name: "Everyday", palette: ember, font: modern, voice: peer, image: everyday }
+    fieldnotes: { name: "Fieldnotes", palette: ember, font: expressive, voice: peer, image: none }
+    signal: { name: "Signal", palette: cobalt, font: precise, voice: peer, image: none }
+    common: { name: "Common Room", palette: forest, font: editorial, voice: elder, image: venue }
+    index: { name: "Index", palette: mono, font: editorial, voice: peer, image: none }
+    afterhours: { name: "After Hours", palette: ember, font: editorial, voice: peer, image: evening }
+    sideline: { name: "Sideline", palette: forest, font: expressive, voice: peer, image: arrival }
+    daylight: { name: "Daylight", palette: cobalt, font: modern, voice: peer, image: courtyard }
+    openair: { name: "Open Air", palette: mono, font: editorial, voice: elder, image: coast }
+    gather: { name: "Gather", palette: ember, font: editorial, voice: peer, image: cafe }
   directions:
     playbook: { name: Foundation, font: modern }
     cobalt: { name: Perspective, font: editorial }
@@ -684,12 +700,12 @@ legal:
 messaging:
   taglines:
     open:
-      - "Here's how it actually works."
-      - "No fine print. Just facts."
-      - "The odds are public. Now you know them."
-      - "Every game has math. Here's yours."
+      - "Here's how it actually works"
+      - "Plain facts about each game, with nothing buried in fine print"
+      - "The odds are public, and this is where you can read them"
+      - "The math behind the games you play"
     social:
-      - "Share the facts."
+      - "Share the facts"
       - "Challenge your friends."
       - "The best players know the game."
       - "How well do you really know the odds?"
@@ -725,19 +741,19 @@ content_defaults:
   stat_note_3: "Varies by machine and casino"
 
   # Hero messaging
-  hero_headline: "Every game has math. Here's yours."
-  hero_subhead: "Know the house edge. Pick your games. Set your budget."
+  hero_headline: "The math behind the games you play"
+  hero_subhead: "Compare the house edge across games as you plan your budget."
 
   # Quiz CTA
   quiz_cta: "Think you know the odds? Scan to take the quiz"
 
   # Tools section
-  tools_headline: "Your tools. Your limits. Your call."
-  tools_body: "Set your deposit limit, session reminders, and activity alerts in your account settings. Takes 10 seconds."
+  tools_headline: "Tools for managing your play"
+  tools_body: "Check your account settings for deposit limits, session reminders and activity alerts."
 
   # Support messaging
   support_headline: "Free, confidential support"
-  support_body: "For any question about gambling. No judgment. Ever."
+  support_body: "You can ask about your own gambling or someone else’s."
 
 
 # ─── TONE ────────────────────────────────────

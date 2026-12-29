@@ -14,6 +14,7 @@ Format follows [Semantic Versioning](https://semver.org/):
 - `_taxonomy.yml`: new `vertical-playbook` content type, and a documented `verticals:` axis (land-based, interactive, sports, lottery) formalizing the tag jurisdiction modules already use.
 
 ### Changed
+- The brand guide now transfers independent palette and type choices to the configurator and SVG. The website’s 14 design examples, 57 message and heading revisions and ten game introductions were checked against PlaybookRG revision 493f743. Website content snapshots remain separately versioned.
 - Added six website directions, four typography treatments, light and dark product colors, a gallery in the interactive guide and deck, matching configurator exports and Studio skins. The classic palette and existing artwork remain available.
 - Tier 1 is now named Everyday play throughout the brand book, messaging, taxonomy comments, slide deck, and hub. Tier 2 keeps the name Support and crisis.
 - The positioning line for operator, regulator, and industry contexts is now "One open standard for responsible gambling". Player-facing Tier 1 copy describes what the content does instead, because chapter 4 bars "responsible gambling" there.

@@ -18,10 +18,10 @@ presentation:
   language: en-us
 adaptation_status: base
 adaptation_notes: |
-  Taglines are voice-dependent. "No fine print. Just facts."
+  Taglines are voice-dependent. "Plain facts about each game, with nothing buried in fine print"
   works for peer/blunt profiles. Authority/diplomatic profiles
   need alternative taglines that convey the same pillar.
-last_updated: 2025-02-25
+last_updated: 2026-12-29
 ---
 
 # Tagline System
@@ -53,14 +53,14 @@ Transparency, odds literacy, and how things actually work.
 
 | # | Tagline | Best context | Chars |
 |---|---|---|---|
-| O-1 | "Here's how it actually works." | How-it-works content, odds explainers, game guides | 33 |
-| O-2 | "No fine print. Just facts." | Transparency messaging, T&C explainers, trust-building | 27 |
-| O-3 | "The odds are public. Now you know them." | Odds education, game comparisons, data content | 39 |
-| O-4 | "Every game has math. Here's yours." | Odds education, myth-busting, personalized content | 36 |
-| O-5 | "Straight talk. Real numbers." | Data-driven content, infographics, reports | 28 |
-| O-6 | "The house always has an edge. Now you know what it is." | Casino education, house edge explainers | 50 |
-| O-7 | "Your game. Your odds. Your call." | Empowerment messaging, game selection guides | 33 |
-| O-8 | "Know the math. Play your way." | General awareness, tool promotion crossover | 29 |
+| O-1 | "Here's how it actually works" | How-it-works content, odds explainers, game guides | 28 |
+| O-2 | "Plain facts about each game, with nothing buried in fine print" | Transparency messaging, T&C explainers, trust-building | 62 |
+| O-3 | "The odds are public, and this is where you can read them" | Odds education, game comparisons, data content | 56 |
+| O-4 | "The math behind the games you play" | Odds education, myth-busting, personalized content | 34 |
+| O-5 | "Straight talk about the real numbers" | Data-driven content, infographics, reports | 36 |
+| O-6 | "The house always has an edge. Now you know what it is." | Casino education, house edge explainers | 54 |
+| O-7 | "Know the odds on your game before you make the call" | Empowerment messaging, game selection guides | 51 |
+| O-8 | "Know the math before you choose how to play" | General awareness, tool promotion crossover | 43 |
 
 ### Social pillar — "Worth sharing"
 
@@ -68,14 +68,14 @@ Shareable content, community, and social proof.
 
 | # | Tagline | Best context | Chars |
 |---|---|---|---|
-| S-1 | "Share the facts." | Social media, shareable educational content | 17 |
-| S-2 | "Challenge your friends." | Quiz promotion, interactive content, competitions | 24 |
-| S-3 | "The best players know the game." | Community content, social proof, loyalty programs | 33 |
-| S-4 | "How well do you really know the odds?" | Quiz hooks, social engagement, campaign openers | 40 |
-| S-5 | "Facts worth sharing." | Newsletter headers, content hub, social cards | 20 |
-| S-6 | "Send this to someone who needs it." | Social sharing prompts, post-quiz, myth-busters | 37 |
-| S-7 | "Smarter together." | Community features, group challenges, forums | 19 |
-| S-8 | "Think you know? Prove it." | Quiz launches, competitive content, game IQ | 27 |
+| S-1 | "Share the facts" | Social media, shareable educational content | 15 |
+| S-2 | "Challenge your friends." | Quiz promotion, interactive content, competitions | 23 |
+| S-3 | "The best players know the game." | Community content, social proof, loyalty programs | 31 |
+| S-4 | "How well do you really know the odds?" | Quiz hooks, social engagement, campaign openers | 37 |
+| S-5 | "Facts worth sharing" | Newsletter headers, content hub, social cards | 19 |
+| S-6 | "Send this to someone who needs it." | Social sharing prompts, post-quiz, myth-busters | 34 |
+| S-7 | "We all know more when we share what we learn" | Community features, group challenges, forums | 44 |
+| S-8 | "Think you know? Prove it." | Quiz launches, competitive content, game IQ | 25 |
 
 ### Tools pillar — Feature-forward
 
@@ -83,9 +83,9 @@ Positioning tools as features that enhance the experience.
 
 | # | Tagline | Best context | Chars |
 |---|---|---|---|
-| T-1 | "Your tools. Your rules." | Account settings, feature overview, onboarding | 23 |
-| T-2 | "Set it. Forget it. Play." | Deposit limit promotion, session reminders | 22 |
-| T-3 | "Play on your terms." | General tool awareness, autonomy messaging | 21 |
+| T-1 | "Your tools work by the rules you set" | Account settings, feature overview, onboarding | 36 |
+| T-2 | "Set it. Forget it. Play." | Deposit limit promotion, session reminders | 24 |
+| T-3 | "Set your own terms before you play" | General tool awareness, autonomy messaging | 34 |
 | T-4 | "Built for players, by players." | Feature launches, tool descriptions | 30 |
 
 ### Help pillar — Support without barriers
@@ -94,9 +94,9 @@ Tier 2 crossover taglines. Always accessible, never intrusive.
 
 | # | Tagline | Best context | Chars |
 |---|---|---|---|
-| H-1 | "Here when you need us." | Support section, helpline proximity | 24 |
-| H-2 | "No judgment. Just support." | Help page, crisis content, Tier 2 touchpoints | 26 |
-| H-3 | "One tap away. Always." | Persistent help link, footer, support badge | 22 |
+| H-1 | "Here when you need us." | Support section, helpline proximity | 22 |
+| H-2 | "Support without judgment" | Help page, crisis content, Tier 2 touchpoints | 24 |
+| H-3 | "One tap away. Always." | Persistent help link, footer, support badge | 21 |
 
 ---
 
@@ -116,35 +116,35 @@ The same tagline works differently across channels. Here's how to adapt without 
 
 ### Adaptation examples
 
-**Tagline O-3**: "The odds are public. Now you know them." (39 chars)
+**Tagline O-3**: "The odds are public, and this is where you can read them" (56 chars)
 
 | Channel | Adapted version | Chars |
 |---|---|---|
-| Hero banner | "The odds are public. Now you know them." | 39 |
-| Social post | "The odds are public. Now you know them." | 39 |
-| Email subject | "The odds are public. Now you know them." | 39 |
-| In-app notification | "The odds are public. Now you know them. See your game's house edge." | 67 |
-| Push notification | "The odds are public. Now you know them." | 39 |
+| Hero banner | "Where to find the odds for your game" | 36 |
+| Social post | "Where to find the odds" | 22 |
+| Email subject | "How to check the odds for your game" | 35 |
+| In-app notification | "Check the odds and house edge for your game" | 43 |
+| Push notification | "Where to find the odds" | 22 |
 
-**Tagline O-6**: "The house always has an edge. Now you know what it is." (50 chars)
-
-| Channel | Adapted version | Chars |
-|---|---|---|
-| Hero banner | "The house always has an edge. Now you know what it is." | 50 |
-| Social post | "The house has an edge. Now you know what it is." | 44 |
-| Email subject | "The house has an edge. Here's what it is." | 38 |
-| In-app notification | "The house always has an edge. Now you know what it is. Check your game." | 67 |
-| Push notification | "The house has an edge. Here's yours." | 33 |
-
-**Tagline S-4**: "How well do you really know the odds?" (40 chars)
+**Tagline O-6**: "The house always has an edge. Now you know what it is." (54 chars)
 
 | Channel | Adapted version | Chars |
 |---|---|---|
-| Hero banner | "How well do you really know the odds?" | 40 |
-| Social post | "How well do you really know the odds?" | 40 |
-| Email subject | "How well do you really know the odds?" | 40 |
-| In-app notification | "How well do you really know the odds? Take the 60-second quiz." | 63 |
-| Push notification | "How well do you know the odds?" | 32 |
+| Hero banner | "How the house edge works" | 24 |
+| Social post | "What is the house edge?" | 23 |
+| Email subject | "How the house edge affects a game" | 33 |
+| In-app notification | "Check the house edge for your game" | 34 |
+| Push notification | "What is the house edge?" | 23 |
+
+**Tagline S-4**: "How well do you really know the odds?" (37 chars)
+
+| Channel | Adapted version | Chars |
+|---|---|---|
+| Hero banner | "How well do you really know the odds?" | 37 |
+| Social post | "How well do you really know the odds?" | 37 |
+| Email subject | "How well do you really know the odds?" | 37 |
+| In-app notification | "How well do you really know the odds? Take the 60-second quiz." | 62 |
+| Push notification | "How well do you know the odds?" | 30 |
 
 ---
 
@@ -154,11 +154,11 @@ The same tagline works differently across channels. Here's how to adapt without 
 
 | Campaign type | Recommended primary | Recommended secondary | Why |
 |---|---|---|---|
-| Myth-busting | O-4 "Every game has math. Here's yours." | S-1 "Share the facts." | Education + shareability |
+| Myth-busting | O-4 "The math behind the games you play" | S-1 "Share the facts" | Education + shareability |
 | Quiz launch | S-8 "Think you know? Prove it." | O-3 "The odds are public." | Competition + knowledge |
-| Tool promotion | T-1 "Your tools. Your rules." | O-8 "Know the math. Play your way." | Empowerment + context |
-| Seasonal event | O-1 "Here's how it actually works." | S-2 "Challenge your friends." | Relevance + engagement |
-| Support awareness | H-2 "No judgment. Just support." | H-1 "Here when you need us." | Accessibility + warmth |
+| Tool promotion | T-1 "Your tools work by the rules you set" | O-8 "Know the math before you choose how to play" | Empowerment + context |
+| Seasonal event | O-1 "Here's how it actually works" | S-2 "Challenge your friends." | Relevance + engagement |
+| Support awareness | H-2 "Support without judgment" | H-1 "Here when you need us." | Accessibility + warmth |
 
 ### Rotation rules
 
@@ -172,10 +172,10 @@ The same tagline works differently across channels. Here's how to adapt without 
 
 | Quarter | Suggested primary | Reason |
 |---|---|---|
-| Q1 (Jan–Mar) | O-8 "Know the math. Play your way." | New Year fresh-start energy |
+| Q1 (Jan–Mar) | O-8 "Know the math before you choose how to play" | New Year fresh-start energy |
 | Q2 (Apr–Jun) | S-4 "How well do you really know the odds?" | Quiz / engagement season |
-| Q3 (Jul–Sep) | O-1 "Here's how it actually works." | Sports pre-season education |
-| Q4 (Oct–Dec) | T-3 "Play on your terms." | Holiday entertainment framing |
+| Q3 (Jul–Sep) | O-1 "Here's how it actually works" | Sports pre-season education |
+| Q4 (Oct–Dec) | T-3 "Set your own terms before you play" | Holiday entertainment framing |
 
 ---
 
@@ -191,27 +191,28 @@ Every new tagline must pass all five:
 2. **Active over passive.** Does it use active voice? "Set your limits" beats "Limits can be set."
 3. **Player-empowering.** Does it position the player as the one in control? "Your call" beats "Our recommendation."
 4. **Read-aloud ready.** Say it out loud. Does it sound like something a friend would say? If it sounds like a legal disclaimer, rewrite.
-5. **Under 50 characters.** Can it fit in a push notification title? If not, tighten it.
+5. **Fit the channel.** Shorten longer page headings for notifications. Preserve the meaning and check the actual character count.
 
 ### Tagline formula
 
 The strongest Playbook taglines follow one of these patterns:
 
-**Pattern 1: Fact + "Now you know"**
-> "The house edge is 5.26%. Now you know."
-> Structure: [Concrete fact] + [Empowerment close]
+For player pages, use sentence case and one continuous thought. Keep a question mark when needed. Leave off closing periods. Older campaign lines in the inventory retain their original wording for reference.
+
+**Pattern 1: Explain a concrete difference**
+> "How a second zero changes roulette odds"
 
 **Pattern 2: Action imperative**
-> "Know the math. Play your way."
+> "Know the math before you choose how to play"
 > Structure: [What to do] + [Why it matters]
 
 **Pattern 3: Challenge / question**
 > "How well do you really know the odds?"
 > Structure: [Provoke curiosity] + [Imply the answer is available]
 
-**Pattern 4: Short declaration**
-> "No fine print. Just facts."
-> Structure: [What we don't do] + [What we do]
+**Pattern 4: Describe the content**
+> "Plain facts about each game, with nothing buried in fine print"
+> Name what the reader will find and how it helps.
 
 ### Creating your tagline: step by step
 
@@ -229,9 +230,9 @@ The strongest Playbook taglines follow one of these patterns:
 | Draft | Test result | Verdict |
 |---|---|---|
 | "Bet smarter, not harder." | Fails #1 (generic — what does "smarter" mean?) | Cut |
-| "You know the sport. Here's the math." | Passes all 5 | Keep |
+| "How to read the odds on your sport" | Passes all 5 | Keep |
 | "Responsible sports betting starts here." | Fails #1 (generic), #4 (sounds like compliance) | Cut |
-| "The line already knows. Do you?" | Passes all 5 | Keep |
+| "What does the betting line tell you?" | Passes all 5 | Keep |
 | "Be a better bettor." | Fails #1 (generic), #4 (sounds like a slogan) | Cut |
 
 ---
@@ -242,10 +243,10 @@ The strongest Playbook taglines follow one of these patterns:
 
 | Tagline | Why it works |
 |---|---|
-| "Every game has math. Here's yours." | Specific, empowering, personal, reads well aloud |
-| "No fine print. Just facts." | Concrete promise, short, confident |
-| "The odds are public. Now you know them." | Fact-based, empowering, challenges the status quo |
-| "Your tools. Your rules." | Autonomy, ownership, concise |
+| "The math behind the games you play" | Specific, empowering, personal, reads well aloud |
+| "Plain facts about each game, with nothing buried in fine print" | Names the information the reader will find |
+| "The odds are public, and this is where you can read them" | Fact-based, empowering, challenges the status quo |
+| "Your tools work by the rules you set" | Autonomy, ownership, concise |
 | "How well do you really know the odds?" | Curiosity-driven, challenging, non-judgmental |
 
 ### Off-brand taglines

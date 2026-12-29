@@ -30,12 +30,12 @@ adaptation_notes: |
   Some markets pay lump sum only. Adapt accordingly.
   RTP: Varies significantly by jurisdiction and game type.
   Verify with local lottery operator.
-last_updated: 2026-03-01
+last_updated: 2026-12-29
 ---
 
 # How to Play: Lottery
 
-Everything you need to know about lotteries — how they work, what the odds actually are, and why no system changes the math. No fine print.
+Everything you need to know about lotteries — how they work, what the odds actually are, and why no system changes the math.
 
 > **Operator note**: Jackpot odds, RTP percentages, ticket prices, and prize structures vary significantly by lottery product, game format, and jurisdiction. Verify specific numbers for your products before deploying. All copy follows {{PROGRAM_NAME}} Tier 1 voice (default Playbook voice).
 

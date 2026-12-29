@@ -1,4 +1,4 @@
-import { currentDirection } from './gallery.js';
+import { currentDirection, currentFont } from './gallery.js';
 import gallery from './data/adaptive.js';
 /* yaml-export.js — Assembles the full brand object and dumps it as _brand.yml.
 
@@ -76,17 +76,19 @@ export function buildBrandObject() {
   if (!base.adaptive) base.adaptive = gallery;
   else if (direction) {
     // Preserve unrelated operator extensions and other named treatments.
-    const font = gallery.directions[direction].font;
+    const font = currentFont();
     for (const [group, key] of [['directions', direction], ['palettes', direction], ['fonts', font]]) {
       base.adaptive[group] = { ...base.adaptive[group], [key]: gallery[group][key] };
     }
   }
   if (direction) {
     base.visual_direction = direction;
+    base.visual_font = currentFont();
     setByPath(base, 'color.semantic.link', 'primary');
     base.typography.fonts.heading.fallback = base.typography.fonts.heading.family === 'Georgia' ? 'serif' : 'system-ui, sans-serif';
   } else {
     delete base.visual_direction;
+    delete base.visual_font;
   }
 
   // Jurisdiction

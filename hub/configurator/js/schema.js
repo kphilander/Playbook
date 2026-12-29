@@ -95,13 +95,13 @@ export const FIELDS = [
   { id: 'cdStatGame3',  yamlPath: 'content_defaults.stat_game_3',  kind: 'text', default: 'Slots (average)' },
   { id: 'cdStatValue3', yamlPath: 'content_defaults.stat_value_3', kind: 'text', default: '2–15%' },
   { id: 'cdStatNote3',  yamlPath: 'content_defaults.stat_note_3',  kind: 'text', default: 'Varies by machine and casino' },
-  { id: 'cdHeroHeadline', yamlPath: 'content_defaults.hero_headline', kind: 'text', default: 'Every game has math. Here’s yours.' },
-  { id: 'cdHeroSubhead',  yamlPath: 'content_defaults.hero_subhead',  kind: 'text', default: 'Know the house edge. Pick your games. Set your budget.' },
+  { id: 'cdHeroHeadline', yamlPath: 'content_defaults.hero_headline', kind: 'text', default: 'The math behind the games you play' },
+  { id: 'cdHeroSubhead',  yamlPath: 'content_defaults.hero_subhead',  kind: 'text', default: 'Compare the house edge across games as you plan your budget.' },
   { id: 'cdQuizCta',      yamlPath: 'content_defaults.quiz_cta',      kind: 'text', default: 'Think you know the odds? Scan to take the quiz' },
-  { id: 'cdToolsHeadline', yamlPath: 'content_defaults.tools_headline', kind: 'text', default: 'Your tools. Your limits. Your call.' },
-  { id: 'cdToolsBody',     yamlPath: 'content_defaults.tools_body',     kind: 'text', default: 'Set your deposit limit, session reminders, and activity alerts in your account settings. Takes 10 seconds.' },
+  { id: 'cdToolsHeadline', yamlPath: 'content_defaults.tools_headline', kind: 'text', default: 'Tools for managing your play' },
+  { id: 'cdToolsBody',     yamlPath: 'content_defaults.tools_body',     kind: 'text', default: 'Check your account settings for deposit limits, session reminders and activity alerts.' },
   { id: 'cdSupportHeadline', yamlPath: 'content_defaults.support_headline', kind: 'text', default: 'Free, confidential support' },
-  { id: 'cdSupportBody',     yamlPath: 'content_defaults.support_body',     kind: 'text', default: 'For any question about gambling. No judgment. Ever.' },
+  { id: 'cdSupportBody',     yamlPath: 'content_defaults.support_body',     kind: 'text', default: 'You can ask about your own gambling or someone else’s.' },
 ];
 
 /* The yamlPath list the exporter overwrites on top of an imported document.

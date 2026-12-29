@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "horse-racing",
-    "generated": "2026-07-30T16:14:53.017Z",
+    "generated": "2026-12-29T20:49:08.483Z",
     "version": "0.1.0",
     "source": "how-to-play/horse-racing.md"
   },
@@ -46,7 +46,7 @@
     },
     "adaptation_status": "base",
     "adaptation_notes": "HEAVY ADAPTATION NEEDED for this guide.\nOdds format: American odds used as primary. UK/Ireland/Australia\nuse fractional or decimal — lead with local format.\nCurrency: All examples use USD ($2 minimum, $100 wallet example).\nReplace with local currency.\nBet terminology: US uses win/place/show. UK/Ireland use win/each-way.\nAustralia uses win/place. Adapt bet types table to local conventions.\nRace culture: US Triple Crown references, pari-mutuel focus.\nReplace with locally relevant events (Grand National, Melbourne Cup,\nPrix de l'Arc de Triomphe, etc.).\nTakeout rates vary by jurisdiction and bet type — verify local rates.\nFixed-odds vs. pari-mutuel balance varies by market. UK/Australia\nare primarily fixed-odds; US is primarily pari-mutuel.\n",
-    "last_updated": "2026-03-01T00:00:00.000Z"
+    "last_updated": "2026-12-29T00:00:00.000Z"
   },
   "sections": [
     {

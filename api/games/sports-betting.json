@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "sports-betting",
-    "generated": "2026-07-30T16:14:53.017Z",
+    "generated": "2026-12-29T20:49:08.483Z",
     "version": "0.1.0",
     "source": "how-to-play/sports-betting.md"
   },
@@ -47,7 +47,7 @@
     },
     "adaptation_status": "base",
     "adaptation_notes": "HEAVIEST ADAPTATION NEEDED of all game guides.\nOdds format: American odds (-110, +150) used throughout as primary.\nFor non-US markets, lead with decimal odds and show American\nas a variant. Fractional for UK.\nCurrency: All dollar examples ($100, $110, $150).\nSports culture: Point spreads assume US-style football/basketball.\nReplace with locally relevant sports and bet types.\nProps: \"Total strikeouts by a pitcher\" is MLB-specific.\nTerminology: \"Moneyline\" is US term. UK uses \"match odds.\"\n\"Parlay\" is US; UK/Australia use \"accumulator\" or \"multi.\"\nThe vig/juice concept is universal but naming varies.\n",
-    "last_updated": "2025-02-25T00:00:00.000Z"
+    "last_updated": "2026-12-29T00:00:00.000Z"
   },
   "sections": [
     {

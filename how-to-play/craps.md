@@ -28,12 +28,12 @@ adaptation_notes: |
   may offer different maximums.
   Terminology: "Don't pass" and "don't come" are universal.
   "Crapless craps" variant exists in some markets.
-last_updated: 2025-02-25
+last_updated: 2026-12-29
 ---
 
 # How to Play: Craps
 
-Everything you need to know about craps — the rolls, the bets, and why the odds bet is the only fair wager in the casino. No fine print.
+Everything you need to know about craps — the rolls, the bets, and why the odds bet is the only fair wager in the casino.
 
 > **Operator note**: Table rules, odds multiples, and bet availability vary by casino and jurisdiction. Verify specific rules and house edge calculations for your products before deploying. All copy follows {{PROGRAM_NAME}} Tier 1 voice (default Playbook voice).
 

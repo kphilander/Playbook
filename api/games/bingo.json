@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "bingo",
-    "generated": "2026-07-30T16:14:53.017Z",
+    "generated": "2026-12-29T20:49:08.483Z",
     "version": "0.1.0",
     "source": "how-to-play/bingo.md"
   },
@@ -46,7 +46,7 @@
     },
     "adaptation_status": "base",
     "adaptation_notes": "Currency: All examples use USD ($1/card, $100 session).\nReplace with local currency and recalculate round numbers.\nGame format: 75-ball (US) and 90-ball (UK/international) are both\ncovered. Lead with the locally dominant format.\nTerminology: \"Bingo hall\" vs. \"bingo club\" varies by market.\nOnline bingo: Auto-daub, chat games, and side games are\ncommon online but not universal. Verify features for your platform.\nPrize structures vary widely by venue, operator, and jurisdiction.\n",
-    "last_updated": "2026-03-01T00:00:00.000Z"
+    "last_updated": "2026-12-29T00:00:00.000Z"
   },
   "sections": [
     {

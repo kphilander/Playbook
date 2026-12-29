@@ -1,7 +1,7 @@
 // Shared by browser and command-line CSS exports.
-export function artValues(adaptive, id) {
+export function artValues(adaptive, id, font) {
   const p = adaptive?.palettes?.[id];
-  const f = adaptive?.fonts?.[adaptive?.directions?.[id]?.font];
+  const f = adaptive?.fonts?.[font ?? adaptive?.directions?.[id]?.font];
   if (!p || !f) return '';
   const roles = ['paper','surface','ink','muted','accent','onAccent','dark','onDark','soft'];
   const lines = roles.map(key => {

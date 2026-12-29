@@ -32,12 +32,12 @@ adaptation_notes: |
   Terminology: "Moneyline" is US term. UK uses "match odds."
   "Parlay" is US; UK/Australia use "accumulator" or "multi."
   The vig/juice concept is universal but naming varies.
-last_updated: 2025-02-25
+last_updated: 2026-12-29
 ---
 
 # How to Play: Sports Betting
 
-Everything you need to know about sports betting — how odds work, what the different bet types mean, and where the sportsbook makes its money. No fine print.
+Everything you need to know about sports betting — how odds work, what the different bet types mean, and where the sportsbook makes its money.
 
 > **Operator note**: Odds formats, bet type availability, and regulatory requirements vary by jurisdiction and platform. Verify specific product offerings before deploying. All copy follows {{PROGRAM_NAME}} Tier 1 voice (default Playbook voice).
 

@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "lottery",
-    "generated": "2026-07-30T16:14:53.017Z",
+    "generated": "2026-12-29T20:49:08.483Z",
     "version": "0.1.0",
     "source": "how-to-play/lottery.md"
   },
@@ -46,7 +46,7 @@
     },
     "adaptation_status": "base",
     "adaptation_notes": "Currency: All examples use USD ($100, $2/ticket).\nReplace with local currency and recalculate round numbers.\nGame naming: Lottery terminology is broadly universal.\nAdjust for local lottery structures (e.g., EuroMillions, Powerball,\nOz Lotto) and local draw formats.\nPrize structure: Annuity vs. lump sum framing is US-centric.\nSome markets pay lump sum only. Adapt accordingly.\nRTP: Varies significantly by jurisdiction and game type.\nVerify with local lottery operator.\n",
-    "last_updated": "2026-03-01T00:00:00.000Z"
+    "last_updated": "2026-12-29T00:00:00.000Z"
   },
   "sections": [
     {

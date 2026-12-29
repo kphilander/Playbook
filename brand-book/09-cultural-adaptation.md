@@ -49,11 +49,11 @@ Before diving into the YAML files, use the interactive **[Brand Personality Swit
 ```yaml
 # From tagline-variants.yml
 O-2:
-  default: "No fine print. Just facts."
+  default: "Plain facts about each game, with nothing buried in fine print"
   voice:
-    authority: "Complete transparency. Verified facts."
+    authority: "Verified facts, disclosed in full"
   humor:
-    minimal: "The facts, as they are."
+    minimal: "Facts without fine print."
 ```
 
 ### Why some messages don't have all five dimensions
