@@ -1,5 +1,7 @@
 # Typography
 
+[Choose a visual direction](../adaptive.md) for new work. Pair a palette and type treatment with a layout that suits the message. Existing templates retain their defaults.
+
 The Playbook type system — three font families, a modular scale, and self-hosted font files.
 
 ## Documents and Assets

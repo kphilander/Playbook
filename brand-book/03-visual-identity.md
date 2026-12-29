@@ -4,7 +4,7 @@ This chapter defines the visual system for {{PROGRAM_NAME}} — the logo, colors
 
 **The visual quality rule**: Playbook content must match or exceed the production quality of the operator's commercial marketing. If the RG content looks cheaper, older, or more generic than the promotional content around it, players will treat it like fine print. Design it like you'd design a product launch — because that's what it is.
 
-**The adaptive identity model**: {{PROGRAM_NAME}} is designed to be recognizable but adaptive. Operators apply their own colors and fonts while keeping the structural identity (layout patterns, information hierarchy, icon system, spacing) consistent. A player who encounters Playbook-based content at one platform will intuitively recognize the content structure at another — even though they look different.
+**The adaptive identity model** keeps the mark, reading order, clear explanations and visible routes to support recognizable. Playbook can change color, type, image treatment and composition within its own family. Operators can also bring their identity. Use the [adaptive design guide](../visual-identity/adaptive.md) to choose a direction for the audience and format.
 
 > All color values, fonts, and specifications reference the central configuration in [`_brand.yml`](../_brand.yml). Update that file to customize the visual identity for your organization.
 
@@ -193,9 +193,9 @@ The badge's width adapts to the configured helpline number, and all badge text i
 
 ### Design philosophy
 
-The default {{PROGRAM_NAME}} palette is built for a modern, entertainment-grade aesthetic. It should feel like it belongs on a gaming platform, not a health website. Deep navy conveys authority and sophistication. Emerald creates energy and forward motion. Bold orange drives action and attention.
+Navy, emerald and orange form the default palette for existing templates. A new piece can use a quiet neutral canvas, one product accent or a complete gallery palette. Choose a readable foreground for each surface. An action can stand out through position, shape and wording alone.
 
-The palette avoids the washed-out blues and clinical greens common in traditional RG programs. This is a lifestyle brand palette — confident, contemporary, and high-impact.
+The tables below describe the classic treatment. For other directions, use the [paired colors and typography](../visual-identity/adaptive.md) for that design.
 
 ### Primary palette
 
@@ -250,8 +250,8 @@ These colors communicate specific states and should be used consistently across 
 ### Color accessibility
 
 Every foreground/background combination used in {{PROGRAM_NAME}} must meet WCAG 2.1 AA contrast requirements:
-- **Normal text** (under 18px or under 14px bold): minimum **4.5:1** contrast ratio
-- **Large text** (18px+ or 14px+ bold): minimum **3:1** contrast ratio
+- **Normal text** (below the large-text thresholds): minimum **4.5:1** contrast ratio
+- **Large text** (24 CSS px or larger, or at least 18.67 CSS px bold): minimum **3:1** contrast ratio
 - **UI components and graphical objects**: minimum **3:1** contrast ratio
 
 See `visual-identity/color/accessibility-matrix.md` for the complete contrast ratio matrix.
@@ -269,7 +269,9 @@ When customizing the palette:
 
 ## 3. Typography
 
-### Type system
+For new work, choose Modern, Editorial, Expressive or Precise to suit the reading task. Keep the supplied wordmark intact and preserve the dedicated data and helpline treatment.
+
+### Default type system
 
 The default type system uses open-source variable fonts from Google Fonts — broad availability, zero licensing cost, modern aesthetic. Self-hosted woff2 files are included for production use.
 
@@ -465,7 +467,7 @@ See `visual-identity/iconography/icon-library.md` for the complete spec, `visual
 
 ### Photo direction
 
-Photography in {{PROGRAM_NAME}} materials should feel like a lifestyle editorial — real people enjoying themselves, shot with natural light and confident energy. The vibe is "people who enjoy life and make smart choices" — not "people who might have a problem."
+Choose photography when a scene helps tell the story. A type-led question, diagram or interactive card can carry the piece on its own. For lifestyle photography, aim for a candid editorial feel — real people enjoying themselves, shot with natural light and confident energy. The vibe is "people who enjoy life and make smart choices" — not "people who might have a problem."
 
 ### Do
 
@@ -523,7 +525,7 @@ Illustrations complement photography in contexts where:
 |---|---|
 | Style | Flat or semi-flat, with subtle gradients — modern and clean |
 | Line weight | Consistent, moderate (similar to icon stroke weight) |
-| Color | Use brand palette — primary, secondary, and accent |
+| Color | Use the selected palette and preserve contrast between meaningful shapes |
 | People | Simplified, inclusive, diverse — non-photorealistic |
 | Mood | Confident, clear, smart — never cutesy or childish |
 | Complexity | Simple enough to read at small sizes; detailed enough to be engaging |
@@ -531,7 +533,7 @@ Illustrations complement photography in contexts where:
 ### Data visualization
 
 For educational content (odds, probabilities, house edge comparisons):
-- Use the brand palette for charts and graphs
+- Use the selected palette for charts and graphs and label each series directly
 - Always label clearly — no assumptions about player knowledge
 - Make the key insight obvious at a glance
 - Add context: "The house edge on blackjack is 0.5%. On American roulette, it's 5.26%." — show the comparison visually

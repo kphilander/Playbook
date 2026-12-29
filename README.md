@@ -1,5 +1,7 @@
 # Playbook RG
 
+[Choose a visual direction](visual-identity/adaptive.md) for new work. Pair a palette and type treatment with a layout that suits the message. Existing templates retain their defaults.
+
 **Current English edition:** [Review the 85 revised collateral pieces](collateral/editorial/index.html), with Offset text layouts, calm Tier 2 support and photograph-specific compositions. [Editable files and handoff notes](collateral/editorial/README.md).
 
 **One open standard for responsible gambling**

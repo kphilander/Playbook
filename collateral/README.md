@@ -1,5 +1,7 @@
 # Collateral
 
+[Choose a visual direction](../visual-identity/adaptive.md) for new work. Pair a palette and type treatment with a layout that suits the message. Existing templates retain their defaults.
+
 **Current English edition:** [Review the 85 revised collateral pieces](editorial/index.html), with Offset text layouts, calm Tier 2 support and photograph-specific compositions. [Editable files and handoff notes](editorial/README.md).
 
 Templates and specifications for every Playbook touchpoint — digital, print, environmental, video/audio, customer service, and interactive content. Each subfolder contains markdown specs that define copy, layout, and design direction. The `render/` folder contains the HTML/PNG build pipeline.

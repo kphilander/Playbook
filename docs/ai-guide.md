@@ -54,6 +54,8 @@ Website messages, game guides, and other content may be separately revised. If t
 
 ## 3. Adapt the selected source
 
+For new creative, use the [adaptive design guide](../visual-identity/adaptive.md). Choose a screen product accent or a gallery palette, then specify type, layout and image treatment. Explain how the choices serve the audience. Navy, emerald and orange are optional together. Preserve the selected edition when reproducing a template. For a redesign, label the adaptation and check the actual output, including support panels, text contrast and localized line breaks.
+
 Use plain, specific, nonjudgmental language. Explain the game and the options available to the reader; do not promise winning, retention gains, or reduced harm. Preserve factual conditions even when shortening copy. Follow [voice and tone](../brand-book/04-voice-and-tone.md), [accessibility](../brand-book/06-accessibility.md), and [cultural adaptation](../brand-book/09-cultural-adaptation.md).
 
 Support and crisis material must be warm, direct, and free of humor. Do not turn self-exclusion into a short break or conceal a support route. Do not promise that a service is free, confidential, immediate, local, or always available without evidence for that service. Localized drafts need competent language and market review.
